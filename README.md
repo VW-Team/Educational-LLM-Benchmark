@@ -1,6 +1,6 @@
 # Educational LLM Benchmark 文档提交说明
 
-本仓库的 `项目管理/documents` 分支用于本组课程项目的文献调研、汇报材料和阶段性记录。所有成员请在该分支提交自己的文档，负责人负责汇总、检查和整合。
+本仓库的 `project-management/documents` 分支用于本组课程项目的文献调研、汇报材料和阶段性记录。所有成员请在该分支提交自己的文档，负责人负责汇总、检查和整合。
 
 ## 本周任务
 
@@ -51,8 +51,8 @@ slides/
 首次提交前，请同步并切换到本分支：
 
 ```bash
-git pull origin "项目管理/documents"
-git switch "项目管理/documents"
+git pull origin project-management/documents
+git switch project-management/documents
 ```
 
 完成自己的材料后：
@@ -60,10 +60,10 @@ git switch "项目管理/documents"
 ```bash
 git add docs/<姓名>/ slides/<姓名>-PPT初稿.pptx
 git commit -m "docs: 添加 <姓名> 的文献调研材料"
-git push origin "项目管理/documents"
+git push origin project-management/documents
 ```
 
-每次提交前先执行 `git pull origin "项目管理/documents"`。如发生冲突，不要直接覆盖他人的文件；保留冲突信息并联系负责人处理。
+每次提交前先执行 `git pull origin project-management/documents`。如发生冲突，不要直接覆盖他人的文件；保留冲突信息并联系负责人处理。
 
 ## 本周汇报产出
 
