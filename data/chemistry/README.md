@@ -76,6 +76,8 @@ python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM
 
 脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。
 
+当前已配置并跑通 OCR 的官方化学卷为 `SRC_FJ_2025_CHEM`、`SRC_FJ_2021_CHEM`、`SRC_FJ_2020_CHEM`。运行时只需替换 `--source` 的值；每套卷的题目页、答案页、渲染精度与必要的答案格回退 OCR 都记录在白名单配置中。
+
 福建首个文件是扫描型 PDF（83 页、无可用文本层）。它已作为可追溯的原始数据保存；下一步应以原页图为依据加入中文 OCR、题号/选项解析和官方答案配对。OCR 的结果只能进入 `candidate`，不能跳过复核直接进入测试集。
 
 ## OCR、题目解析与答案配对

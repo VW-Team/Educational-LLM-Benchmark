@@ -34,7 +34,64 @@
         "answer_pages": [58],
         "selection_question_range": [1, 10],
         "render_scale": 2.0,
-        "answer_render_scale": 2.5
+        "answer_render_scale": 3.0
+      }
+    },
+    {
+      "source_id": "SRC_FJ_2021_CHEM",
+      "document_title": "2021年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开文件",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2021",
+      "exam_type": "初中学业水平考试",
+      "publish_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202106/P020210627507332575864.pdf",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "document_urls": [
+        {
+          "url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202106/P020210627507332575864.pdf",
+          "label": "2021年福建省初中学业水平考试试题与参考答案",
+          "role": "paper_and_answer"
+        }
+      ],
+      "ocr": {
+        "question_pages": [32, 33, 34],
+        "answer_pages": [35],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.0,
+        "answer_render_scale": 3.0
+      }
+    },
+    {
+      "source_id": "SRC_FJ_2020_CHEM",
+      "document_title": "2020年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开文件",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2020",
+      "exam_type": "初中学业水平考试",
+      "publish_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202007/P020200720469988600719.pdf",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "document_urls": [
+        {
+          "url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202007/P020200720469988600719.pdf",
+          "label": "2020年福建省初中学业水平考试试题与参考答案",
+          "role": "paper_and_answer"
+        }
+      ],
+      "ocr": {
+        "question_pages": [35, 36],
+        "answer_pages": [39],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.5,
+        "answer_render_scale": 4.0,
+        "answer_fallback_cells": [
+          {
+            "page": 39,
+            "number": 7,
+            "box": [0.512, 0.463, 0.616, 0.501]
+          }
+        ]
       }
     }
   ]

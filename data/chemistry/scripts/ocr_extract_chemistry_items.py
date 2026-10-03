@@ -24,6 +24,8 @@ OCR_DIR = ROOT / "ocr"
 
 QUESTION_RE = re.compile(r"(?m)(?:^|\n)\s*(?P<number>[1-9]\d?)\s*[\.．、]")
 OPTION_RE = re.compile(r"(?<![A-Za-z])(?P<label>[A-D])\s*[\.．、]")
+TABLE_OPTION_RE = re.compile(r"(?m)^\s*(?P<label>[A-D])\s*$")
+OPTION_LINE_RE = re.compile(r"^\s*(?P<label>[A-D])\s*[\.．、]")
 ANSWER_RE = re.compile(r"(?<!\d)(?P<number>[1-9]\d?)\s*[\.．、]?\s*(?P<answer>[A-D])\b")
 
 
@@ -109,7 +111,12 @@ def parse_options(question_text: str) -> tuple[str, dict[str, str], str | None]:
     matches = list(OPTION_RE.finditer(question_text))
     labels = [match.group("label") for match in matches]
     if labels[:4] != ["A", "B", "C", "D"]:
-        return question_text.strip(), {}, "options_not_a_to_d"
+        # Table-style questions often render the option letter as its own line
+        # (A\nobjective\nmethod), without a following full stop.
+        matches = list(TABLE_OPTION_RE.finditer(question_text))
+        labels = [match.group("label") for match in matches]
+        if labels[:4] != ["A", "B", "C", "D"]:
+            return question_text.strip(), {}, "options_not_a_to_d"
 
     options: dict[str, str] = {}
     for index, match in enumerate(matches[:4]):
@@ -132,6 +139,100 @@ def split_questions(text: str, lower: int, upper: int) -> list[tuple[int, str]]:
         end = matches[index + 1].start() if index + 1 < len(matches) else len(text)
         questions.append((number, text[match.start() : end]))
     return questions
+
+
+def split_questions_from_lines(
+    lines: list[dict[str, Any]], lower: int, upper: int, next_expected: int
+) -> tuple[list[tuple[int, str]], int]:
+    """Recover MC blocks from A--D option groups, even if one question number is missed.
+
+    OCR frequently confuses a small printed digit (for example, 5.) while still
+    reading the following A--D options accurately. Grouping each complete A--D
+    block lets us assign the missing sequential number without inventing text.
+    """
+    option_positions: list[tuple[int, str]] = []
+    for index, line in enumerate(lines):
+        match = OPTION_LINE_RE.match(line["text"]) or TABLE_OPTION_RE.fullmatch(line["text"])
+        if match:
+            option_positions.append((index, match.group("label")))
+
+    questions: list[tuple[int, str]] = []
+    cursor = 0
+    pointer = 0
+    while pointer < len(option_positions):
+        start_index, label = option_positions[pointer]
+        if label != "A":
+            pointer += 1
+            continue
+        sequence = [pointer]
+        expected_labels = ["B", "C", "D"]
+        probe = pointer + 1
+        for expected_label in expected_labels:
+            while probe < len(option_positions) and option_positions[probe][1] != expected_label:
+                probe += 1
+            if probe == len(option_positions):
+                break
+            sequence.append(probe)
+            probe += 1
+        if len(sequence) != 4:
+            pointer += 1
+            continue
+
+        end_index = option_positions[sequence[-1]][0]
+        initial_block = "\n".join(line["text"] for line in lines[cursor : end_index + 1])
+        number_match = QUESTION_RE.search(initial_block)
+        number = int(number_match.group("number")) if number_match else next_expected
+        # A table can place D on a line by itself and its content on the
+        # following line. Include text through the next numbered question,
+        # without accidentally swallowing that next question.
+        next_question_index = next(
+            (
+                line_index
+                for line_index in range(end_index + 1, len(lines))
+                if (
+                    (next_match := QUESTION_RE.match(lines[line_index]["text"]))
+                    and int(next_match.group("number")) == number + 1
+                )
+            ),
+            None,
+        )
+        block_end = next_question_index - 1 if next_question_index is not None else end_index
+        block = "\n".join(line["text"] for line in lines[cursor : block_end + 1])
+        if number_match and lower <= int(number_match.group("number")) <= upper:
+            question_text = block[number_match.start() :]
+        else:
+            question_text = block
+        if lower <= number <= upper:
+            questions.append((number, question_text))
+            next_expected = max(next_expected, number + 1)
+        cursor = block_end + 1
+        pointer = sequence[-1] + 1
+    return questions, next_expected
+
+
+def fallback_answer_cells(
+    engine: Any, page_images: dict[int, Any], cells: list[dict[str, Any]]
+) -> dict[int, str]:
+    """OCR configured answer-grid cells when whole-page OCR misses a tiny entry."""
+    recovered: dict[int, str] = {}
+    for cell in cells:
+        page_number = int(cell["page"])
+        image = page_images.get(page_number)
+        if image is None:
+            continue
+        height, width = image.shape[:2]
+        x0, y0, x1, y1 = cell["box"]
+        crop = np.ascontiguousarray(
+            image[int(y0 * height) : int(y1 * height), int(x0 * width) : int(x1 * width)]
+        )
+        if crop.size == 0:
+            continue
+        result, _elapsed = engine(crop)
+        detected = " ".join(row[1] for row in result or [])
+        answer_match = re.search(r"(?<![A-Za-z])([A-D])(?![A-Za-z])", detected)
+        if answer_match:
+            recovered[int(cell["number"])] = answer_match.group(1)
+    return recovered
 
 
 def mean_confidence(lines: list[dict[str, Any]]) -> float:
@@ -175,6 +276,7 @@ def main() -> int:
     engine = RapidOCR()
     all_lines: list[dict[str, Any]] = []
     page_lines: dict[int, list[dict[str, Any]]] = {}
+    page_images: dict[int, Any] = {}
     all_pages = list(dict.fromkeys(question_pages + answer_pages))
 
     for page_number in all_pages:
@@ -188,6 +290,7 @@ def main() -> int:
         page_image = pages_dir / f"page-{page_number:03d}.png"
         pixmap.save(page_image)
         image = np.frombuffer(pixmap.samples, dtype=np.uint8).reshape(pixmap.height, pixmap.width)
+        page_images[page_number] = image
         result, _elapsed = engine(image)
         lines = line_record(result, page_number)
         page_lines[page_number] = lines
@@ -196,17 +299,25 @@ def main() -> int:
 
     answer_text = "\n".join(page_text(page_lines[number]) for number in answer_pages)
     answers = parse_answer_key(answer_text, lower, upper)
+    fallback_answers = fallback_answer_cells(
+        engine, page_images, ocr_config.get("answer_fallback_cells", [])
+    )
+    for number, answer in fallback_answers.items():
+        answers.setdefault(number, answer)
     candidate_rows: list[dict[str, Any]] = []
     seen_numbers: set[int] = set()
+    next_expected = lower
     for page_number in question_pages:
-        text = page_text(page_lines[page_number])
-        for number, raw_question in split_questions(text, lower, upper):
+        page_questions, next_expected = split_questions_from_lines(
+            page_lines[page_number], lower, upper, next_expected
+        )
+        for number, raw_question in page_questions:
             if number in seen_numbers:
                 continue
             seen_numbers.add(number)
             stem, options, parse_issue = parse_options(raw_question)
             answer = answers.get(number, "")
-            status = "candidate" if options and answer else "pending_answer"
+            status = "candidate" if options and answer and not parse_issue else "pending_answer"
             issue_parts = [part for part in (parse_issue, "missing_official_answer" if not answer else None) if part]
             candidate_rows.append(
                 {
@@ -250,6 +361,7 @@ def main() -> int:
         "answer_pages": answer_pages,
         "selection_question_range": [lower, upper],
         "answer_key_found": answers,
+        "answer_fallback_found": fallback_answers,
         "parsed_candidates": len(candidate_rows),
         "candidates_pending_answer": sum(row["collection_status"] != "candidate" for row in candidate_rows),
         "review_rule": "OCR candidates require page-image and official-answer verification before acceptance.",
