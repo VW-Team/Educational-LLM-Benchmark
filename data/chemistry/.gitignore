@@ -1,0 +1,6 @@
+raw_sources/*
+!raw_sources/.gitkeep
+assets/*
+!assets/.gitkeep
+audit/*
+!audit/.gitkeep
