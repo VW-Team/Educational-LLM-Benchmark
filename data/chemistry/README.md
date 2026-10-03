@@ -77,3 +77,20 @@ python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM
 脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。
 
 福建首个文件是扫描型 PDF（83 页、无可用文本层）。它已作为可追溯的原始数据保存；下一步应以原页图为依据加入中文 OCR、题号/选项解析和官方答案配对。OCR 的结果只能进入 `candidate`，不能跳过复核直接进入测试集。
+
+## OCR、题目解析与答案配对
+
+安装一次本地 OCR 依赖（不上传试卷）：
+
+```powershell
+python -m pip install -r data/chemistry/scripts/requirements-ocr.txt
+```
+
+先查看配置页范围，再运行：
+
+```powershell
+python data/chemistry/scripts/ocr_extract_chemistry_items.py --source SRC_FJ_2025_CHEM --dry-run
+python data/chemistry/scripts/ocr_extract_chemistry_items.py --source SRC_FJ_2025_CHEM
+```
+
+脚本会将指定试卷页渲染为本地页图，对页图进行中文 OCR，保存每条 OCR 文本的坐标与置信度，并解析 1--10 道选择题的题干、A--D 选项和官方答案。结果保存在 `ocr/<source_id>/`：`candidates.csv` 是待复核题表，`ocr_lines.jsonl` 是 OCR 证据，`run_manifest.json` 记录运行参数和答案配对结果。任何选项不完整、官方答案缺失或 OCR 异常的题目都会标记为 `pending_answer`，不得直接并入正式测试集。

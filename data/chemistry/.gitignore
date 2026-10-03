@@ -6,3 +6,4 @@ audit/*
 !audit/.gitkeep
 !audit/download_manifest.csv
 scripts/__pycache__/
+ocr/

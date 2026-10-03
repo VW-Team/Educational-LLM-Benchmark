@@ -28,7 +28,14 @@
           "label": "2025年福建省初中学业水平考试试题与参考答案",
           "role": "paper_and_answer"
         }
-      ]
+      ],
+      "ocr": {
+        "question_pages": [52, 53],
+        "answer_pages": [58],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.0,
+        "answer_render_scale": 2.5
+      }
     }
   ]
 }
