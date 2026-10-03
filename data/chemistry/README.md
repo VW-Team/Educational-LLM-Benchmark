@@ -9,6 +9,8 @@ data/chemistry/
 ├── README.md
 ├── sources.csv                 # 一套试卷或一个来源一行
 ├── chem_items_candidate.csv    # 一道候选题一行
+├── config/public_sources.json   # 可采集公开来源的白名单
+├── scripts/fetch_public_exams.py# 官方公开附件采集器
 ├── raw_sources/                # 原始公开网页或 PDF，仅本地保存
 ├── assets/                     # 题图、表格、装置图，仅本地保存
 └── audit/                      # 后续保存去重与人工复核记录
@@ -27,6 +29,8 @@ data/chemistry/
 - 江西省 2025 年初中学业水平考试公开页：<https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/t1031780.shtml>
 - 福建省 2025 年初中学业水平考试试题与参考答案：<https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf>
 - 广西教育厅化学试卷结构及参考样卷：<https://jyt.gxzf.gov.cn/zntj/W020230131636745010670.pdf>
+
+江西页面当前因站点 TLS 证书异常可能被安全校验拒绝，采集器不会关闭证书校验。可先使用福建教育局的公开 PDF 跑通流程，再等待江西站点修复证书后采集。
 
 ### 2 抽取候选选择题
 
@@ -55,3 +59,19 @@ data/chemistry/
 ## 先做什么
 
 第一周只完成 60 道校准样本：江西真题 20 道、福建真题 20 道、广西样卷 20 道。先检查字段、图像、答案配对和知识点口径，再扩大到多地区、多年份。
+
+## 自动采集
+
+先运行试采集，确认即将下载的公开附件：
+
+```powershell
+python data/chemistry/scripts/fetch_public_exams.py --source SRC_JX_2025_CHEM --dry-run
+```
+
+确认后执行实际下载：
+
+```powershell
+python data/chemistry/scripts/fetch_public_exams.py --source SRC_JX_2025_CHEM
+```
+
+脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。

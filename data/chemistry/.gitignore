@@ -4,3 +4,4 @@ assets/*
 !assets/.gitkeep
 audit/*
 !audit/.gitkeep
+!audit/download_manifest.csv

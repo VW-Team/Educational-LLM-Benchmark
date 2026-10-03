@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "source_id": "SRC_JX_2025_CHEM",
+      "document_title": "2025年江西省初中学业水平考试化学试题卷及参考答案",
+      "publisher": "景德镇市人民政府公开页面",
+      "province": "江西",
+      "city": "景德镇",
+      "exam_year": "2025",
+      "exam_type": "初中学业水平考试",
+      "page_url": "https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/t1031780.shtml",
+      "allowed_domains": ["jdz.gov.cn"],
+      "include_patterns": ["化学试题卷", "化学试题卷答案"]
+    },
+    {
+      "source_id": "SRC_FJ_2025_CHEM",
+      "document_title": "2025年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开文件",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2025",
+      "exam_type": "初中学业水平考试",
+      "publish_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "document_urls": [
+        {
+          "url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf",
+          "label": "2025年福建省初中学业水平考试试题与参考答案",
+          "role": "paper_and_answer"
+        }
+      ]
+    }
+  ]
+}
