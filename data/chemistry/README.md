@@ -65,13 +65,15 @@ data/chemistry/
 先运行试采集，确认即将下载的公开附件：
 
 ```powershell
-python data/chemistry/scripts/fetch_public_exams.py --source SRC_JX_2025_CHEM --dry-run
+python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM --dry-run
 ```
 
 确认后执行实际下载：
 
 ```powershell
-python data/chemistry/scripts/fetch_public_exams.py --source SRC_JX_2025_CHEM
+python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM
 ```
 
 脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。
+
+福建首个文件是扫描型 PDF（83 页、无可用文本层）。它已作为可追溯的原始数据保存；下一步应以原页图为依据加入中文 OCR、题号/选项解析和官方答案配对。OCR 的结果只能进入 `candidate`，不能跳过复核直接进入测试集。
