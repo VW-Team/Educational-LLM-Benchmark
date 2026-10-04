@@ -107,6 +107,44 @@ def parse_answer_key(text: str, lower: int, upper: int) -> dict[int, str]:
     return answers
 
 
+def parse_answer_grid(lines: list[dict[str, Any]], lower: int, upper: int) -> dict[int, str]:
+    """Parse answer keys laid out as ``题号 | 1 ... n / 答案 | A ... D`` grids.
+
+    This uses only OCR tokens and their source ordering.  A block is accepted
+    only when its number and answer cells have the same count, so a partial
+    table cannot silently manufacture an answer mapping.
+    """
+    answers: dict[int, str] = {}
+    tokens = [str(line["text"]).strip() for line in lines]
+    for start, token in enumerate(tokens):
+        if "题号" not in token:
+            continue
+        answer_marker = next(
+            (index for index in range(start + 1, len(tokens)) if "答案" in tokens[index]),
+            None,
+        )
+        if answer_marker is None:
+            continue
+        numbers = [
+            int(value)
+            for value in tokens[start + 1 : answer_marker]
+            if re.fullmatch(r"[1-9]\d?", value)
+        ]
+        choices: list[str] = []
+        for value in tokens[answer_marker + 1 :]:
+            if "题号" in value:
+                break
+            if re.fullmatch(r"[A-D]", value):
+                choices.append(value)
+                if len(choices) == len(numbers):
+                    break
+        if numbers and len(numbers) == len(choices):
+            for number, choice in zip(numbers, choices):
+                if lower <= number <= upper:
+                    answers[number] = choice
+    return answers
+
+
 def parse_options(question_text: str) -> tuple[str, dict[str, str], str | None]:
     matches = list(OPTION_RE.finditer(question_text))
     labels = [match.group("label") for match in matches]
@@ -299,6 +337,9 @@ def main() -> int:
 
     answer_text = "\n".join(page_text(page_lines[number]) for number in answer_pages)
     answers = parse_answer_key(answer_text, lower, upper)
+    if ocr_config.get("answer_key_layout") == "table_grid":
+        answer_lines = [line for page_number in answer_pages for line in page_lines[page_number]]
+        answers.update(parse_answer_grid(answer_lines, lower, upper))
     fallback_answers = fallback_answer_cells(
         engine, page_images, ocr_config.get("answer_fallback_cells", [])
     )

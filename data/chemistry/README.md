@@ -28,7 +28,7 @@ data/chemistry/
 
 - 江西省 2025 年初中学业水平考试公开页：<https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/t1031780.shtml>
 - 福建省 2025 年初中学业水平考试试题与参考答案：<https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf>
-- 广西教育厅化学试卷结构及参考样卷：<https://jyt.gxzf.gov.cn/zntj/W020230131636745010670.pdf>
+- 广西壮族自治区招生考试院 2023 年化学试卷结构及参考样卷：<https://www.gxeea.cn/gallary/upload_images/1013_28875_1674027516429.pdf>
 
 江西页面当前因站点 TLS 证书异常可能被安全校验拒绝，采集器不会关闭证书校验。可先使用福建教育局的公开 PDF 跑通流程，再等待江西站点修复证书后采集。
 
@@ -58,7 +58,7 @@ data/chemistry/
 
 ## 先做什么
 
-第一周只完成 60 道校准样本：江西真题 20 道、福建真题 20 道、广西样卷 20 道。先检查字段、图像、答案配对和知识点口径，再扩大到多地区、多年份。
+第一周先以已跑通的福建真题和广西官方参考样卷做校准：目前共得到 50 道带官方答案的候选单选题。福建卷与广西样卷必须分开标记来源性质；先检查字段、图像、答案配对和知识点口径，再扩大到多地区、多年份。
 
 ## 自动采集
 
@@ -76,7 +76,7 @@ python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM
 
 脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。
 
-当前已配置并跑通 OCR 的官方化学卷为 `SRC_FJ_2025_CHEM`、`SRC_FJ_2021_CHEM`、`SRC_FJ_2020_CHEM`。运行时只需替换 `--source` 的值；每套卷的题目页、答案页、渲染精度与必要的答案格回退 OCR 都记录在白名单配置中。
+当前已配置并跑通 OCR 的官方化学卷为 `SRC_FJ_2025_CHEM`、`SRC_FJ_2021_CHEM`、`SRC_FJ_2020_CHEM`，以及 `SRC_GX_2023_CHEM_SAMPLE`（广西官方参考样卷，非真实历年卷）。运行时只需替换 `--source` 的值；每套卷的题目页、答案页、渲染精度与必要的答案格回退 OCR 都记录在白名单配置中。
 
 福建首个文件是扫描型 PDF（83 页、无可用文本层）。它已作为可追溯的原始数据保存；下一步应以原页图为依据加入中文 OCR、题号/选项解析和官方答案配对。OCR 的结果只能进入 `candidate`，不能跳过复核直接进入测试集。
 
@@ -95,4 +95,4 @@ python data/chemistry/scripts/ocr_extract_chemistry_items.py --source SRC_FJ_202
 python data/chemistry/scripts/ocr_extract_chemistry_items.py --source SRC_FJ_2025_CHEM
 ```
 
-脚本会将指定试卷页渲染为本地页图，对页图进行中文 OCR，保存每条 OCR 文本的坐标与置信度，并解析 1--10 道选择题的题干、A--D 选项和官方答案。结果保存在 `ocr/<source_id>/`：`candidates.csv` 是待复核题表，`ocr_lines.jsonl` 是 OCR 证据，`run_manifest.json` 记录运行参数和答案配对结果。任何选项不完整、官方答案缺失或 OCR 异常的题目都会标记为 `pending_answer`，不得直接并入正式测试集。
+脚本会将指定试卷页渲染为本地页图，对页图进行中文 OCR，保存每条 OCR 文本的坐标与置信度，并解析选择题的题干、A--D 选项和官方答案。它同时支持常见的“题号—答案”横向表格配对；结果保存在 `ocr/<source_id>/`：`candidates.csv` 是待复核题表，`ocr_lines.jsonl` 是 OCR 证据，`run_manifest.json` 记录运行参数和答案配对结果。任何选项不完整、官方答案缺失或 OCR 异常的题目都会标记为 `pending_answer`，不得直接并入正式测试集。

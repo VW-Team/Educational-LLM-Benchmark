@@ -93,6 +93,32 @@
           }
         ]
       }
+    },
+    {
+      "source_id": "SRC_GX_2023_CHEM_SAMPLE",
+      "document_title": "2023年广西初中学业水平考试化学试题试卷结构及参考样卷",
+      "publisher": "广西壮族自治区招生考试院公开文件",
+      "province": "广西",
+      "city": "",
+      "exam_year": "2023",
+      "exam_type": "初中学业水平考试参考样卷",
+      "publish_url": "https://www.gxeea.cn/gallary/upload_images/1013_28875_1674027516429.pdf",
+      "allowed_domains": ["www.gxeea.cn"],
+      "document_urls": [
+        {
+          "url": "https://www.gxeea.cn/gallary/upload_images/1013_28875_1674027516429.pdf",
+          "label": "2023年广西初中学业水平考试化学试题试卷结构及参考样卷",
+          "role": "paper_and_answer"
+        }
+      ],
+      "ocr": {
+        "question_pages": [2, 3],
+        "answer_pages": [8],
+        "selection_question_range": [1, 20],
+        "answer_key_layout": "table_grid",
+        "render_scale": 2.5,
+        "answer_render_scale": 4.0
+      }
     }
   ]
 }
