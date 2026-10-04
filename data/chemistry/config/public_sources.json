@@ -2,9 +2,12 @@
   "batches": [
     {
       "batch_id": "multi_province_chemistry",
-      "description": "福建、江西与广西的公开化学来源；包含参考样卷，结果需按来源性质分层。",
+      "description": "福建、山东、江西与广西的公开化学来源；包含参考样卷和分析样稿，结果需按来源性质分层。",
       "source_ids": [
         "SRC_FJ_2025_CHEM",
+        "SRC_FJ_2024_CHEM",
+        "SRC_FJ_2023_CHEM",
+        "SRC_FJ_2022_CHEM",
         "SRC_FJ_2021_CHEM",
         "SRC_FJ_2020_CHEM",
         "SRC_SD_2025_CHEM_ANALYSIS_SAMPLE",
@@ -17,9 +20,11 @@
       "description": "仅真实公开考试卷；江西来源若 TLS 或 robots 校验失败会记录失败并继续其他来源。",
       "source_ids": [
         "SRC_FJ_2025_CHEM",
+        "SRC_FJ_2024_CHEM",
+        "SRC_FJ_2023_CHEM",
+        "SRC_FJ_2022_CHEM",
         "SRC_FJ_2021_CHEM",
         "SRC_FJ_2020_CHEM",
-        "SRC_SD_2025_CHEM_ANALYSIS_SAMPLE",
         "SRC_JX_2025_CHEM"
       ]
     }
@@ -48,6 +53,69 @@
       "page_url": "https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/t1031780.shtml",
       "allowed_domains": ["jdz.gov.cn"],
       "include_patterns": ["化学试题卷", "化学试题卷答案"]
+    },
+    {
+      "source_id": "SRC_FJ_2022_CHEM",
+      "document_title": "2022年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开页面",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2022",
+      "exam_type": "初中学业水平考试",
+      "page_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202206/t20220627_4386935.htm",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "document_urls": [
+        {
+          "url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202206/P020220627476637861255.pdf",
+          "label": "2022年福建中考合订本（无地理、生物）",
+          "role": "paper_and_answer"
+        }
+      ],
+      "ocr": {
+        "question_pages": [38, 39, 40],
+        "answer_pages": [43],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.5,
+        "answer_render_scale": 3.0
+      }
+    },
+    {
+      "source_id": "SRC_FJ_2023_CHEM",
+      "document_title": "2023年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开页面",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2023",
+      "exam_type": "初中学业水平考试",
+      "page_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202306/t20230626_4626661.htm",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "include_patterns": ["2023年福建中考合订本"],
+      "ocr": {
+        "question_pages": [50, 51],
+        "answer_pages": [56],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.5,
+        "answer_render_scale": 3.0
+      }
+    },
+    {
+      "source_id": "SRC_FJ_2024_CHEM",
+      "document_title": "2024年福建省初中学业水平考试化学试题与参考答案",
+      "publisher": "福州市教育局公开页面",
+      "province": "福建",
+      "city": "福州",
+      "exam_year": "2024",
+      "exam_type": "初中学业水平考试",
+      "page_url": "https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/tzgg/202406/t20240621_4847383.htm",
+      "allowed_domains": ["jyj.fuzhou.gov.cn"],
+      "include_patterns": ["2024年福建中考合订本"],
+      "ocr": {
+        "question_pages": [50, 51, 52],
+        "answer_pages": [57],
+        "selection_question_range": [1, 10],
+        "render_scale": 2.5,
+        "answer_render_scale": 3.0
+      }
     },
     {
       "source_id": "SRC_FJ_2025_CHEM",

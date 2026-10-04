@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "config" / "public_sources.json"
 RAW_DIR = ROOT / "raw_sources"
 OCR_DIR = ROOT / "ocr"
+DOWNLOAD_MANIFEST_PATH = ROOT / "audit" / "download_manifest.csv"
 
 QUESTION_RE = re.compile(r"(?m)(?:^|\n)\s*(?P<number>[1-9]\d?)\s*[\.．、]")
 OPTION_RE = re.compile(r"(?<![A-Za-z])(?P<label>[A-D])\s*[\.．、]")
@@ -60,6 +61,26 @@ def source_pdf(source: dict[str, Any], override: str | None) -> Path:
     if override:
         path = Path(override)
     else:
+        # The source identifier can have stale or failed-download files in the
+        # local cache. Prefer the audited manifest, so OCR always uses the
+        # exact file whose URL and SHA-256 have been recorded for this source.
+        manifest_matches: list[Path] = []
+        if DOWNLOAD_MANIFEST_PATH.is_file():
+            with DOWNLOAD_MANIFEST_PATH.open(encoding="utf-8", newline="") as handle:
+                for row in csv.DictReader(handle):
+                    if row.get("source_id") != source["source_id"]:
+                        continue
+                    local_file = (row.get("local_file") or "").strip()
+                    if local_file:
+                        manifest_matches.append(ROOT / Path(local_file))
+        existing_manifest_files = [path for path in manifest_matches if path.is_file()]
+        if len(existing_manifest_files) == 1:
+            return existing_manifest_files[0]
+        if len(existing_manifest_files) > 1:
+            raise FileNotFoundError(
+                f"Expected one audited PDF for {source['source_id']}; "
+                f"found {len(existing_manifest_files)} manifest entries"
+            )
         prefix = f"{source['source_id']}__"
         files = sorted(RAW_DIR.glob(f"{prefix}*.pdf"))
         if len(files) != 1:
