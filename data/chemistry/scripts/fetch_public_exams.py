@@ -13,6 +13,7 @@ import csv
 import hashlib
 import json
 import re
+import sys
 import time
 import urllib.error
 import urllib.parse
@@ -29,6 +30,7 @@ CONFIG_PATH = ROOT / "config" / "public_sources.json"
 RAW_DIR = ROOT / "raw_sources"
 SOURCES_CSV = ROOT / "sources.csv"
 MANIFEST_CSV = ROOT / "audit" / "download_manifest.csv"
+RUN_SUMMARY = ROOT / "audit" / "batch_run_summary.jsonl"
 USER_AGENT = "Educational-LLM-Benchmark-Research/0.1 (course-project; contact: repository-maintainer)"
 
 
@@ -64,6 +66,13 @@ class Resource:
     url: str
     label: str
     role: str
+
+
+@dataclass(frozen=True)
+class CollectResult:
+    found: int
+    downloaded: int
+    skipped_existing: int
 
 
 def domain_allowed(url: str, domains: Iterable[str]) -> bool:
@@ -138,22 +147,42 @@ def append_csv(path: Path, fieldnames: list[str], row: dict, key_fields: tuple[s
         writer.writerow({field: row.get(field, "") for field in fieldnames})
 
 
-def load_sources() -> list[dict]:
+def load_config() -> dict:
     with CONFIG_PATH.open("r", encoding="utf-8") as handle:
-        return json.load(handle)["sources"]
+        return json.load(handle)
 
 
-def selected_sources(source_id: str | None) -> list[dict]:
-    sources = load_sources()
-    if source_id is None:
+def selected_sources(source_ids: list[str] | None, batch_id: str | None, all_sources: bool) -> list[dict]:
+    config = load_config()
+    sources = config["sources"]
+    by_id = {source["source_id"]: source for source in sources}
+    if all_sources:
         return sources
-    matches = [source for source in sources if source["source_id"] == source_id]
-    if not matches:
-        raise SystemExit(f"未找到 source_id：{source_id}")
-    return matches
+    requested_ids = source_ids or []
+    if batch_id:
+        batches = {batch["batch_id"]: batch for batch in config.get("batches", [])}
+        batch = batches.get(batch_id)
+        if batch is None:
+            available = ", ".join(sorted(batches)) or "（尚未配置批次）"
+            raise SystemExit(f"未找到 batch_id：{batch_id}；可用批次：{available}")
+        requested_ids = batch["source_ids"]
+    if not requested_ids:
+        raise SystemExit("请使用 --source、--batch 或 --all 明确选择采集范围。")
+
+    unknown = [source_id for source_id in requested_ids if source_id not in by_id]
+    if unknown:
+        raise SystemExit(f"配置引用了不存在的 source_id：{', '.join(unknown)}")
+    # Keep the configured/requested ordering, while avoiding duplicate downloads.
+    selected: list[dict] = []
+    seen: set[str] = set()
+    for source_id in requested_ids:
+        if source_id not in seen:
+            selected.append(by_id[source_id])
+            seen.add(source_id)
+    return selected
 
 
-def collect(source: dict, delay: float, dry_run: bool) -> int:
+def collect(source: dict, delay: float, dry_run: bool, refresh: bool) -> CollectResult:
     page_url = source.get("page_url") or source["publish_url"]
     if "document_urls" in source:
         resources = [Resource(item["url"], item["label"], item["role"]) for item in source["document_urls"]]
@@ -169,6 +198,8 @@ def collect(source: dict, delay: float, dry_run: bool) -> int:
         raise RuntimeError(f"未在页面中找到与 include_patterns 匹配的公开附件：{page_url}")
 
     print(f"{source['source_id']}：发现 {len(resources)} 个公开附件")
+    downloaded = 0
+    skipped_existing = 0
     for index, resource in enumerate(resources, start=1):
         if not domain_allowed(resource.url, source["allowed_domains"]):
             raise RuntimeError(f"附件不在白名单域名中：{resource.url}")
@@ -177,12 +208,17 @@ def collect(source: dict, delay: float, dry_run: bool) -> int:
         print(f"  [{resource.role}] {resource.label} -> {filename}")
         if dry_run:
             continue
+        destination = RAW_DIR / filename
+        if destination.exists() and not refresh:
+            print("    已存在，跳过（如需重新下载请传 --refresh）")
+            skipped_existing += 1
+            continue
         time.sleep(delay)
         payload, content_type = fetch(resource.url)
         if not (payload.startswith(b"%PDF") or "pdf" in content_type or resource.url.lower().endswith(".pdf")):
             raise RuntimeError(f"附件不是可识别的 PDF：{resource.url}")
-        destination = RAW_DIR / filename
         destination.write_bytes(payload)
+        downloaded += 1
         digest = sha256(payload)
         append_csv(
             MANIFEST_CSV,
@@ -207,22 +243,54 @@ def collect(source: dict, delay: float, dry_run: bool) -> int:
             },
             ("source_id", "download_url"),
         )
-    return len(resources)
+    return CollectResult(len(resources), downloaded, skipped_existing)
+
+
+def append_run_summary(rows: list[dict]) -> None:
+    """Keep an ignored local audit trail for a multi-source run."""
+    with RUN_SUMMARY.open("a", encoding="utf-8") as handle:
+        for row in rows:
+            handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Collect public chemistry exam attachments from allow-listed source pages.")
-    parser.add_argument("--source", help="Only run one source_id from config/public_sources.json")
+    target = parser.add_mutually_exclusive_group()
+    target.add_argument("--source", action="append", metavar="SOURCE_ID", help="Run one source; repeat to select several")
+    target.add_argument("--batch", metavar="BATCH_ID", help="Run one configured multi-source batch")
+    target.add_argument("--all", action="store_true", help="Run every configured source, including reference samples")
     parser.add_argument("--delay", type=float, default=3.0, help="Seconds between attachment downloads; default: 3")
     parser.add_argument("--dry-run", action="store_true", help="Discover matching public attachments without downloading")
+    parser.add_argument("--refresh", action="store_true", help="Re-download files that already exist locally")
     args = parser.parse_args()
 
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     MANIFEST_CSV.parent.mkdir(parents=True, exist_ok=True)
-    total = 0
-    for source in selected_sources(args.source):
-        total += collect(source, args.delay, args.dry_run)
-    print(f"完成：处理 {total} 个公开附件。")
+    summaries: list[dict] = []
+    total_found = total_downloaded = total_skipped = 0
+    for source in selected_sources(args.source, args.batch, args.all):
+        try:
+            result = collect(source, args.delay, args.dry_run, args.refresh)
+            total_found += result.found
+            total_downloaded += result.downloaded
+            total_skipped += result.skipped_existing
+            summaries.append({
+                "run_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "batch_id": args.batch or "",
+                "source_id": source["source_id"], "status": "ok", "found": result.found,
+                "downloaded": result.downloaded, "skipped_existing": result.skipped_existing, "error": "",
+            })
+        except (RuntimeError, urllib.error.URLError, TimeoutError, ValueError) as exc:
+            print(f"{source['source_id']}：失败，但将继续下一个来源：{exc}", file=sys.stderr)
+            summaries.append({
+                "run_at": time.strftime("%Y-%m-%dT%H:%M:%S"), "batch_id": args.batch or "",
+                "source_id": source["source_id"], "status": "failed", "found": 0,
+                "downloaded": 0, "skipped_existing": 0, "error": str(exc),
+            })
+    append_run_summary(summaries)
+    failed = sum(row["status"] == "failed" for row in summaries)
+    print(f"完成：发现 {total_found} 个公开附件；下载 {total_downloaded} 个；跳过已存在 {total_skipped} 个；失败来源 {failed} 个。")
+    if failed:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

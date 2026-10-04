@@ -28,6 +28,7 @@ data/chemistry/
 
 - 江西省 2025 年初中学业水平考试公开页：<https://jdz.gov.cn/zwzx/ztbd/ggqsydw/gzdt/t1031780.shtml>
 - 福建省 2025 年初中学业水平考试试题与参考答案：<https://jyj.fuzhou.gov.cn/zwgk/cswz/fzygzz/zlxz/202506/P020250621484775049990.pdf>
+- 山东省教育招生考试院 2025 年化学试题分析公开样稿：<https://www.sdzk.cn/NewsInfo.aspx?NewsID=6936>
 - 广西壮族自治区招生考试院 2023 年化学试卷结构及参考样卷：<https://www.gxeea.cn/gallary/upload_images/1013_28875_1674027516429.pdf>
 
 江西页面当前因站点 TLS 证书异常可能被安全校验拒绝，采集器不会关闭证书校验。可先使用福建教育局的公开 PDF 跑通流程，再等待江西站点修复证书后采集。
@@ -58,7 +59,7 @@ data/chemistry/
 
 ## 先做什么
 
-第一周先以已跑通的福建真题和广西官方参考样卷做校准：目前共得到 50 道带官方答案的候选单选题。福建卷与广西样卷必须分开标记来源性质；先检查字段、图像、答案配对和知识点口径，再扩大到多地区、多年份。
+第一周先以已跑通的福建真题、山东公开试题分析样稿和广西官方参考样卷做校准：目前福建与广西共得到 50 道带官方答案的候选单选题。山东分析样稿与广西样卷都必须和真实历年卷分开标记来源性质；先检查字段、图像、答案配对和知识点口径，再扩大到多地区、多年份。
 
 ## 自动采集
 
@@ -75,6 +76,29 @@ python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM
 ```
 
 脚本只处理 `config/public_sources.json` 中的白名单页面；会检查 robots.txt、使用固定访问间隔、仅下载页面已经公开链接的附件，并记录下载 URL、哈希和本地文件名。要添加一个新地区时，先人工确认其页面公开、附件完整且站点允许采集，再在配置文件增加来源记录。
+
+### 多省份批量运行
+
+来源配置中的 `batches` 是可审计的省份批次。先做一次不下载的发现与安全检查：
+
+```powershell
+python data/chemistry/scripts/fetch_public_exams.py --batch multi_province_chemistry --dry-run
+```
+
+确认后执行批量下载：
+
+```powershell
+python data/chemistry/scripts/fetch_public_exams.py --batch multi_province_chemistry
+```
+
+也可以只取真实考试卷，或临时组合多个来源：
+
+```powershell
+python data/chemistry/scripts/fetch_public_exams.py --batch official_chemistry_exams_only
+python data/chemistry/scripts/fetch_public_exams.py --source SRC_FJ_2025_CHEM --source SRC_GX_2023_CHEM_SAMPLE
+```
+
+批次会逐个来源执行；一个来源因 robots、TLS 或附件异常失败时，其他来源仍会继续。每次运行的成功/失败/跳过统计仅保存在本地 `audit/batch_run_summary.jsonl`，不会提交原题或原始文件。已下载的文件默认跳过，只有明确传入 `--refresh` 才会重新下载。`--all` 会处理全部白名单来源，应只在审阅配置后使用。
 
 当前已配置并跑通 OCR 的官方化学卷为 `SRC_FJ_2025_CHEM`、`SRC_FJ_2021_CHEM`、`SRC_FJ_2020_CHEM`，以及 `SRC_GX_2023_CHEM_SAMPLE`（广西官方参考样卷，非真实历年卷）。运行时只需替换 `--source` 的值；每套卷的题目页、答案页、渲染精度与必要的答案格回退 OCR 都记录在白名单配置中。
 

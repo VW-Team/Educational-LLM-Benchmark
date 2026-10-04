@@ -1,5 +1,42 @@
 {
+  "batches": [
+    {
+      "batch_id": "multi_province_chemistry",
+      "description": "福建、江西与广西的公开化学来源；包含参考样卷，结果需按来源性质分层。",
+      "source_ids": [
+        "SRC_FJ_2025_CHEM",
+        "SRC_FJ_2021_CHEM",
+        "SRC_FJ_2020_CHEM",
+        "SRC_SD_2025_CHEM_ANALYSIS_SAMPLE",
+        "SRC_JX_2025_CHEM",
+        "SRC_GX_2023_CHEM_SAMPLE"
+      ]
+    },
+    {
+      "batch_id": "official_chemistry_exams_only",
+      "description": "仅真实公开考试卷；江西来源若 TLS 或 robots 校验失败会记录失败并继续其他来源。",
+      "source_ids": [
+        "SRC_FJ_2025_CHEM",
+        "SRC_FJ_2021_CHEM",
+        "SRC_FJ_2020_CHEM",
+        "SRC_SD_2025_CHEM_ANALYSIS_SAMPLE",
+        "SRC_JX_2025_CHEM"
+      ]
+    }
+  ],
   "sources": [
+    {
+      "source_id": "SRC_SD_2025_CHEM_ANALYSIS_SAMPLE",
+      "document_title": "2025年山东省初中学业水平考试省级统一命题化学试题分析样稿",
+      "publisher": "山东省教育招生考试院公开页面",
+      "province": "山东",
+      "city": "",
+      "exam_year": "2025",
+      "exam_type": "初中学业水平考试省级统一命题试题分析样稿",
+      "page_url": "https://www.sdzk.cn/NewsInfo.aspx?NewsID=6936",
+      "allowed_domains": ["www.sdzk.cn", "cdn.sdzk.cn"],
+      "include_patterns": ["化学试题分析样稿"]
+    },
     {
       "source_id": "SRC_JX_2025_CHEM",
       "document_title": "2025年江西省初中学业水平考试化学试题卷及参考答案",
