@@ -13,7 +13,10 @@ import csv
 import hashlib
 import json
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -125,12 +128,43 @@ def find_resources(source: dict, page_bytes: bytes) -> list[Resource]:
 
 
 def safe_name(source_id: str, role: str, index: int, url: str) -> str:
-    suffix = ".pdf" if urllib.parse.urlparse(url).path.lower().endswith(".pdf") else ".bin"
+    path = urllib.parse.urlparse(url).path.lower()
+    if path.endswith(".pdf"):
+        suffix = ".pdf"
+    elif path.endswith(".rar"):
+        suffix = ".rar"
+    else:
+        suffix = ".bin"
     return f"{source_id}__{role}_{index}{suffix}"
 
 
 def sha256(payload: bytes) -> str:
     return hashlib.sha256(payload).hexdigest()
+
+
+def extract_unique_pdf_from_rar(archive: Path, destination: Path) -> None:
+    """Extract one PDF from a public RAR with the system tar reader.
+
+    The archive itself remains the recorded primary source.  Refuse archives
+    containing zero or multiple PDFs so a local cache cannot silently select a
+    different document.
+    """
+    tar = shutil.which("tar")
+    if tar is None:
+        raise RuntimeError("本机缺少 tar，无法从已下载的 RAR 中安全抽取唯一 PDF")
+    with tempfile.TemporaryDirectory(prefix="chemistry-rar-") as temporary:
+        result = subprocess.run(
+            [tar, "-xf", str(archive), "-C", temporary],
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        if result.returncode != 0:
+            raise RuntimeError(f"RAR 解压失败：{result.stderr.strip() or result.stdout.strip()}")
+        pdfs = [path for path in Path(temporary).rglob("*") if path.is_file() and path.suffix.lower() == ".pdf"]
+        if len(pdfs) != 1:
+            raise RuntimeError(f"RAR 中应且仅应包含一个 PDF，实际找到 {len(pdfs)} 个")
+        shutil.copy2(pdfs[0], destination)
 
 
 def append_csv(path: Path, fieldnames: list[str], row: dict, key_fields: tuple[str, ...]) -> None:
@@ -215,9 +249,15 @@ def collect(source: dict, delay: float, dry_run: bool, refresh: bool) -> Collect
             continue
         time.sleep(delay)
         payload, content_type = fetch(resource.url)
-        if not (payload.startswith(b"%PDF") or "pdf" in content_type or resource.url.lower().endswith(".pdf")):
-            raise RuntimeError(f"附件不是可识别的 PDF：{resource.url}")
+        is_pdf = payload.startswith(b"%PDF") or "pdf" in content_type or resource.url.lower().endswith(".pdf")
+        is_rar = payload.startswith(b"Rar!\x1a\x07") or resource.url.lower().endswith(".rar")
+        if not (is_pdf or is_rar):
+            raise RuntimeError(f"附件不是可识别的 PDF 或 RAR 压缩包：{resource.url}")
         destination.write_bytes(payload)
+        if is_rar and source.get("extract_pdf_from_archive"):
+            extracted = RAW_DIR / f"{source['source_id']}__paper_and_answer_1.pdf"
+            extract_unique_pdf_from_rar(destination, extracted)
+            print(f"    已抽取唯一 PDF -> {extracted.name}")
         downloaded += 1
         digest = sha256(payload)
         append_csv(

@@ -73,7 +73,9 @@ def source_pdf(source: dict[str, Any], override: str | None) -> Path:
                     local_file = (row.get("local_file") or "").strip()
                     if local_file:
                         manifest_matches.append(ROOT / Path(local_file))
-        existing_manifest_files = [path for path in manifest_matches if path.is_file()]
+        existing_manifest_files = [
+            path for path in manifest_matches if path.is_file() and path.suffix.lower() == ".pdf"
+        ]
         if len(existing_manifest_files) == 1:
             return existing_manifest_files[0]
         if len(existing_manifest_files) > 1:
