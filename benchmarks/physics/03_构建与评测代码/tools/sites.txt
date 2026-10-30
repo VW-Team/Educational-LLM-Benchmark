@@ -1,0 +1,26 @@
+# 省级教育考试机构官网（省份 首页地址）——用于发现中考物理试卷公开页
+福建 https://www.eeafj.cn/
+江西 http://www.jxeea.cn/
+陕西 https://www.sneea.cn/
+云南 https://www.ynzs.cn/
+安徽 https://www.ahzsks.cn/
+河南 http://www.haeea.cn/
+河北 http://www.hebeea.edu.cn/
+广东 https://eea.gd.gov.cn/
+广西 https://www.gxeea.cn/
+宁夏 https://www.nxjyks.cn/
+新疆 https://www.xjzk.gov.cn/
+内蒙古 https://www.nm.zsks.cn/
+北京 https://www.bjeea.cn/
+天津 http://www.zhaokao.net/
+上海 https://www.shmeea.edu.cn/
+重庆 https://www.cqksy.cn/
+江苏 https://www.jseea.cn/
+浙江 https://www.zjzs.net/
+湖北 http://www.hbea.edu.cn/
+山东 https://www.sdzk.cn/
+四川 https://www.sceea.cn/
+贵州 http://zsksy.guizhou.gov.cn/
+黑龙江 https://www.lzk.hl.cn/
+吉林 http://www.jleea.com.cn/
+辽宁 https://www.lnzsks.com/

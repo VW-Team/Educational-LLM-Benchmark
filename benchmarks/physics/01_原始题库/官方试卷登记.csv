@@ -1,0 +1,8 @@
+paper_id,source_id,title,year,region,source_url,collect_date,pdf,questions_jsonl,lines_jsonl
+HL2022,SRC-PHY-001,海南省2022年初中学业水平考试物理,2022,海南省,http://ea.hainan.gov.cn/ywdt/mtpj/202206/t20220628_3219112.html,2026-10-08,SRC-PHY-001_2022海南中考物理.pdf,hl2022.jsonl,hl2022_ocr.jsonl
+HL2019,SRC-PHY-002,海南省2019年初中学业水平考试物理,2019,海南省,http://ea.hainan.gov.cn/ywdt/mtpj/201906/t20190628_2620066.html,2026-10-08,SRC-PHY-002_2019海南中考物理_试题.pdf,hl2019.jsonl,hl2019_ans_ocr.jsonl
+HL2021,SRC-PHY-003,海南省2021年初中学业水平考试物理,2021,海南省,http://ea.hainan.gov.cn/ywdt/mtpj/202106/t20210627_3000624.html,2026-10-08,SRC-PHY-003_2021海南中考物理_试题答案评分标准.pdf,hl2021.jsonl,hl2021_ocr.jsonl
+FJ2023,SRC-PHY-004,福建省2023年初中学业水平考试物理,2023,福建省,http://jyj.putian.gov.cn/xxgk/gggs/202306/t20230626_1834639.htm,2026-10-08,SRC-PHY-004_2023福建中考物理（抽自合订本）.pdf,fj2023.jsonl,fj2023_ocr.jsonl
+FJ2024,SRC-PHY-005,福建省2024年初中学业水平考试物理,2024,福建省,http://smjy.sm.gov.cn/gzdt/zsks/zkzz/202406/t20240621_2036544.htm,2026-10-08,SRC-PHY-005_2024福建中考物理（图片版）.pdf,fj2024.jsonl,fj2024_ocr.jsonl
+FJ2025,SRC-PHY-006,福建省2025年初中学业水平考试物理,2025,福建省,http://smjy.sm.gov.cn/gzdt/zsks/zkzz/202506/t20250621_2132767.htm,2026-10-08,SRC-PHY-006_2025福建中考物理（图片版）.pdf,fj2025.jsonl,fj2025_ocr.jsonl
+FJ2022,SRC-PHY-007,福建省2022年初中学业水平考试物理,2022,福建省,http://smjy.sm.gov.cn/gzdt/zsks/zkzz/202206/t20220627_1801035.htm,2026-10-08,SRC-PHY-007_2022福建中考物理（图片版）.pdf,fj2022.jsonl,fj2022_ocr.jsonl

@@ -1,0 +1,59 @@
+_configuration_status: four_multimodal_models_example_no_credentials
+_notes: DeepSeek Flash plus three models on the user-specified Qianwen endpoint. Qwen3-VL-Plus
+  and DeepSeek Pro retired. qwen provider names the shared gateway, including the
+  ZHIPU model. Course concurrency is 1. Keys remain local.
+defaults:
+  temperature: 0
+  max_tokens: 16384
+  timeout_s: 300
+  retries: 3
+  concurrency: 2
+  max_image_side: 1024
+providers:
+  deepseek:
+    base_url: https://api.deepseek.com
+    api_key: ''
+    models:
+    - name: deepseek-flash
+      vision: true
+      generation:
+        thinking:
+          type: enabled
+        reasoning_effort: high
+        temperature: null
+      evaluation_role: multimodal_main
+      interface_status: example_requires_own_account_validation
+    api_key_env: DEEPSEEK_API_KEY
+  qwen:
+    base_url: https://maas.qianwenaiapi.com/compatible-mode/v1
+    api_key: ''
+    models:
+    - name: qwen3.8-max
+      vision: true
+      evaluation_role: multimodal_main
+      generation:
+        enable_thinking: true
+        thinking_budget: 8192
+        temperature: null
+      interface_status: example_requires_own_account_validation
+      parameter_note: thinking_budget=8192 maps to medium reasoning effort per provider
+        docs; no simultaneous reasoning_effort field.
+    - name: qwen3.8-flash
+      vision: true
+      evaluation_role: multimodal_main
+      generation:
+        enable_thinking: true
+        thinking_budget: 8192
+        temperature: null
+      interface_status: example_requires_own_account_validation
+      parameter_note: thinking_budget=8192 maps to medium reasoning effort per provider
+        docs; no simultaneous reasoning_effort field.
+    - name: ZHIPU/GLM-5.3-Flash
+      vision: true
+      evaluation_role: multimodal_main
+      generation:
+        enable_thinking: true
+        reasoning_effort: high
+        temperature: null
+      interface_status: example_requires_own_account_validation
+    api_key_env: DASHSCOPE_API_KEY

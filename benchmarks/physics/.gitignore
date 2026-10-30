@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+03_构建与评测代码/eval/providers.yaml
+03_构建与评测代码/eval/providers.yml
+03_构建与评测代码/eval/providers.json
+04_评测结果/复算结果/

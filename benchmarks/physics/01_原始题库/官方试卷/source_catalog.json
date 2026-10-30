@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-10-14T09:03:07.907994+08:00",
+  "description": "只登记原件位置；未复制或改写原始教辅。许可状态需逐来源核定。",
+  "sources": [
+    {
+      "kind": "official_pdf",
+      "root": ".",
+      "file_count": 8,
+      "files": [
+        {
+          "path": "SRC-PHY-001_2022海南中考物理.pdf",
+          "bytes": 9062287,
+          "sha256": "636e676f9cb50a2fd3547ad63ce76f2dd1f1d8aeedd1f225ab631721b1aac292"
+        },
+        {
+          "path": "SRC-PHY-002_2019海南中考物理_答案与评分标准.pdf",
+          "bytes": 745577,
+          "sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c"
+        },
+        {
+          "path": "SRC-PHY-002_2019海南中考物理_试题.pdf",
+          "bytes": 874215,
+          "sha256": "ae6491c7b2ebf182ea59142db21f87f890af8692d33bd309d7e7b0b65ac78785"
+        },
+        {
+          "path": "SRC-PHY-003_2021海南中考物理_试题答案评分标准.pdf",
+          "bytes": 2571339,
+          "sha256": "d6846aeef2c4f9f08d85e3d1d0397bf1f0d287a663031081932d9e6cd13410da"
+        },
+        {
+          "path": "SRC-PHY-004_2023福建中考物理（抽自合订本）.pdf",
+          "bytes": 14449227,
+          "sha256": "79e54f6fced34543e2441c5d6194d672558f1d8671305cdb8cc3f0cfb46e3624"
+        },
+        {
+          "path": "SRC-PHY-005_2024福建中考物理（图片版）.pdf",
+          "bytes": 2854242,
+          "sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be"
+        },
+        {
+          "path": "SRC-PHY-006_2025福建中考物理（图片版）.pdf",
+          "bytes": 6227744,
+          "sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615"
+        },
+        {
+          "path": "SRC-PHY-007_2022福建中考物理（图片版）.pdf",
+          "bytes": 13049973,
+          "sha256": "3dfeb3f15b22908840312eeecd67ccac53f845f2672f5e55660888789c0e9d29"
+        }
+      ]
+    },
+    {
+      "kind": "purchased_local_collection",
+      "root": "D:\\edu_benchmark\\人教版初中物理试卷合集",
+      "file_count": 3530,
+      "total_bytes": 4785462849,
+      "hash_manifest": "../audit/workspace_20261014/before.json",
+      "manifest_field": "source_files",
+      "redistribution_status": "not_confirmed"
+    }
+  ]
+}

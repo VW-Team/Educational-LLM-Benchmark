@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>物理认知难度核对表</title>
+<style>
+:root{--bg:#f6f7f9;--line:#e3e6ea;--ink:#1f2328;--muted:#656d76;
+      --a:#0969da;--m1:#8250df;--m2:#1a7f37;--m3:#bc4c00;--warn:#9a6700}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+     font:15px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line);
+       padding:12px 20px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+h1{margin:0 0 8px;font-size:17px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.grow{flex:1}
+.bar{height:8px;background:#eaeef2;border-radius:4px;overflow:hidden;margin:8px 0}
+.bar>i{display:block;height:100%;background:var(--m2);width:0;transition:width .2s}
+button{font:inherit;padding:5px 12px;border:1px solid var(--line);background:#fff;
+       border-radius:6px;cursor:pointer}
+button:hover{background:#f3f4f6}
+button.primary{background:var(--a);border-color:var(--a);color:#fff}
+button.primary:hover{background:#0860ca}
+input[type=text]{font:inherit;padding:5px 8px;border:1px solid var(--line);border-radius:6px}
+input[type=text]:focus{outline:2px solid #a8c7fa;border-color:var(--a)}
+main{max-width:980px;margin:0 auto;padding:16px 20px 90px}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;
+      padding:14px 16px;margin-bottom:12px}
+.card.done{border-left:4px solid var(--m2)}
+.card.chg{border-left:4px solid var(--warn)}
+.card.skip{border-left:4px solid #d0d7de;opacity:.66}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:var(--muted)}
+.id{font-weight:600;color:var(--ink);font-size:14px}
+.badge{padding:1px 8px;border-radius:10px;font-size:12px;border:1px solid}
+.b1{color:var(--m1);border-color:#d8c8f5;background:#f6f1fd}
+.b2{color:var(--m2);border-color:#c6e6cf;background:#eef8f1}
+.b3{color:var(--m3);border-color:#f3d5bd;background:#fdf3ec}
+.why{color:var(--warn);font-size:12px}
+.q{margin:8px 0;white-space:pre-wrap}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:2px 18px;margin:6px 0 10px;
+      font-size:14px;color:#31363c}
+.opts div{white-space:pre-wrap}
+figure{margin:8px 0}
+figure img{max-width:100%;max-height:320px;border:1px solid var(--line);
+           border-radius:6px;background:#fff}
+figcaption{font-size:12px;color:var(--muted);margin-top:3px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pick label{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;
+            border:1px solid var(--line);border-radius:6px;cursor:pointer;font-size:14px}
+.pick input{accent-color:var(--a)}
+.pick label.on{background:#eef4ff;border-color:#a8c7fa}
+.keep{color:var(--muted)}
+.reason{margin-top:8px}
+.reason input{width:100%}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button.on{background:#eef4ff;border-color:#a8c7fa;color:var(--a)}
+.tip{font-size:12px;color:var(--muted)}
+kbd{font:12px ui-monospace,Consolas,monospace;background:#eef1f4;
+    border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 4px}
+.empty{text-align:center;color:var(--muted);padding:40px 0}
+footer{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);
+       padding:8px 20px;font-size:13px;display:flex;gap:12px;align-items:center}
+</style>
+</head>
+<body>
+<header>
+  <h1>物理认知难度核对表 <span class="tip">三档：基础记忆 / 应用推理 / 综合探究</span></h1>
+  <div class="row">
+    <span class="tip">复核人</span>
+    <input type="text" id="reviewer" placeholder="姓名" style="width:110px">
+    <span class="tip">日期</span>
+    <input type="text" id="date" style="width:130px">
+    <span class="grow"></span>
+    <button id="btnJson" class="primary">导出结果（JSON）</button>
+    <button id="btnCsv">导出 CSV</button>
+    <button id="btnReset">清空</button>
+  </div>
+  <div class="bar"><i id="bar"></i></div>
+  <div class="meta">
+    <span>进度 <b id="cnt">0 / 0</b></span>
+    <span>· 改判 <b id="chg">0</b></span>
+    <span>· 自动存本地，关掉浏览器不丢</span>
+    <span class="grow"></span>
+    <span class="tip"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> 选档并跳下一题　
+      <kbd>0</kbd> 保留机器判定　<kbd>←</kbd><kbd>→</kbd> 翻题</span>
+  </div>
+  <div class="filters" id="filters"></div>
+</header>
+<main id="list"></main>
+<footer>
+  <span>填完后点右上角<b>「导出结果（JSON）」</b>，把下载的文件回传即可。</span>
+  <span class="grow"></span>
+  <span class="tip">图片走相对路径，请保持本文件与 assets/ 在同一目录</span>
+</footer>
+<script>
+const DATA = __DATA__;
+const TIERS = ["基础记忆","应用推理","综合探究"];
+const KEY = "phy-cog-review-v1";
+
+/* 用 file:// 直接打开时，浏览器把本地文件视为「不透明来源」(opaque origin)，
+   这时访问 localStorage 会抛 SecurityError，把整个脚本打断、页面变成空白（踩过这个坑）。
+   所以这里先探测可用性，不可用就退回内存存储，页面照常能用，只是关掉浏览器后不保留。 */
+let store, persistOK = true;
+try {
+  window.localStorage.setItem("__probe__", "1");
+  window.localStorage.removeItem("__probe__");
+  store = { get: k => window.localStorage.getItem(k),
+            set: (k, v) => window.localStorage.setItem(k, v),
+            del: k => window.localStorage.removeItem(k) };
+} catch (e) {
+  persistOK = false;
+  const mem = {};
+  store = { get: k => (k in mem ? mem[k] : null), set: (k, v) => { mem[k] = v; },
+            del: k => { delete mem[k]; } };
+}
+
+let state = {};
+try { state = JSON.parse(store.get(KEY) || "{}") || {}; } catch (e) { state = {}; }
+state.meta = state.meta || {};
+state.ans = state.ans || {};
+let filter = "全部", cursor = 0;
+const $ = s => document.querySelector(s);
+const esc = s => (s||"").replace(/[&<>]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+const badge = t => t==="基础记忆"?"b1":t==="应用推理"?"b2":"b3";
+const save = () => { try { store.set(KEY, JSON.stringify(state)); } catch (e) {} };
+const answered = id => !!(state.ans[id] && state.ans[id].human);
+
+function render(){
+  const vis = DATA.filter(d => filter==="全部" ? true :
+      filter==="未填" ? !answered(d.id) : d.machine===filter);
+  $("#list").innerHTML = vis.length ? vis.map(d => {
+    const a = state.ans[d.id] || {};
+    const done = !!a.human, chg = done && a.human !== d.machine;
+    const fig = d.fig ? '<figure><img src="'+d.fig+'" alt="" loading="lazy" '+
+        'onerror="this.parentNode.innerHTML=\'<figcaption>图片未加载（请确认 assets/ 与本文件同目录）</figcaption>\'">'+
+        '<figcaption>题干配图</figcaption></figure>' : "";
+    const optfig = d.optfig ? '<figure><img src="'+d.optfig+'" alt="" loading="lazy">'+
+        '<figcaption>选项本身是插图（A/B/C/D 标在图中）</figcaption></figure>' : "";
+    return '<div class="card '+(done?(chg?"chg":"done"):"skip")+'" id="c_'+d.id+'" data-id="'+d.id+'">'+
+      '<div class="meta"><span class="id">'+d.id+'</span>'+
+      '<span class="badge '+badge(d.machine)+'">机器：'+d.machine+'</span>'+
+      '<span>'+(esc(d.domain)||"—")+'</span>'+
+      (d.why?'<span class="why">判据：'+esc(d.why)+'</span>':'')+'</div>'+
+      '<div class="q">'+esc(d.q)+'</div>'+
+      '<div class="opts">'+d.opts.map((o,i)=>'<div><b>'+"ABCD"[i]+'.</b> '+(esc(o)||'<i>（空）</i>')+'</div>').join('')+'</div>'+
+      fig+optfig+
+      '<div class="pick" data-id="'+d.id+'">'+
+      TIERS.map(t=>'<label class="'+(a.human===t?"on":"")+'">'+
+        '<input type="radio" name="r_'+d.id+'" value="'+t+'"'+(a.human===t?" checked":"")+'>'+t+'</label>').join('')+
+      '<label class="'+(done&&!chg?"on keep":"")+'">'+
+        '<input type="radio" name="r_'+d.id+'" value="__keep__"'+(done&&!chg?" checked":"")+'>同上（保留机器判定）</label>'+
+      '</div>'+
+      '<div class="reason"><input type="text" data-id="'+d.id+'" '+
+        'placeholder="改判理由（改判时填，保留机器判定可留空）" value="'+esc(a.reason||"")+'"></div>'+
+    '</div>';
+  }).join('') : '<div class="empty">该筛选下没有题目</div>';
+
+  document.querySelectorAll(".pick").forEach(el => {
+    el.addEventListener("change", e => {
+      const id = el.dataset.id, v = e.target.value;
+      const machine = DATA.find(d=>d.id===id).machine;
+      state.ans[id] = state.ans[id] || {};
+      state.ans[id].human = (v === "__keep__") ? machine : v;
+      save();
+      const idx = DATA.findIndex(d=>d.id===id);
+      const next = DATA.slice(idx+1).find(d=>!answered(d.id));
+      render();
+      if (next){ cursor = DATA.findIndex(d=>d.id===next.id); focusCard(next.id); }
+    });
+  });
+  document.querySelectorAll(".reason input").forEach(el=>{
+    el.addEventListener("input", e=>{
+      const id = e.target.dataset.id;
+      state.ans[id] = state.ans[id] || {};
+      state.ans[id].reason = e.target.value; save();
+    });
+  });
+  updateStats();
+}
+
+function focusCard(id){
+  const el = document.getElementById("c_"+id);
+  if (!el) return;
+  if (typeof el.scrollIntoView === "function") el.scrollIntoView({block:"center", behavior:"smooth"});
+  el.style.boxShadow = "0 0 0 3px #a8c7fa";
+  setTimeout(()=>{ el.style.boxShadow = ""; }, 700);
+}
+function updateStats(){
+  const n = DATA.filter(d=>answered(d.id)).length;
+  const c = DATA.filter(d=>answered(d.id) && state.ans[d.id].human !== d.machine).length;
+  $("#cnt").textContent = n+" / "+DATA.length;
+  $("#chg").textContent = c;
+  $("#bar").style.width = (100*n/DATA.length).toFixed(1)+"%";
+}
+
+$("#filters").innerHTML = ["全部","未填"].concat(TIERS)
+  .map(f=>'<button data-f="'+f+'" class="'+(f===filter?"on":"")+'">'+f+'</button>').join('');
+$("#filters").addEventListener("click", e=>{
+  if (e.target.tagName !== "BUTTON") return;
+  filter = e.target.dataset.f;
+  document.querySelectorAll("#filters button").forEach(b=>b.classList.toggle("on", b.dataset.f===filter));
+  render();
+});
+document.addEventListener("click", e=>{
+  const card = e.target.closest(".card");
+  if (card) cursor = DATA.findIndex(d=>d.id===card.dataset.id);
+});
+document.addEventListener("keydown", e=>{
+  if (e.target.tagName === "INPUT" && e.target.type === "text") return;
+  const cur = DATA[cursor];
+  if (!cur) return;
+  const map = {"1":"基础记忆","2":"应用推理","3":"综合探究"};
+  if (map[e.key] || e.key === "0"){
+    const target = map[e.key] || "__keep__";
+    state.ans[cur.id] = state.ans[cur.id] || {};
+    state.ans[cur.id].human = target === "__keep__" ? cur.machine : target;
+    save(); render();
+    cursor = Math.min(cursor+1, DATA.length-1); focusCard(DATA[cursor].id);
+    e.preventDefault();
+  } else if (e.key === "ArrowRight"){
+    cursor = Math.min(cursor+1, DATA.length-1); focusCard(DATA[cursor].id); e.preventDefault();
+  } else if (e.key === "ArrowLeft"){
+    cursor = Math.max(cursor-1, 0); focusCard(DATA[cursor].id); e.preventDefault();
+  }
+});
+
+$("#reviewer").value = state.meta.reviewer || "";
+$("#date").value = state.meta.date || new Date().toISOString().slice(0,10);
+state.meta.date = $("#date").value;
+$("#reviewer").addEventListener("input", e=>{ state.meta.reviewer = e.target.value; save(); });
+$("#date").addEventListener("input", e=>{ state.meta.date = e.target.value; save(); });
+
+function payload(){
+  return {
+    meta: Object.assign({}, state.meta, {exported_at:new Date().toISOString(),
+          source:"认知难度核对表 v1", total:DATA.length}),
+    items: DATA.map(d=>{
+      const a = state.ans[d.id] || {};
+      return {item_id:d.id, machine:d.machine, human:a.human||"",
+              changed:!!a.human && a.human !== d.machine, reason:a.reason||""};
+    })
+  };
+}
+function dl(name, text, type){
+  const b = new Blob([text], {type:type});
+  const u = URL.createObjectURL(b);
+  const a = document.createElement("a"); a.href = u; a.download = name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(u), 3000);
+}
+function stamp(){
+  const n = ($("#reviewer").value||"未署名").replace(/\s/g,"");
+  return "认知难度复核_"+n+"_"+($("#date").value||"");
+}
+$("#btnJson").onclick = ()=>{
+  const p = payload();
+  if (!p.meta.reviewer && !confirm("还没填复核人姓名，仍要导出吗？")) return;
+  dl(stamp()+".json", JSON.stringify(p, null, 1), "application/json");
+};
+$("#btnCsv").onclick = ()=>{
+  const p = payload();
+  const head = ["item_id","机器判定","人工判定","是否改判","改判理由","复核人","日期"];
+  const q = s => '"'+String(s||"").replace(/"/g,'""')+'"';
+  const lines = [head.join(",")].concat(p.items.map(it=>[
+    it.item_id, it.machine, it.human, it.changed?"是":"否",
+    q(it.reason), q(p.meta.reviewer), p.meta.date||""
+  ].join(",")));
+  dl(stamp()+".csv", "\ufeff"+lines.join("\r\n"), "text/csv");
+};
+$("#btnReset").onclick = ()=>{
+  if (confirm("确定清空所有已填内容？此操作不可撤销。")){
+    store.del(KEY); location.reload();
+  }
+};
+
+/* 兜底：任何一步抛错都把错误显示在页面上，而不是留下一片空白 */
+try {
+  if (!persistOK){
+    const b = document.createElement("div");
+    b.style.cssText = "background:#fff8e5;border:1px solid #f0d58c;color:#7a5c00;"+
+      "padding:8px 12px;border-radius:6px;margin:8px 0;font-size:13px";
+    b.textContent = "提示：当前以本地文件方式打开，浏览器不允许自动保存草稿（关闭页面后已填内容会丢失）。"+
+                    "建议填写时不要关标签页，并在结束时立刻点右上角「导出结果（JSON）」。";
+    document.querySelector("main").before(b);
+  }
+  render();
+} catch (err) {
+  document.getElementById("list").innerHTML =
+    '<div class="empty" style="color:#b42318;text-align:left">'+
+    '<b>页面初始化失败</b><pre style="white-space:pre-wrap">'+
+    String(err && err.stack || err).replace(/[<>&]/g, c=>({"<":"&lt;",">":"&gt;","&":"&amp;"}[c]))+
+    '</pre></div>';
+}
+</script>
+</body>
+</html>
