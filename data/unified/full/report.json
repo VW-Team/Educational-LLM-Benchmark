@@ -1,0 +1,20 @@
+{
+  "schema_version": "junior_science.v1",
+  "input_fingerprint": "d3303eb88474b75cc09b8856e19644572cd6f8f4ca15b3ff0f4a0a9fe84a5ea6",
+  "count": 3735,
+  "by_subject": {
+    "physics": 1200,
+    "biology": 1000,
+    "chemistry": 1535
+  },
+  "errors": [],
+  "warning_counts": {
+    "source_url_unavailable_local_provenance": 2132,
+    "配图过小-需确认非装饰图": 30,
+    "required_image_missing": 54,
+    "题干含『如图』但没有图": 2,
+    "题干引用图片-原图未随本数据集提供": 2,
+    "image_mapping_without_resolved_asset": 52
+  },
+  "review_status": "conversion_only_not_quality_acceptance"
+}
