@@ -1,0 +1,8 @@
+{
+  "provider": "",
+  "model": "",
+  "base_url": "",
+  "api_key_env": "BENCHMARK_API_KEY",
+  "generation": {},
+  "note": "模型调用未实现。配置字段为接入占位，dry-run不会读取密钥或发起请求。"
+}

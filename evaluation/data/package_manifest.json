@@ -1,0 +1,13 @@
+{
+  "count": 3735,
+  "by_subject": {
+    "physics": 1200,
+    "biology": 1000,
+    "chemistry": 1535
+  },
+  "original_paths": 958,
+  "asset_files": 924,
+  "converted_legacy_images": 36,
+  "source_data_sha256": "0f9e7fdc60fbee1ce3e417c5adfcfa352518db328ce02afae12cdede80076649",
+  "packaged_data_sha256": "11b2922d02067ccdc83aee9c353a865b82639fa1f6d323e3616316b7e22141a2"
+}
