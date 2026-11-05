@@ -1,0 +1,1299 @@
+{
+  "dataset_version": "physics-1200-explained-20261105-v2",
+  "date": "2026-11-05",
+  "count": 1200,
+  "retained": 1127,
+  "supplemented_from_purchased_collection": 73,
+  "all_with_answer_and_explanation": true,
+  "by_grade": {
+    "八年级上": 478,
+    "九年级": 370,
+    "八年级下": 343,
+    "unknown": 9
+  },
+  "by_question_source": {
+    "local_collection": 1172,
+    "official_exam": 28
+  },
+  "with_question_images": 471,
+  "question_image_files": 795,
+  "explanation_image_files": 405,
+  "data_sha256": "24c1047bb47758ea9397a6f9894cb14add79f8371fbcd1b57fac1566b9ac4b2c",
+  "based_on_previous_dataset_sha256": "11b54da83c962c369d8e54f2ee7464b0708934cd9505e2684d8568488252d2dc",
+  "split_status": "not_assigned",
+  "grouping_method": "explanation source document; not a certified true-paper or near-duplicate grouping",
+  "no_generated_questions_or_explanations": true,
+  "substitutions": [
+    {
+      "item_id": "physics:w3-phy-0001",
+      "replaces_item_id": "physics:phy-0001",
+      "candidate_id": "replacement-8A-002",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\备战2022-2023学年八年级物理上学期期末考试真题汇编（人教版）\\第五章《透镜及其应用》-备战2022-2023学年八年级物理上学期期末考试真题汇编（人教版）\\第五章《透镜及其应用》真题训练（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0001",
+        "reasons": [
+          "same_source_explanation_block_duplicate"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 海南省2022年初中学业水平考试物理",
+        "explanation_source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+        "question_excerpt": "同窗三年，情谊可贵。同学们闭上眼晴都能知道说话的人是谁，判断的主要依据是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0011",
+      "replaces_item_id": "physics:phy-0011",
+      "candidate_id": "replacement-8A-003",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\5.5显微镜和望远镜（同步练习）(解析版).docx",
+      "previous_reasons": {
+        "id": "phy-0011",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "公共场所“轻声说话”是一种文明行为，“轻声”指声音的",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0012",
+      "replaces_item_id": "physics:phy-0012",
+      "candidate_id": "replacement-8A-004",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 单元试卷（114份）\\2单元卷【2023更新】\\第二次阶段性测试（B卷·能力提升）-2022-2023学年八年级物理上册名校单元双测AB卷（人教版）\\第二次阶段性测试（B卷·能力提升）（解析版）- 2022-2023学年八年级物理上册名校单元双测AB卷（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0012",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "下列现象中属于光的反射现象的是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0013",
+      "replaces_item_id": "physics:phy-0013",
+      "candidate_id": "replacement-8A-005",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\3.1温度（同步练习）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0013",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "椰子是大自然对海南的美好馈赠。一个成熟饱满的椰子质量最接近",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0014",
+      "replaces_item_id": "physics:phy-0014",
+      "candidate_id": "replacement-9-001",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\课时练习第2套\\21.1--4信息的传递（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0014",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "电风扇的核心装置是电动机，下列哪个实验揭示了电动机的工作原理",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0015",
+      "replaces_item_id": "physics:phy-0015",
+      "candidate_id": "replacement-8A-006",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\精品解析：湖南省长沙市湘一立信实验学校2021-2022学年八年级上学期期中考试物理试题\\精品解析：湖南省长沙市湘一立信实验学校2021-2022学年八年级上学期期中考试物理试题（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0015",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "用3D打印技术可以打印钛合金眼镜架。在高能激光的作用下，钛合金粉末吸收热量变成液态，再定型成为镜架。在此过程中发生的物态变化是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0016",
+      "replaces_item_id": "physics:phy-0016",
+      "candidate_id": "replacement-8A-007",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\题型专练\\专题04 质量与密度【题型训练】（68题16大类型）（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0016",
+        "reasons": [
+          "answer_only",
+          "known_question_content_defect"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "如图所示，是某些学生实验时的情形，其中操作正确的是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0017",
+      "replaces_item_id": "physics:phy-0017",
+      "candidate_id": "replacement-9-002",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\核能（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862394)\\核能（基础练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0017",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "我国年仅22岁的优秀青年科学家曹原研究发现：当两层石墨烯以一个“魔角”叠加在一起时，再加入一定数量的电子，石墨烯的电阻突然变为0。此现象中石墨烯是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0018",
+      "replaces_item_id": "physics:phy-0018",
+      "candidate_id": "replacement-8B-002",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\作业）-2022-2023学年八年级物理下册同步精品课堂（人教版）更新中\\第七章 力 章末单元复习检测测试（试卷）-2022-2023学年八年级物理下册同步精品课堂（人教版）\\第七章 力 章末单元复习检测测试（试卷）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0018",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2019年初中学业水平考试物理",
+        "explanation_source_sha256": "cd5c1d4b16b1d7eacbc2eed6feb3dee82af8355b215175d9d7568013e988948c",
+        "question_excerpt": "图甲是海南网上扶贫超市给百香果配的多功能小勺子。把A点压在百香果上固定、B处的“刺刀”刺进果壳，用力使勺子绕A点转动一周，“刺刀”就把果壳切开（如图乙）。关于勺子的构造和使用说法正确的是",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0019",
+      "replaces_item_id": "physics:phy-0019",
+      "candidate_id": "replacement-9-003",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第4套20份\\第22章 能源与可持续发展 单元测试卷（B卷提升篇）-2021-2022学年九年级物理同步单元AB卷（人教版）(30832935)\\第22章 能源与可持续发展 单元测试卷（B卷提升篇）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0019",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "经过不懈探索，在1831年发现电磁感应现象的物理学家是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0020",
+      "replaces_item_id": "physics:phy-0020",
+      "candidate_id": "replacement-8A-008",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第1讲 机械运动课后专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第1讲 机械运动课后专项突破及单元综合测（解析版）  .docx",
+      "previous_reasons": {
+        "id": "phy-0020",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "祝融号火星车运用了比铝还轻的新型复合材料，满足了火星车轻量化的要求。“比铝还轻”反应了这种材料",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0021",
+      "replaces_item_id": "physics:phy-0021",
+      "candidate_id": "replacement-8A-010",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）\\阶段性测试二-2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）\\阶段性测试二（第二次月考期中测试）-2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0021",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "今年1月份海南最低气温跌破0℃，五指山水满乡出现结霜现象。霜的形成属于",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0022",
+      "replaces_item_id": "physics:phy-0022",
+      "candidate_id": "replacement-8A-011",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 单元试卷（114份）\\1夯实基础测试卷【2023更新】\\第二次阶段性测试（A卷·夯实基础）-2022-2023学年八年级物理上册名校单元双测AB卷（人教版）\\第二次阶段性测试（A卷·夯实基础）（解析版）- 2022-2023学年八年级物理上册名校单元双测AB卷（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0022",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "如图为帕斯卡实验，在一个封闭的木桶内装满水，从桶盖上插入一根细长的管，向细管里只灌了几杯水，就把木桶压裂。这个实验说明液体压强大小与下列哪个因素有关",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0023",
+      "replaces_item_id": "physics:phy-0023",
+      "candidate_id": "replacement-8A-012",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\2.3声的利用（同步练习）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0023",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "关于平面镜所成的像，下列说法正确的是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0025",
+      "replaces_item_id": "physics:phy-0025",
+      "candidate_id": "replacement-9-004",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\能源（重点练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862404)\\能源（重点练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0025",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "在冬天，人们常常搓手取暖，这个过程中的能量转化与四冲程内燃机的哪个冲程相同",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0026",
+      "replaces_item_id": "physics:phy-0026",
+      "candidate_id": "replacement-9-005",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\课时练习第2套\\22.1--4能源与可持续发展（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0026",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 海南省2021年初中学业水平考试物理",
+        "explanation_source_sha256": "8e63d51a986d848189ad718753665c6291b625da7116ab69eaf73f0f9ea41f65",
+        "question_excerpt": "如图所示的电路，电源电压和灯泡L的电阻不变，闭合开关S，将滑片p向右移动时",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0037",
+      "replaces_item_id": "physics:phy-0037",
+      "candidate_id": "replacement-8B-003",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期中期末专题（068份）\\2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\7.3重力（考点解读）-2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\7.3重力（考点解读）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0037",
+        "reasons": [
+          "same_source_explanation_block_duplicate"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 福建省2023年初中学业水平考试物理",
+        "explanation_source_sha256": "56e00bb05f8c6528b339ec451779ada78ec75fa9b5aa379c1b441f7c2cde0ff7",
+        "question_excerpt": "东南海域水质的改善,给了中华白海豚一个温馨的家。如图6所示,下列说法正确的是",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0040",
+      "replaces_item_id": "physics:phy-0040",
+      "candidate_id": "replacement-8B-004",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\课时练习第1套20份\\9.1压强（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0040",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "洗衣机底部加装减震垫，可减弱洗衣时产生的震动，这是利用减震垫的",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0041",
+      "replaces_item_id": "physics:phy-0041",
+      "candidate_id": "replacement-8A-013",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\6.2 密度（同步练习）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0041",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "水约占人体体重的60%～70%，有助于调节体温，原因之一是水具有较大的",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0042",
+      "replaces_item_id": "physics:phy-0042",
+      "candidate_id": "replacement-8A-014",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\考题猜想\\专题04 质量与密度【考题猜想】（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0042",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "“两岸青山相对出，孤帆一片日边来”出自《望天门山》。就此诗句而言，若认为站在帆船上的人是静止的，所选的参照物是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0043",
+      "replaces_item_id": "physics:phy-0043",
+      "candidate_id": "replacement-9-006",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\能源（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862403)\\能源（基础练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0043",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "下列做法符合安全用电原则的是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0044",
+      "replaces_item_id": "physics:phy-0044",
+      "candidate_id": "replacement-9-007",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\内能（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(15152412)\\内能（基础练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0044",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "“煮”的篆体写法如图2，表示用火烧煮食物。下列实例与“煮”在改变物体内能的方式上相同的是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0045",
+      "replaces_item_id": "physics:phy-0045",
+      "candidate_id": "replacement-9-011",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\两种电荷（重点练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(15167479)\\两种电荷（重点练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0045",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "如图3，用轻薄的纸折成小星星，轻放于地面的小钢针上，用与布摩擦过的吸管靠近，小星星被吸引着转动，此过程中",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0046",
+      "replaces_item_id": "physics:phy-0046",
+      "candidate_id": "replacement-8A-015",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\题型专练\\专题03 光现象和透镜【题型训练】（95题26大类型）（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0046",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "我国某新型战斗机配有光电搜索跟踪系统，系统中的光学元件相当于晶状体，内置光电传感器相当于视网膜，成像原理与人眼相似。从空中拍摄地面物体时，物体在光电传感器上形成的像是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0047",
+      "replaces_item_id": "physics:phy-0047",
+      "candidate_id": "replacement-9-012",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）\\第三次阶段性测试（A卷·夯实基础）-  2023年九年级全一册单元双测AB卷\\第三次阶段性测试（A卷·夯实基础）（解析版）-   2023年九年级全一册单元双测AB卷.docx",
+      "previous_reasons": {
+        "id": "phy-0047",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2024年初中学业水平考试物理",
+        "explanation_source_sha256": "2a201c5815d3b1186ade2fdf51cb584e1ef04a4062f4ea79e1613fd0500b90be",
+        "question_excerpt": "小闽设计家庭保险箱指纹锁的电路图，指纹识别成功相当于开关闭合，录人两人的指纹，其中任意一人的指纹识别成功就能开锁。图5中符合要求的电路图是_工作元件S1S1Si",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0049",
+      "replaces_item_id": "physics:phy-0049",
+      "candidate_id": "replacement-8A-016",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\6.4 密度与社会生活（同步练习）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0049",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "用智能手机监测噪声，显示的“50.6dB”是指声音的",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0050",
+      "replaces_item_id": "physics:phy-0050",
+      "candidate_id": "replacement-8A-018",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第5讲 透镜及其应用专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第5讲 透镜及其应用课后专项突破及单元综合测（解析版）  .docx",
+      "previous_reasons": {
+        "id": "phy-0050",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "人体肺泡极多，图1是记录人体单个肺泡直径的数据,其单位是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0051",
+      "replaces_item_id": "physics:phy-0051",
+      "candidate_id": "replacement-9-014",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第4套20份\\第19章生活用电单元测试卷（B卷提升篇）-2021-2022学年九年级物理同步单元AB卷（人教版）(30832928)\\第19章生活用电单元测试卷（B卷提升篇）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0051",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "空间站中,发光二极管为金鱼藻提供光照,其主要材料属于",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0052",
+      "replaces_item_id": "physics:phy-0052",
+      "candidate_id": "replacement-8B-005",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 月考试卷（006份）\\月考试卷006套\\八年级下册物理第一次月考模拟测试02（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0052",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "《考工记》记载：“马力既竭，犹能一取焉。”展现出古人观察到马已停止用力，车还能前进一段距离。车继续前进的主要原因是其",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0053",
+      "replaces_item_id": "physics:phy-0053",
+      "candidate_id": "replacement-8B-006",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期中期末专题（068份）\\2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\第八章《运动和力》单元测试卷（基础卷）-2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\第八章《运动和力》单元测试卷（基础卷）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0053",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "图2为搭乘“天舟八号”前往中国空间站的月壤砖的模型，该模型等同于由四个相同正方体组合而成。将其放在地球水平桌面上，如图3，对桌面压强最小的是",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0054",
+      "replaces_item_id": "physics:phy-0054",
+      "candidate_id": "replacement-9-015",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第4套20份\\第21章 信息的传递 单元测试卷（A卷基础篇）-2021-2022学年九年级物理同步单元AB卷（人教版）(30832931)\\第21章 信息的传递 单元测试卷（A卷基础篇）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0054",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "关于新能源电动汽车充电桩的安装和使用，下列符合安全用电要求的是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0055",
+      "replaces_item_id": "physics:phy-0055",
+      "candidate_id": "replacement-8B-007",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\作业）-2022-2023学年八年级物理下册同步精品课堂（人教版）更新中\\课时10.3  物体的浮沉条件及应用（作业）-2022-2023学年八年级物理下册同步精品课堂（人教版）\\课时10.3  物体的浮沉条件及应用（作业）（解析版）-2022-2023学年八年级物理下册同步精品课堂（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0055",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "在体育运动中，图4中的做法为了减小摩擦的是",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0056",
+      "replaces_item_id": "physics:phy-0056",
+      "candidate_id": "replacement-9-016",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）\\第19章 生活用电（A卷·夯实基础）-  2023年九年级全一册单元双测AB卷\\第19章 生活用电（A卷·夯实基础）（解析版）-   2023年九年级全一册单元双测AB卷.docx",
+      "previous_reasons": {
+        "id": "phy-0056",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "如图5，大头针插在玻璃瓶的软木塞上,把金属箔悬挂在大头针上。带电体接触大头针后，金属箔张开,此过程",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0057",
+      "replaces_item_id": "physics:phy-0057",
+      "candidate_id": "replacement-9-017",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）\\第21章 信息的传递（B卷·能力提升）-  2023年九年级全一册单元双测AB卷\\第21章 信息的传递（B卷·能力提升）（解析版）-   2023年九年级全一册单元双测AB卷.docx",
+      "previous_reasons": {
+        "id": "phy-0057",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "小闽为康养中心的老人设计服务信号电路图，灯亮表示提醒卫生服务，电铃响表示呼叫医疗服务。图6中不符合要求的是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0058",
+      "replaces_item_id": "physics:phy-0058",
+      "candidate_id": "replacement-8A-020",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\考题猜想\\专题02 声和物态变化【考题猜想】（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0058",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "如图7,修表师傅可通过“寸镜”看清手表微小结构。“寸镜”内部有一个凸透镜，使用时手表到凸透镜的距离应",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0059",
+      "replaces_item_id": "physics:phy-0059",
+      "candidate_id": "replacement-8A-021",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 单元试卷（114份）\\1夯实基础测试卷【2023更新】\\第二次阶段性测试（B卷·能力提升）-2022-2023学年八年级物理上册名校单元双测AB卷（人教版）\\第二次阶段性测试（B卷·能力提升）（解析版）- 2022-2023学年八年级物理上册名校单元双测AB卷（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0059",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "[官网] 福建省2025年初中学业水平考试物理",
+        "explanation_source_sha256": "dfa3af7ffa50f2aa1a3ed224c511d1721fb2434b75d00d6b5d6e5a980bc4b615",
+        "question_excerpt": "如图8，红茶加工包含“萎凋”“揉捻”“发酵”“烘干”等工序。下列说法错误的是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0063",
+      "replaces_item_id": "physics:phy-0063",
+      "candidate_id": "replacement-8A-023",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第2讲 声现象课后专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第2讲 声现象课后专项突破及单元综合测（解析版）  .docx",
+      "previous_reasons": {
+        "id": "phy-0063",
+        "reasons": [
+          "same_source_explanation_block_duplicate"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 福建省2022年初中学业水平考试物理",
+        "explanation_source_sha256": "46f799896eef28878177db932e84d7bf5380f2439e52656181dac23ed92ec542",
+        "question_excerpt": "如图1为我国纳西族东巴象形文字“晒干”，所描述的物态变化是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0065",
+      "replaces_item_id": "physics:phy-0065",
+      "candidate_id": "replacement-8A-024",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\期末测试（B卷·能力提升）-2022-2023学年八年级物理上册名校单元双测AB卷（人教版）(1)\\期末测试（B卷·能力提升）（解析版）- 2022-2023学年八年级物理上册名校单元双测AB卷（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-0065",
+        "reasons": [
+          "same_source_explanation_block_duplicate"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 福建省2022年初中学业水平考试物理",
+        "explanation_source_sha256": "46f799896eef28878177db932e84d7bf5380f2439e52656181dac23ed92ec542",
+        "question_excerpt": "如图2的光现象中，由于光的折射形成的是",
+        "kind": "真题",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0071",
+      "replaces_item_id": "physics:phy-0071",
+      "candidate_id": "replacement-8B-008",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期末试卷（027份）\\精品解析：海南省乐东县2021-2022学年八年级（下）期末检测物理试题\\精品解析：海南省乐东县2021-2022学年八年级（下）期末检测物理试题（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0071",
+        "reasons": [
+          "same_source_explanation_block_duplicate"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 福建省2022年初中学业水平考试物理",
+        "explanation_source_sha256": "46f799896eef28878177db932e84d7bf5380f2439e52656181dac23ed92ec542",
+        "question_excerpt": "如图5，小华利用自制喷雾器浇花。推动注射器的活塞时吸管内水面上升，这是因为吸管上方空气",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0073",
+      "replaces_item_id": "physics:phy-0073",
+      "candidate_id": "replacement-9-018",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\广播、电视、移动通信（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862392)\\广播、电视、移动通信（基础练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0073",
+        "reasons": [
+          "known_question_content_defect"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "[官网] 福建省2022年初中学业水平考试物理",
+        "explanation_source_sha256": "46f799896eef28878177db932e84d7bf5380f2439e52656181dac23ed92ec542",
+        "question_excerpt": "如图7，电源电压保持不变，R为定值电阻。闭合开关S，将滑片P从右端向左端移动过程中，下列说法正确的是",
+        "kind": "真题",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0336",
+      "replaces_item_id": "physics:phy-0336",
+      "candidate_id": "replacement-8B-010",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期中期末专题（068份）\\2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\8.2二力平衡（考点解读）-2022-2023学年八年级下册物理同步考点解读与专题训练（人教版）\\8.2二力平衡（考点解读）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0336",
+        "reasons": [
+          "source_internal_conflict"
+        ],
+        "explanation_status": "source_internal_conflict",
+        "explanation_requires_review": true,
+        "source_file": "2023中考物理真题7.27\\精品解析：2023年内蒙古通辽市中考物理试题\\精品解析：2023年内蒙古通辽市中考物理试题（解析版）.docx",
+        "explanation_source_sha256": "c30aef7d7f4a1476be2b2e67c7865dac3570122f0d972b412acd8d0982b4bd96",
+        "question_excerpt": "掷实心球是通辽中考体育测试项目之一，如图所示是某同学掷出的实心球的运动轨迹，O点是实心球刚离开手的位置，A点是实心球运动到最高点的位置，B点是实心球落地前瞬间的位置，不计空气阻力，下列说法正确的是（　　）",
+        "kind": "真题",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0523",
+      "replaces_item_id": "physics:phy-0523",
+      "candidate_id": "replacement-8A-025",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第3讲 物态变化课后专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第3讲  物态变化课后专项突破及单元综合测（解析版）  .docx",
+      "previous_reasons": {
+        "id": "phy-0523",
+        "reasons": [
+          "known_question_content_defect"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第6讲 质量和密度课后专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第6讲 质量和密度课后专项突破及单元综合测（解析版）  .docx",
+        "explanation_source_sha256": "fbaec42b7b2d217af41f652ae040d46670823c16ba03fd9c8d109a243d6f71e5",
+        "question_excerpt": "关于密度公式的理解，下列说法正确的是（　　）",
+        "kind": "教辅",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0547",
+      "replaces_item_id": "physics:phy-0547",
+      "candidate_id": "replacement-8A-027",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\备战2022-2023学年八年级物理上学期期末考试真题汇编（人教版）\\第二章《声现象》-备战2022-2023学年八年级物理上学期期末考试真题汇编（人教版）\\第二章《声现象》真题训练（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0547",
+        "reasons": [
+          "known_question_content_defect"
+        ],
+        "explanation_status": "source_extracted",
+        "explanation_requires_review": false,
+        "source_file": "【人教版物理八年级上】 期末试卷（033份）\\期末模拟卷01—【划重点】2023-2024年8上期中期末复习讲义\\期末模拟卷01（解析版） .docx",
+        "explanation_source_sha256": "f037862b57e9bef2b5785a69bc0bb8094300ca3ac3723ad0c9b8718ede3c3be0",
+        "question_excerpt": "（本题3分）关于密度公式，下列说法中正确的是（　　）",
+        "kind": "教辅",
+        "grade": "八年级上"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0824",
+      "replaces_item_id": "physics:phy-0824",
+      "candidate_id": "replacement-8B-011",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\课时练习第1套20份\\11.4 机械能及其转化（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0824",
+        "reasons": [
+          "source_extracted_question_layout_issue"
+        ],
+        "explanation_status": "source_extracted_question_layout_issue",
+        "explanation_requires_review": true,
+        "source_file": "【人教版物理八年级下】 单元试卷（066份）\\单元试卷第2套\\第九章《压强》单元测试卷（解析版）.docx",
+        "explanation_source_sha256": "30fdd2ee9c26eb7a48f6dc938d41fd5e76e7784b152afec64e021aa03fdb86c6",
+        "question_excerpt": "（春•陇县期中）放在水平桌面上的两个圆柱形容器中装有质量相等的不同液体，并且液面相平，如图所示，比较",
+        "kind": "教辅",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0934",
+      "replaces_item_id": "physics:phy-0934",
+      "candidate_id": "replacement-8B-012",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 专项练习（029份）\\专题02  压力、压强的现象及辨析（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0934",
+        "reasons": [
+          "source_answer_conflict"
+        ],
+        "explanation_status": "source_answer_conflict",
+        "explanation_requires_review": true,
+        "source_file": "【人教版物理八年级下】 课时练习（085份）\\课时练习第1套20份\\12.1 杠杆（解析版）.docx",
+        "explanation_source_sha256": "6d6750992e50621ea89b158db66685834673f8601fb3772b509faf0a4eaaa601",
+        "question_excerpt": "（春•睢阳区期末）小聪放学回家，发现爷爷做生意用的杆秤锤碰掉了一小块，他用这个秤称出1kg黄豆，则这些黄豆的真实质量应（　　）",
+        "kind": "教辅",
+        "grade": "八年级下"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0974",
+      "replaces_item_id": "physics:phy-0974",
+      "candidate_id": "replacement-9-019",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\越来越宽的信息之路（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862412)\\越来越宽的信息之路（基础练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0974",
+        "reasons": [
+          "source_extracted_question_layout_issue"
+        ],
+        "explanation_status": "source_extracted_question_layout_issue",
+        "explanation_requires_review": true,
+        "source_file": "单元试卷第2套17套\\第十七章   欧姆定律—（人教版）（解析版）.docx",
+        "explanation_source_sha256": "0430af665f5c54831864c1d96ea70b29577e89c2571d84bdcd028dbeda7ff117",
+        "question_excerpt": "（2021·黑龙江中考真题）如图所示，电源电压保持不变．当开关S1闭合、S2断开时，电流表的示数为0.2A；当开关S1、S2都闭合时，电流表的示数为0.8",
+        "kind": "教辅",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0978",
+      "replaces_item_id": "physics:phy-0978",
+      "candidate_id": "replacement-9-020",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第2套17套\\第十九章   生活用电—（人教版）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-0978",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "单元试卷第2套17套\\第十八章   电功率—（人教版）（解析版）.docx",
+        "explanation_source_sha256": "2a9952e544effed3e61f79a85a7150ad7ad516fb50c412e60310066be98557e9",
+        "question_excerpt": "下列关于能量的说法中，正确的是（　 　）",
+        "kind": "教辅",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-1004",
+      "replaces_item_id": "physics:phy-1004",
+      "candidate_id": "replacement-9-023",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）\\第五次阶段性测试（A卷·夯实基础）-  2023年九年级全一册单元双测AB卷\\第五次阶段性测试（A卷·夯实基础）（解析版）-   2023年九年级全一册单元双测AB卷.docx",
+      "previous_reasons": {
+        "id": "phy-1004",
+        "reasons": [
+          "source_extracted_question_layout_issue"
+        ],
+        "explanation_status": "source_extracted_question_layout_issue",
+        "explanation_requires_review": true,
+        "source_file": "单元试卷第4套20份\\第19章 生活用电 单元测试卷（A卷基础篇）-2021-2022学年九年级物理同步单元AB卷（人教版）(30832927)\\第19章 生活用电 单元测试卷（A卷基础篇）（解析版）.docx",
+        "explanation_source_sha256": "a7c94f447823d2e7d016df6b64d6b6a514f50025e3688f80154ba9940ff6e580",
+        "question_excerpt": "（2021·江西新余市·新钢中学）如图，闭合开关电灯不亮。试电笔接触C点氖管发光，接触D点不发光，下列说法正确的是（　　）",
+        "kind": "教辅",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-1024",
+      "replaces_item_id": "physics:phy-1024",
+      "candidate_id": "replacement-9-024",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\同步练习第3套78份\\电动机（重点练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862385)\\电动机（重点练）（解析版）.docx",
+      "previous_reasons": {
+        "id": "phy-1024",
+        "reasons": [
+          "source_extracted_question_layout_issue"
+        ],
+        "explanation_status": "source_extracted_question_layout_issue",
+        "explanation_requires_review": true,
+        "source_file": "同步练习第3套78份\\变阻器（基础练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(15167429)\\变阻器（基础练）（解析版）.docx",
+        "explanation_source_sha256": "c84ec8b9693d78564fea44a3a5f912035033a95643b3447590e9f07e7d4cec32",
+        "question_excerpt": "使用滑动变阻器，可以实现电路中的多种变化。如图是滑动变阻器的结构示意图，将接线柱",
+        "kind": "教辅",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-1051",
+      "replaces_item_id": "physics:phy-1051",
+      "candidate_id": "replacement-9-026",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第1套20套\\第13章 内能（B卷·能力提升（解析版）- 2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）.docx",
+      "previous_reasons": {
+        "id": "phy-1051",
+        "reasons": [
+          "answer_only"
+        ],
+        "explanation_status": "answer_only",
+        "explanation_requires_review": true,
+        "source_file": "同步练习第3套78份\\焦耳定律（重点练）-2020-2021学年九年级物理全一册十分钟同步课堂专练（人教版）(26862402)\\焦耳定律电功率（重点练）（原卷解析版）.docx",
+        "explanation_source_sha256": "cd82fb270faa9a571537c29c656f5e0898b6b6f6dd7b4811c2c77c9358ef6152",
+        "question_excerpt": "（2020·河南郑州市·九年级月考）小华利用如图所示的实验装置来探究“影响通电导体产生热量的因素”，下列说法正确的是（　　）",
+        "kind": "教辅",
+        "grade": "九年级"
+      }
+    },
+    {
+      "item_id": "physics:w3-phy-0207",
+      "replaces_item_id": "physics:phy-0207",
+      "candidate_id": "replacement-8A-045",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\期末模拟卷01—【划重点】2023-2024年8上期中期末复习讲义\\期末模拟卷01（解析版） .docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "B段写C正确后C段又写C错误，局部标签自相矛盾"
+      },
+      "previous_content_hash": "8c7387803b1e36626c2654b179f98d02e431d1fb3d44947ec981edc3a97ff5be"
+    },
+    {
+      "item_id": "physics:w3-phy-0267",
+      "replaces_item_id": "physics:phy-0267",
+      "candidate_id": "replacement-8A-019",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\2.3声的利用（同步练习）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "ABD不符合题意但D又符合题意，D被同时排除与选择"
+      },
+      "previous_content_hash": "b0723084c9f496c35471ae0f49bba0782e301d1000cb65bdc7fa3afd51d43aed"
+    },
+    {
+      "item_id": "physics:w3-phy-0289",
+      "replaces_item_id": "physics:phy-0289",
+      "candidate_id": "replacement-8A-022",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\6.4 密度与社会生活（同步练习）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "B和D均被写为符合题意，但为单选B"
+      },
+      "previous_content_hash": "9a4af9bc40fb2eab44615c13b08976995c962aa8ee9b781fe0cc5a36e41b9a5a"
+    },
+    {
+      "item_id": "physics:w3-phy-0423",
+      "replaces_item_id": "physics:phy-0423",
+      "candidate_id": "replacement-8A-028",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\【划重点】2023-2024学年八年级物理上学期期中期末复习精细讲义【3082913 23】\\第1讲 机械运动课后专项突破及单元综合测 —【划重点】2023-2024年8上期中期末复习讲义\\第1讲 机械运动课后专项突破及单元综合测（解析版）  .docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0295"
+      },
+      "previous_content_hash": "c97ff7464d5fbc4b40b75738c8bf39ba21f269ee135d41a4cd5a9f609b26d603"
+    },
+    {
+      "item_id": "physics:w3-phy-0426",
+      "replaces_item_id": "physics:phy-0426",
+      "candidate_id": "replacement-8A-029",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\2.4噪声的危害和控制（同步练习）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0319"
+      },
+      "previous_content_hash": "ea1ee88664dbbf49a41471c86c1b39eea808ceb817945a908105e35080be1fa9"
+    },
+    {
+      "item_id": "physics:w3-phy-0439",
+      "replaces_item_id": "physics:phy-0439",
+      "candidate_id": "replacement-8A-030",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\题型专练\\专题02 声和物态变化【题型训练】（88题30大类型）（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0180"
+      },
+      "previous_content_hash": "e32030ad6315a4f5ebaeb1127a31fe2682971a2c4dc3e2b1d8ad699a85950d2d"
+    },
+    {
+      "item_id": "physics:w3-phy-0514",
+      "replaces_item_id": "physics:phy-0514",
+      "candidate_id": "replacement-8A-031",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期末试卷（033份）\\精品解析：湖南省长沙市明德教育集团2021-2022学年八年级上学期期末物理试题\\精品解析：湖南省长沙市明德教育集团2021-2022学年八年级上学期期末物理试题（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0509"
+      },
+      "previous_content_hash": "d08ba45abb23a3e0e2d15d3b345aea2becf9e4ce769e3c7ad9be855c4a012846"
+    },
+    {
+      "item_id": "physics:w3-phy-0529",
+      "replaces_item_id": "physics:phy-0529",
+      "candidate_id": "replacement-8A-032",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\考题猜想\\专题02 声和物态变化【考题猜想】（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0438"
+      },
+      "previous_content_hash": "61d0b0af343e09a83affe4551b95655f848f5f705fc3502725ec46c6d6620785"
+    },
+    {
+      "item_id": "physics:w3-phy-0548",
+      "replaces_item_id": "physics:phy-0548",
+      "candidate_id": "replacement-8A-033",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\4.5光的色散（同步练习）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "C和D均被写为符合题意，但为单选C"
+      },
+      "previous_content_hash": "f662c7e1ca81a3be9f54fda56dbeb460913140bba7725635b8be62bb11e354ce"
+    },
+    {
+      "item_id": "physics:w3-phy-0576",
+      "replaces_item_id": "physics:phy-0576",
+      "candidate_id": "replacement-8A-034",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 单元试卷（114份）\\1夯实基础测试卷【2023更新】\\第三次阶段性测试（A卷·夯实基础）-2022-2023学年八年级物理上册名校单元双测AB卷（人教版）\\第三次阶段性测试（A卷·夯实基础）（解析版）- 2022-2023学年八年级物理上册名校单元双测AB卷（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0499"
+      },
+      "previous_content_hash": "62c0e97ab7540bd8d1d37e298402df8da6c878b9335b3a8a27042d4097045648"
+    },
+    {
+      "item_id": "physics:w3-phy-0585",
+      "replaces_item_id": "physics:phy-0585",
+      "candidate_id": "replacement-8A-036",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）\\阶段性测试四-2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）\\阶段性测试四（第四次月考期末测试）-2022-2023学年八年级物理上学期期中期末考点大串讲（人教版）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0533"
+      },
+      "previous_content_hash": "12c1af6d00049f7621e0cd2ef269251958822ad5267adba0a629c06de50d3827"
+    },
+    {
+      "item_id": "physics:w3-phy-0598",
+      "replaces_item_id": "physics:phy-0598",
+      "candidate_id": "replacement-8A-037",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\4.5光的色散（知识点+例题）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0560"
+      },
+      "previous_content_hash": "c4cc77dbb08dec19b12f08814d0a61aa2ad7080ebb4d5e424b1993a48cdb9208"
+    },
+    {
+      "item_id": "physics:w3-phy-0613",
+      "replaces_item_id": "physics:phy-0613",
+      "candidate_id": "replacement-8A-038",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 单元试卷（114份）\\6单元试卷第6套12份\\第2章《声现象》单元测试练习（B卷）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "先AB错误又B正确，最终选C，字母局部结论冲突"
+      },
+      "previous_content_hash": "80140eb95b09477464aedfb0c27f106df55a4555a5de5be0593cb3b2ccba16fb"
+    },
+    {
+      "item_id": "physics:w3-phy-0660",
+      "replaces_item_id": "physics:phy-0660",
+      "candidate_id": "replacement-8A-039",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 课时练习（139份）\\课时练习第1套53\\3.4升华和凝华（同步练习）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0184"
+      },
+      "previous_content_hash": "edb2c5260c457d211d5c4afad64a746416e3033c66d4e19920aac478c4ded6bc"
+    },
+    {
+      "item_id": "physics:w3-phy-0679",
+      "replaces_item_id": "physics:phy-0679",
+      "candidate_id": "replacement-8A-040",
+      "source_file": "8年级上册物理试题\\【人教版物理八年级上】 期中期末复习（048份）\\2023-2024学年八年级物理上学期期末考点大串讲（人教版）【3129507 20】\\题型专练\\专题03 光现象和透镜【题型训练】（95题26大类型）（解析版）-2023-2024学年八年级物理上学期期末考点大串讲（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0592"
+      },
+      "previous_content_hash": "80ab29d5e5f482ec47acde1afecd47cbdaa7c7398c8b7b0dc178999ac5da5548"
+    },
+    {
+      "item_id": "physics:w3-phy-0715",
+      "replaces_item_id": "physics:phy-0715",
+      "candidate_id": "replacement-8B-009",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\课时练习第1套20份\\9.1压强（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0713"
+      },
+      "previous_content_hash": "ed788dbc9fd6a6df8b1b995ce5da2c133b6ac5a8674ec8d55ac99a7a211f0585"
+    },
+    {
+      "item_id": "physics:w3-phy-0726",
+      "replaces_item_id": "physics:phy-0726",
+      "candidate_id": "replacement-8B-013",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 单元试卷（066份）\\单元试卷第2套\\第八章《运动和力》单元测试卷（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "正文C正确、B错误，但来源答案与最终选B"
+      },
+      "previous_content_hash": "24b07c4095c75bb43f8e67b5ccf30cffc2d2de6421a6e95e5ab21424b1deedbd"
+    },
+    {
+      "item_id": "physics:w3-phy-0853",
+      "replaces_item_id": "physics:phy-0853",
+      "candidate_id": "replacement-8B-014",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 课时练习（085份）\\课时练习第1套20份\\7.1 力（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0696"
+      },
+      "previous_content_hash": "720dc50a19a7e5442efae5886abfb2c11976a7534269b5a62113bc71f506b00c"
+    },
+    {
+      "item_id": "physics:w3-phy-0865",
+      "replaces_item_id": "physics:phy-0865",
+      "candidate_id": "replacement-8B-015",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期中期末专题（068份）\\2022-2023学年人教版物理八年级下册期末22个创新专题精练\\专题01 物理学史类问题-2022-2023学年人教版物理八年级下册期末22个创新专题精练\\专题01 物理学史类问题（解析版） .docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0347"
+      },
+      "previous_content_hash": "9e63ca9a9b16bbe419c42b4593e7367cdc2d17ad79fe6124fe2ea5c11c905dd9"
+    },
+    {
+      "item_id": "physics:w3-phy-0936",
+      "replaces_item_id": "physics:phy-0936",
+      "candidate_id": "replacement-8B-016",
+      "source_file": "8年级下册物理试题\\【人教版物理八年级下】 期末试卷（027份）\\期末考试模拟试卷（一）（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "ABD错误后又B正确，最终选C"
+      },
+      "previous_content_hash": "4ae9a253d4eeef7585e827516428f35b755d3510d5c460acd1cd9f12599c23c3"
+    },
+    {
+      "item_id": "physics:w3-phy-1061",
+      "replaces_item_id": "physics:phy-1061",
+      "candidate_id": "replacement-9-027",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第1套20套\\第21章 信息的传递（A卷·夯实基础）（解析版）- 2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "source_internal_option_verdict_conflict",
+        "detail": "B和D均被写为符合题意，但为单选D"
+      },
+      "previous_content_hash": "86ea86f1b638803942a311a18891f4d3ed2883cd64fc3eda9291345ab3008801"
+    },
+    {
+      "item_id": "physics:w3-phy-1141",
+      "replaces_item_id": "physics:phy-1141",
+      "candidate_id": "replacement-9-029",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 单元试卷（092份）\\单元试卷第1套20套\\第19章 生活用电（A卷·夯实基础）（解析版）- 2022-2023学年九年级物理全一册名校单元双测AB卷（人教版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-0309"
+      },
+      "previous_content_hash": "d993ec6e3a6725cd3e5bd0db10cf26018e7c37226e5ba7134fc41aa3501575b2"
+    },
+    {
+      "item_id": "physics:w3-phy-1200",
+      "replaces_item_id": "physics:phy-1200",
+      "candidate_id": "replacement-9-008",
+      "source_file": "9年级上下册物理试题及中考真题\\【人教版物理九年级全一册】 课时练习（240份）\\课时练习第2套\\22.1--4能源与可持续发展（解析版）.docx",
+      "review_round": "full_review_v2",
+      "previous_reasons": {
+        "reason": "confirmed_duplicate",
+        "keep_item_id": "physics:w3-phy-1121"
+      },
+      "previous_content_hash": "89da877a8e840cfedfb62fcd7041df83b235c781a71729e979008e2cae20992b"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "scope": "full structure, source alignment, media integrity, duplicate and explanation-consistency scans; manual review of all flagged cases",
+    "items_checked": 1200,
+    "source_documents_hashed": 642,
+    "question_and_explanation_image_files_verified": 1200,
+    "real_request_isolation_checks": 1200,
+    "protected_original_files_unchanged": 514,
+    "canonical_duplicate_groups": 0,
+    "confirmed_unresolved_source_or_media_issues": 0,
+    "manual_independent_physics_solution_verification": false,
+    "audit_report_sha256": {
+      "final_structure_and_request_audit.json": "6b7b802e3414fca22e727738a30f782d4249811e5859896910052d715fe0691d",
+      "final_source_text_audit.json": "e54e88c9d0a4eb3a29b326cc6bbbea04b40ddf0e37237552eb53752077f2e8fe",
+      "final_image_binding_audit.json": "cb9b65e23cdeeacf4e3ab9eaadb59874df351ce6eaae4120a229b1252161489c",
+      "final_content_consistency_audit.json": "6c97abcacdfe311a60115e927dc1ae82a31ce349fc4e30433753058c0932cf95"
+    }
+  },
+  "artifacts_sha256": {
+    "data/items.jsonl": "24c1047bb47758ea9397a6f9894cb14add79f8371fbcd1b57fac1566b9ac4b2c",
+    "schema.json": "5b3c2895d40f5277dacdaf747c3b09edb15474339d6f16f19dfb18f9c49769d0",
+    "README.md": "8f4f7713317e042eee1c4c5ba2a1c8af6460e63dce017ae39204ae0d5aa44600"
+  },
+  "explanation_image_references": 522,
+  "question_image_references": 834,
+  "previous_delivery_sha256": "524758c1dc60c24a550320de2ff7de8a57f0468d30293fb0f76dc273fcd43659",
+  "reviewed_variant_families": 5,
+  "full_review": {
+    "duplicate_items_replaced": 15,
+    "source_conflict_items_replaced": 8,
+    "source_restored_items": 282,
+    "source_restoration_reason_counts": {
+      "same_question_source_images_not_fully_delivered": 189,
+      "legacy_pdf_crop_replaced_with_same_exam_docx_view": 16,
+      "word_superscript_subscript_flattened": 110,
+      "official_ocr_text_pollution_and_missing_fraction": 1,
+      "word_table_missing_from_input": 2,
+      "omml_formula_missing_from_question_text": 3,
+      "same_paragraph_picture_anchor_before_question_text": 2,
+      "word_symbol_missing_from_question_text": 1,
+      "official_ocr_missing_chinese_character_chang": 1
+    },
+    "all_item_physics_solutions_manually_verified": false
+  }
+}

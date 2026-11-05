@@ -1,0 +1,228 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:educational-llm-benchmark:physics-1200-explained-20261105-v2",
+  "title": "Physics explained multiple-choice item",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "dataset_version",
+    "item_id",
+    "legacy_id",
+    "subject",
+    "question_type",
+    "stem",
+    "options",
+    "answer",
+    "answer_index",
+    "explanation",
+    "explanation_assets",
+    "explanation_provenance",
+    "assets",
+    "has_image",
+    "paper_group",
+    "source_locator",
+    "split",
+    "origin_item_id",
+    "replaces_item_id"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "junior_science.evaluation.v1"
+    },
+    "dataset_version": {
+      "const": "physics-1200-explained-20261105-v2"
+    },
+    "item_id": {
+      "type": "string",
+      "pattern": "^physics:w3-phy-[0-9]{4}$"
+    },
+    "legacy_id": {
+      "type": "string",
+      "pattern": "^w3-phy-[0-9]{4}$"
+    },
+    "subject": {
+      "const": "physics"
+    },
+    "question_type": {
+      "const": "single_choice"
+    },
+    "stem": {
+      "type": "string",
+      "minLength": 1
+    },
+    "options": {
+      "type": "object",
+      "required": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "properties": {
+        "A": {
+          "type": "string"
+        },
+        "B": {
+          "type": "string"
+        },
+        "C": {
+          "type": "string"
+        },
+        "D": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "answer": {
+      "type": "string",
+      "pattern": "^[A-D]$"
+    },
+    "answer_index": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 3
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "explanation_format": {
+      "const": "text_latex_inline_images_v1"
+    },
+    "explanation_assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/explanation_asset"
+      }
+    },
+    "explanation_provenance": {
+      "type": "object",
+      "required": [
+        "source_collection",
+        "source_file",
+        "source_sha256",
+        "original_qno",
+        "source_answer",
+        "status",
+        "requires_review"
+      ],
+      "properties": {
+        "source_file": {
+          "type": "string"
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "original_qno": {
+          "type": "string"
+        },
+        "source_answer": {
+          "type": "string",
+          "pattern": "^[A-D]$"
+        },
+        "status": {
+          "const": "source_extracted"
+        },
+        "requires_review": {
+          "const": false
+        }
+      }
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/input_asset"
+      }
+    },
+    "has_image": {
+      "type": "boolean"
+    },
+    "paper_group": {
+      "type": "string"
+    },
+    "source_locator": {
+      "type": "object"
+    },
+    "split": {
+      "type": "null"
+    },
+    "origin_item_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "replaces_item_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "input_asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "path",
+        "sha256",
+        "placement"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^assets/"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "placement": {
+          "enum": [
+            "stem",
+            "options_group",
+            "inline",
+            "question_crop"
+          ]
+        }
+      }
+    },
+    "explanation_asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "path",
+        "sha256",
+        "token",
+        "order"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "^explanation_assets/"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "token": {
+          "type": "string",
+          "pattern": "^\\[\\[EXPL_IMG[0-9]+\\]\\]$"
+        },
+        "order": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}
