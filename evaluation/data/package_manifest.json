@@ -1,13 +1,277 @@
 {
-  "count": 3735,
+  "count": 3378,
   "by_subject": {
-    "physics": 1200,
-    "biology": 1000,
-    "chemistry": 1535
+    "physics": 1098,
+    "biology": 987,
+    "chemistry": 1293
   },
   "original_paths": 958,
   "asset_files": 924,
   "converted_legacy_images": 36,
   "source_data_sha256": "0f9e7fdc60fbee1ce3e417c5adfcfa352518db328ce02afae12cdede80076649",
-  "packaged_data_sha256": "11b2922d02067ccdc83aee9c353a865b82639fa1f6d323e3616316b7e22141a2"
+  "packaged_data_sha256": "d6a0a26fafce7d76446ebe321edcf838d34f5484b1f143e58acb24c3ff21d4fb",
+  "enrichment_audit": "data/unified/enriched/changes.jsonl",
+  "enrichment_baseline_sha256": "11b2922d02067ccdc83aee9c353a865b82639fa1f6d323e3616316b7e22141a2",
+  "preview_status": "qualified_3378_synced",
+  "explanation_recovery_audit": "data/unified/explanation_recovery/text_audit.jsonl",
+  "physics_delivery": {
+    "source": "physics-data-collection/data/items.jsonl",
+    "dataset_version": "physics-1200-explained-20261105-v2",
+    "source_sha256": "24c1047bb47758ea9397a6f9894cb14add79f8371fbcd1b57fac1566b9ac4b2c",
+    "physics_count": 1200,
+    "physics_with_explanation": 1200,
+    "physics_with_question_images": 471,
+    "physics_with_explanation_images": 184,
+    "checked_referenced_files": 1200,
+    "exact_origin_matches": 848,
+    "items_with_inherited_labels": 0,
+    "other_subjects_unchanged": true,
+    "split": "physics_reset_to_null_as_delivered",
+    "note": "Local delivery integrated; remote branch was not fetched or merged. Source review labels retained, not independently certified."
+  },
+  "referenced_input_asset_files": 1024,
+  "known_required_image_missing_count": 0,
+  "referenced_explanation_asset_files": 377,
+  "shared_schema": "data/item.schema.json",
+  "physics_export": "data/physics.items.jsonl",
+  "physics_export_sha256": "7a19da94d7013f831137914ef6757d2769e579d4e8611d750d1d52ffa2fb4268",
+  "dataset_revision": "chemistry-active-1293-20261108-v6",
+  "chemistry_export": "data/chemistry.items.jsonl",
+  "chemistry_export_sha256": "d73c28b60b8dc15bdcf6055eb8333259d3ffc65fdf4ebd1bbfecbdbad196282e",
+  "chemistry_delivery": {
+    "dataset_version": "chemistry-explained-replacement-20261107-v1",
+    "source": "data/chemistry/explained_pool/items.selected.jsonl",
+    "pool_sha256": "1c1dbb5300070b273aca4c3dc84253e30c2e67dfb6c9d35ab804ec8d7a4ffc44",
+    "replacement_audit": "data/unified/chemistry_replacement/20261107-v1",
+    "before_sha256": "d75e451d86514f8a95c3cb28e9b8d13f55ab2f8a0e9daadbe157a51c5b119db8",
+    "after_sha256": "8a6ceb16c9e4ddc8bbec94052f014774b846defd519df0afb8ba2d8f3efe006e",
+    "total_before": 3735,
+    "total_after": 3735,
+    "replaced": 800,
+    "replacement_types": {
+      "single_choice": 793,
+      "multiple_choice": 7
+    },
+    "prior_no_candidate_target_items": 846,
+    "prior_no_candidate_items_remaining": 46,
+    "chemistry_count": 1535,
+    "chemistry_with_explanation": 973,
+    "chemistry_missing_explanation": 562,
+    "new_items_review_status": "unverified_source_solution",
+    "unreplaced_items_unchanged": true,
+    "other_subjects_unchanged": true,
+    "old_assets_deleted": false,
+    "old_predictions_reusable_for_replacements": false,
+    "remaining_note": "46 old no-candidate items and 516 earlier search candidates still lack formally accepted explanation text."
+  },
+  "chemistry_explanation_recovery": {
+    "target_items": 516,
+    "explanations_added": 12,
+    "candidate_items_unresolved": 504,
+    "chemistry_count": 1535,
+    "chemistry_with_explanation": 985,
+    "chemistry_missing_explanation": 550,
+    "before_sha256": "8a6ceb16c9e4ddc8bbec94052f014774b846defd519df0afb8ba2d8f3efe006e",
+    "after_sha256": "d69e7f53278394311719c2653f5248d29d78021b21b8a2d36aa3430d4d490fc8",
+    "question_ids_stems_options_answers_and_assets_unchanged": true,
+    "non_target_records_unchanged": true,
+    "other_subjects_unchanged": true,
+    "source_content_review_status": "unverified",
+    "audit": "data/unified/searched_explanation_recovery/changes.jsonl"
+  },
+  "chemistry_replacement_v2": {
+    "version": "chemistry-all-explained-replacement-20261107-v3",
+    "status": "applied",
+    "replacement_count": 550,
+    "replacement_types": {
+      "single_choice": 512,
+      "multiple_choice": 38
+    },
+    "chemistry_count": 1535,
+    "chemistry_with_explanation": 1535,
+    "chemistry_missing_explanation": 0,
+    "before_sha256": "d69e7f53278394311719c2653f5248d29d78021b21b8a2d36aa3430d4d490fc8",
+    "after_sha256": "21930826fdefbfca22995baec95ce32563dfdbe969eb725a53abbf969bd0351a",
+    "pool_sha256": "ba7ba6f77c933882dd2fbaec91c47cb6c6052b0ea777b4c4740ffae04775ad33",
+    "preserved_existing_items": 3185,
+    "preserved_existing_explained_chemistry_items": 985,
+    "other_subjects_unchanged": true,
+    "old_assets_deleted": false,
+    "old_results_valid_for_replaced_items": false,
+    "review_status": "machine_paired_source_solution_not_independently_certified",
+    "source": "data/chemistry/explained_pool_v2/items.selected.jsonl",
+    "audit": "data/unified/chemistry_replacement/20261107-v2"
+  },
+  "chemistry_review": {
+    "target_items": 550,
+    "screen_status": {
+      "automated_screen_no_issue_detected": 518,
+      "quarantined": 32
+    },
+    "difficulty": {
+      "L2": 306,
+      "L1": 160,
+      "blocked": 32,
+      "L3": 52
+    },
+    "primary_topics": {
+      "分子、原子、离子及微观解释": 33,
+      "元素、周期表与相对原子质量": 20,
+      "燃烧条件、灭火与缓慢氧化": 22,
+      "空气组成、氮气与稀有气体": 48,
+      "物理变化、化学变化及物质性质": 99,
+      "化学式、符号、化合价及组成计算": 7,
+      "酸碱指示剂与pH": 14,
+      "反应类型与催化剂": 17,
+      "分离、提纯与除杂": 43,
+      "科学家贡献与化学发展": 23,
+      "水的组成、净化与硬水软化": 11,
+      "酸、碱、盐的性质与反应": 31,
+      "营养、食品与健康": 12,
+      "仪器与基本操作": 4,
+      "化学反应定量计算与混合物推断": 6,
+      "纯净物、混合物、单质与化合物": 22,
+      "氧气的性质、用途与制取": 21,
+      "能源利用、环境保护与资源循环": 27,
+      "变量控制、证据与探究方法": 12,
+      "化肥与铵盐检验": 6,
+      "溶液、溶解与溶解度": 22,
+      "材料与化学技术应用": 3,
+      "物质检验与鉴别": 5,
+      "质量守恒与化学方程式": 8,
+      "金属、合金、活动性及锈蚀": 19,
+      "实验安全与事故处理": 10,
+      "碳单质、一氧化碳与二氧化碳": 5
+    },
+    "knowledge_unresolved": 0,
+    "before_sha256": "21930826fdefbfca22995baec95ce32563dfdbe969eb725a53abbf969bd0351a",
+    "answers_changed": 0,
+    "other_records_unchanged": true,
+    "expert_verified_items": 0,
+    "published": true,
+    "audit": "data/unified/chemistry_review/20261107-v1"
+  },
+  "chemistry_review_batch800": {
+    "target_items": 800,
+    "target_file": "data/unified/chemistry_replacement/20261107-v1/added.items.jsonl",
+    "screen_status": {
+      "automated_screen_no_issue_detected": 775,
+      "quarantined": 25
+    },
+    "difficulty": {
+      "L1": 236,
+      "L2": 480,
+      "L3": 56,
+      "blocked": 25,
+      "L4": 3
+    },
+    "primary_topics": {
+      "分子、原子、离子及微观解释": 76,
+      "酸碱指示剂与pH": 21,
+      "碳单质、一氧化碳与二氧化碳": 35,
+      "物理变化、化学变化及物质性质": 71,
+      "纯净物、混合物、单质与化合物": 52,
+      "酸、碱、盐的性质与反应": 45,
+      "分离、提纯与除杂": 36,
+      "仪器与基本操作": 31,
+      "燃烧条件、灭火与缓慢氧化": 28,
+      "能源利用、环境保护与资源循环": 22,
+      "质量守恒与化学方程式": 20,
+      "化学式、符号、化合价及组成计算": 58,
+      "化学反应定量计算与混合物推断": 10,
+      "氧气的性质、用途与制取": 26,
+      "空气组成、氮气与稀有气体": 40,
+      "变量控制、证据与探究方法": 12,
+      "溶液、溶解与溶解度": 49,
+      "物质检验与鉴别": 19,
+      "科学家贡献与化学发展": 10,
+      "化肥与铵盐检验": 5,
+      "金属、合金、活动性及锈蚀": 47,
+      "营养、食品与健康": 32,
+      "反应类型与催化剂": 12,
+      "材料与化学技术应用": 16,
+      "实验安全与事故处理": 15,
+      "元素、周期表与相对原子质量": 6,
+      "水的组成、净化与硬水软化": 6
+    },
+    "knowledge_unresolved": 0,
+    "before_sha256": "aa37bf9c426305d410794b9d1fc85f5a2deecc16d58c2762debdf38e89c73f6a",
+    "answers_changed": 0,
+    "other_records_unchanged": true,
+    "expert_verified_items": 0,
+    "published": true,
+    "audit": "data/unified/chemistry_review/20261108-batch800-v1"
+  },
+  "active_cleanup": {
+    "removed_from_active_dataset": 242,
+    "reasons": {
+      "outside_1350_new_items": 185,
+      "content_review_quarantined": 57
+    },
+    "active_chemistry": 1293,
+    "active_total": 3493,
+    "by_subject": {
+      "physics": 1200,
+      "biology": 1000,
+      "chemistry": 1293
+    },
+    "chemistry_types": {
+      "single_choice": 1249,
+      "multiple_choice": 44
+    },
+    "other_subjects_unchanged": true,
+    "retained_records_unchanged": true,
+    "backups_preserved": true,
+    "old_asset_files_deleted": false,
+    "audit": "data/unified/active_cleanup/20261108-v1"
+  },
+  "shared_field_audit": {
+    "path": "evaluation/data/quality_report.json",
+    "total": 3378,
+    "absent_required_keys": 0
+  },
+  "active_asset_files": 1401,
+  "shared_field_repair_audit": "data/unified/shared_field_repair/20261108-v1",
+  "dataset_version": "science-qualified-metadata-20261108-v7",
+  "qualified_release": {
+    "version": "science-qualified-metadata-20261108-v7",
+    "before": 3493,
+    "removed": 115,
+    "count": 3378,
+    "by_subject": {
+      "physics": 1098,
+      "biology": 987,
+      "chemistry": 1293
+    },
+    "removed_by_subject": {
+      "physics": 102,
+      "biology": 13
+    },
+    "reason_counts": {
+      "missing_domain": 42,
+      "missing_topic": 113,
+      "missing_knowledge_points": 113,
+      "required_image_missing": 2
+    },
+    "by_subject_type": {
+      "physics": {
+        "single_choice": 1098
+      },
+      "biology": {
+        "single_choice": 987
+      },
+      "chemistry": {
+        "single_choice": 1249,
+        "multiple_choice": 44
+      }
+    },
+    "referenced_input_asset_files": 1024,
+    "referenced_explanation_asset_files": 377,
+    "active_asset_files": 1401,
+    "retained_records_unchanged": true,
+    "backup": "data/unified/qualified_release/20261108-v1"
+  },
+  "historical_metadata_note": "Earlier enrichment/replacement/cleanup entries and original_paths/asset_files are historical snapshots, not current counts.",
+  "preview_items": 3378,
+  "preview_embedded_images": 1397
 }

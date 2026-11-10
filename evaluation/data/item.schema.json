@@ -1,0 +1,328 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Shared junior science item; subject-specific provenance extensions allowed",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "item_id",
+    "legacy_id",
+    "subject",
+    "question_type",
+    "stem",
+    "options",
+    "answer",
+    "explanation",
+    "answer_provenance",
+    "source_id",
+    "source_type",
+    "paper_id",
+    "paper_title",
+    "source_url",
+    "original_qno",
+    "source_locator",
+    "assets",
+    "has_image",
+    "image_role",
+    "image_role_method",
+    "shared_material",
+    "material_id",
+    "parent_item_id",
+    "year",
+    "region",
+    "grade",
+    "domain",
+    "topic",
+    "knowledge_points",
+    "cognitive_level",
+    "difficulty",
+    "paper_group",
+    "dedup_group",
+    "split",
+    "extraction_method",
+    "review_status",
+    "legacy_status",
+    "risk_flags",
+    "rubric",
+    "content_hash",
+    "legacy_record"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "junior_science.evaluation.v1"
+    },
+    "item_id": {
+      "type": "string"
+    },
+    "legacy_id": {
+      "type": "string"
+    },
+    "subject": {
+      "enum": [
+        "physics",
+        "chemistry",
+        "biology"
+      ]
+    },
+    "question_type": {
+      "enum": [
+        "single_choice",
+        "multiple_choice"
+      ]
+    },
+    "stem": {
+      "type": "string"
+    },
+    "answer": {
+      "type": "string"
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "source_type": {
+      "type": "string"
+    },
+    "image_role": {
+      "type": "string"
+    },
+    "image_role_method": {
+      "type": "string"
+    },
+    "paper_group": {
+      "type": "string"
+    },
+    "extraction_method": {
+      "type": "string"
+    },
+    "review_status": {
+      "type": "string"
+    },
+    "content_hash": {
+      "type": "string"
+    },
+    "paper_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "paper_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "original_qno": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "material_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_item_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "region": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "grade": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "domain": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "topic": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "cognitive_level": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "dedup_group": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "legacy_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "shared_material": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "has_image": {
+      "type": "boolean"
+    },
+    "rubric": {
+      "type": [
+        "object",
+        "array",
+        "string",
+        "null"
+      ]
+    },
+    "knowledge_points": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "legacy_record": {
+      "type": "object"
+    },
+    "options": {
+      "type": "object",
+      "minProperties": 2,
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "answer_provenance": {
+      "type": "object",
+      "required": [
+        "type",
+        "locator",
+        "match_status",
+        "method"
+      ]
+    },
+    "source_locator": {
+      "type": "object",
+      "required": [
+        "file",
+        "page",
+        "raw_file_sha256",
+        "notes"
+      ]
+    },
+    "difficulty": {
+      "type": "object",
+      "required": [
+        "value",
+        "method"
+      ]
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/asset"
+      }
+    },
+    "explanation_assets": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/explanation_asset"
+      }
+    },
+    "explanation_provenance": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "$defs": {
+    "asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "path",
+        "placement",
+        "sha256",
+        "expected_sha256",
+        "exists"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        },
+        "placement": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "expected_sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "exists": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": true
+    },
+    "explanation_asset": {
+      "type": "object",
+      "required": [
+        "asset_id",
+        "path",
+        "sha256",
+        "token",
+        "order"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

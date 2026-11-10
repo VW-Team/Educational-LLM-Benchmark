@@ -1,0 +1,59 @@
+{
+  "release": {
+    "version": "science-qualified-metadata-20261108-v7",
+    "before": 3493,
+    "removed": 115,
+    "count": 3378,
+    "by_subject": {
+      "physics": 1098,
+      "biology": 987,
+      "chemistry": 1293
+    },
+    "removed_by_subject": {
+      "physics": 102,
+      "biology": 13
+    },
+    "reason_counts": {
+      "missing_domain": 42,
+      "missing_topic": 113,
+      "missing_knowledge_points": 113,
+      "required_image_missing": 2
+    },
+    "by_subject_type": {
+      "physics": {
+        "single_choice": 1098
+      },
+      "biology": {
+        "single_choice": 987
+      },
+      "chemistry": {
+        "single_choice": 1249,
+        "multiple_choice": 44
+      }
+    },
+    "referenced_input_asset_files": 1024,
+    "referenced_explanation_asset_files": 377,
+    "active_asset_files": 1401,
+    "retained_records_unchanged": true,
+    "backup": "data/unified/qualified_release/20261108-v1"
+  },
+  "validation": {
+    "count": 3378,
+    "by_subject": {
+      "physics": 1098,
+      "biology": 987,
+      "chemistry": 1293
+    },
+    "checked_assets": 1024,
+    "errors": [],
+    "warnings": {
+      "unverified_content": 2280
+    },
+    "note": "结构通过不等于内容验收；无split的题目尚未完成划分。"
+  },
+  "limits": [
+    "Rule-derived difficulty and knowledge labels remain provisional, not expert or IRT calibrated.",
+    "Local-source URLs and original DOCX hashes may remain unavailable.",
+    "No unified train/dev/test split has been frozen."
+  ]
+}

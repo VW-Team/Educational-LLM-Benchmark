@@ -1,184 +1,113 @@
 # 初中理科模型评测目录
 
-本目录将三科统一数据、模型输入图片、离线题库预览和评测脚本放在一起。整份 `evaluation` 目录复制给队友即可使用，不依赖原电脑的绝对路径，也不需要保留仓库中的物理、生物原始交付目录。
+当前版本：`science-qualified-metadata-20261108-v7`（2026-11-08）。正式数据以本目录 `data/items.jsonl` 为准，覆盖之前版本。整个evaluation目录包含数据、图片、离线预览和评测脚本，可直接交给队友使用。
 
-目前模型服务商、模型名称和网络调用函数均留空。可以直接进行数据校验和评测流程预演；接入真实模型后才能生成预测和准确率。
+## 1 当前数据及筛选规则
 
-## 1 从哪里开始
+| 学科 | 单选 | 多选 | 合计 |
+|---|---:|---:|---:|
+| 物理 | 1098 | 0 | 1098 |
+| 化学 | 1249 | 44 | 1293 |
+| 生物 | 987 | 0 | 987 |
+| 总计 | 3334 | 44 | 3378 |
 
-### 只想看题目和图片
+本轮从3493题中移除115题：物理102题、生物11题缺少知识点/主题标签，另2道生物题缺少必需图片。缺失原因可能重叠，不能直接累加。移除ID及原因见data/removed_item_ids.jsonl；完整本地备份在仓库data/unified/qualified_release/20261108-v1/，未销毁历史原件。
 
-双击本目录的 **题库预览.html**，选择 Edge 或 Chrome 打开。可以离线按学科、题型、图片状态筛选，搜索题目ID、题干、选项和知识点。每页10题，点击图片放大，展开查看答案、解析及来源。首次打开约60余MB的文件需要稍等。
+保留题的题干、选项、答案、解析和图片引用没有改写。领域、主题、知识点、认知层级、难度及方法均非空。缺少公开URL或原始DOCX哈希的本地交付题不因此删除，不伪造链接或哈希。年份、地区、年级保留原值，允许为空。
 
-HTML内部已包含题目和图片，不需要启动服务器或自行解析路径。它是浏览副本，不是正式模型输入来源。页面上的图片数量可能与下方评测资产文件数不同：同图去重及WMF转换可能合并资产，但每题的图片引用保持对应关系。
+通过完整性筛选不等于专家内容终审通过。规则标签仍需复核，来源答案、解析和图题匹配仍可能有语义错误；删掉无标签题可能改变知识点分布，不代表覆盖均衡。旧题预测、准确率不能直接当作当前版本结果。
 
-### 要写脚本或开始评测
+## 2 数据在哪、怎么看
 
-读取 **data/items.jsonl**。每行是一道题的JSON对象，图在 **assets/**。题目里的 `assets[].path` 一律相对于本 `evaluation` 目录。不要从HTML中重新提取数据，也不要把本地路径直接当作云端模型可以访问的URL。
+- data/items.jsonl：正式全科输入，一行一道题。
+- data/physics.items.jsonl、chemistry.items.jsonl、biology.items.jsonl：同版本单科导出。
+- data/item.schema.json：统一字段约定。
+- data/package_manifest.json：数量、版本、哈希与历史记录。
+- data/quality_report.json：本轮筛选与结构校验结果。
+- data/removed_item_ids.jsonl：本轮移除ID和原因。
+- assets/：模型输入题图；explanation_assets/：来源解析图，仅供浏览/核查。
+- 题库预览.html：离线看题、图片、答案和解析，可筛选搜索，不是模型输入来源。
+- scripts/：校验、输入构造、评分和模型调用占位；config/model.example.json：配置模板。
+- results/：运行产物，不提交Git。
 
-先在终端进入本目录：
+当前题表引用1024个题图文件和377个解析图文件，共1401个不同路径资产。目录保留历史未引用图片，不按目录文件总数统计当前配图。
 
-```powershell
-cd E:\Educational-LLM-Benchmark\evaluation
-python scripts/validate.py
-python scripts/run_eval.py --dry-run
-```
+assets[].path相对于本evaluation目录解析，复制整个目录即可，不依赖原电脑路径。云端模型不能读取本地路径，输入构造会读取文件并转换为data URL。不要用legacy_record内的旧路径定位图片。离线HTML已内嵌图片，可单独给队友看题；脚本应读JSONL。
 
-队友解压或克隆到其他位置时，替换第一行即可。脚本会依据自身位置定位数据，从其他工作目录运行时默认数据和图片路径仍然有效。
+## 3 统一数据单元与本次变化
 
-## 2 文件结构
+一条记录是一道可独立评分的选择题，不是一套试卷或一张图片。本次原有核心键保持兼容，未强制修改schema_version；标注追溯信息为可选扩展。
 
-```text
-evaluation/
-├── README.md                     当前使用说明
-├── requirements.txt              依赖说明 预演只需Python标准库
-├── 题库预览.html                  离线看题 图片内嵌
-├── config/
-│   └── model.example.json         空模型配置模板
-├── data/
-│   ├── items.jsonl                正式脚本读取的统一题表
-│   └── package_manifest.json      数量 原始输入和打包数据哈希
-├── assets/
-│   └── <sha256>.png 或 jpg        按内容哈希命名的题图
-├── scripts/
-│   ├── common.py                  读题 图片定位 输入构造 答案解析
-│   ├── validate.py                字段 图片哈希及已知切分组校验
-│   ├── run_eval.py                预演和接入后的逐题评测流程
-│   └── model_adapter.py           待实现的唯一模型调用入口
-└── results/                       运行产物 默认不纳入Git
-```
+| 字段 | 含义和当前约定 |
+|---|---|
+| item_id、legacy_id、subject | 唯一ID、原ID和physics/chemistry/biology |
+| question_type、stem、options | 单选/多选、题干、选项映射；不重排选项 |
+| answer | 单选如C、多选如ACD，仅本地评分使用 |
+| explanation、explanation_assets、explanation_provenance | 来源解析、解析图和追溯，不传给解题模型 |
+| assets、has_image、image_role、image_role_method | 题图和图片必要性；纯文字题assets可空 |
+| shared_material、material_id、parent_item_id | 共享材料及关联关系，独立题可空 |
+| domain、topic、knowledge_points | 领域、主题、知识点，本版均非空，但非全部人工确认 |
+| cognitive_level | 认知要求，不等于学生实测难度 |
+| difficulty | 对象，含value和method；新初标另含evidence、calibration、review_status |
+| metadata_annotation_provenance | 本轮补知识点的规则、命中词、分值、暂定状态；分值不是置信概率 |
+| cognitive_level_provenance | 本轮补认知层级的规则和暂定状态，仅部分记录有此字段 |
+| paper_id、paper_group、original_qno、paper_title | 来源试卷、同卷分组、原题号和标题 |
+| source_id、source_type、source_url | 来源集合、类型、公开网址，本地交付题网址可空 |
+| source_locator | 原文件、页码/段落、原件哈希、备注；DOCX段落不等于PDF页码 |
+| answer_provenance | 答案提取方法、定位和匹配状态，不表示已独立核验正确 |
+| year、region、grade | 年份、地区、年级，保留原值，暂不补全 |
+| dedup_group、dedup_method | 重复关联组和方法；新物理分组为精确题干+选项+资源指纹，不是语义近重复检测 |
+| split | 暂为空，尚未冻结统一训练/验证/测试划分 |
+| review_status、risk_flags、content_review | 审核状态、风险及已有筛查结果，不把结构校验当作专家验收 |
+| rubric | 选择题可空，尚未加入主观题评分量表 |
+| content_hash、legacy_record | 历史指纹和原记录备份；文件校验以manifest与资产sha256为准 |
 
-`assets/`是实际图片文件，`data/`是题目与图片的关联记录。两者一起交给脚本。`题库预览.html`仅供人浏览，可以单独分享。
+### 难度与知识点标注
 
-## 3 当前包含哪些数据
+物理、生物新增difficulty.method为subject_task_demand_surface_rule_v1_not_student_calibrated。L1直接识记、L2单步应用/图示判断、L3多线索分析、L4实验方案/变量控制，均为候选标签。脚本根据表面词语粗判，不理解完整解题过程；calibration为uncalibrated，review_status为provisional_rule_label。
 
-| 学科 | 题型 | 数量 | 这份数据的来源范围 |
-|---|---|---:|---|
-| 物理 | 单选 | 1200 | 68题直接来自官网试卷 1132题来自已购本地合集 |
-| 化学 | 单选 | 1489 | 公开HTML练习页中已自动配对答案的候选题 |
-| 化学 | 多选 | 46 | 公开HTML练习页明确声明的多选题 |
-| 生物 | 单选 | 1000 | 本地精品解析DOCX语料构建的交付版本 |
-| 总计 | 选择题 | 3735 | 统一格式池 尚非全量内容验收完成的数据集 |
+化学保留chemistry_task_demand_rule_v2_not_student_calibrated。三科虽然同用L1—L4名称，尚未跨科校准，不能直接比较；没有学生作答数据，不是答对率分层，也不是IRT。
 
-化学官方卷OCR候选、待补答案表和剔除表不在本次范围。生物采用本次实际DOCX交付版本，不能继续混用此前PPT中的爬虫767题加人工233题口径。
+补知识点复用队员已有知识点体系，保留命中词和暂定状态，可用来源解析辅助标注；这些信息不传给解题模型。规则补标不等于人工内容终审。
 
-原统一题表引用958个不同路径。本目录将相同内容复用，并将36个WMF等旧格式图片文件转为浏览器和常见视觉接口支持的PNG，最终包含924个资产文件。转换图像格式不等于修复题面、裁图边界或图片语义。
+### 生物来源定位
 
-仍有54道需图但无可靠图片的记录。脚本会在调用前排除，并保存ID及原因；其余风险标签不自动删除。全量字段 `review_status` 仍为 `unverified`，可以用于流程联调，但正式结论前应完成负责人批准的数据验收与测试集冻结。
+生物source_locator新增delivery_file、delivery_sha256，指向交付JSONL，不是原始DOCX。原始DOCX未提供，raw_file_sha256仍可空。答案locator补交付文件、原文件名与原题号；answer_provenance.method为delivered_docx_extraction_not_independently_verified，original_document_available=false明确表示未核验原件。交付原件不在便携目录也不影响评测，这些字段只用于追溯。
 
-## 4 一条数据代表什么
+### 图片结构
 
-当前一条记录是一道可独立评分的选择题，不是一套试卷，也不是一张图片。`item_id`是统一唯一标识，`legacy_id`保留旧题号，例如物理 `physics:phy-0001` 对应旧ID `phy-0001`。这样原模型回答还能映射回题目。
+每张题图包含asset_id、path、sha256、placement。placement可为stem、inline、options_group、question_crop。生物inline图可用legacy_token对应[[IMG1]]。组合选项图整体传入，不假定已拆成A—D。original_path等仅供追溯，模型只使用当前path。解析图片与题目图片严格分开。
 
-同一套卷可以有多条记录，通过 `paper_group`关联。共用阅读材料通过 `material_id`关联。近重复候选通过 `dedup_group`关联。这些分组表示不同关系，不能混成一个“重复题”字段。
+## 4 校验与评测
 
-### 核心字段
-
-| 字段 | 类型 | 含义 |
-|---|---|---|
-| schema_version | string | 本目录为junior_science.evaluation.v1 |
-| item_id legacy_id | string | 统一ID和原始ID |
-| subject | string | physics chemistry biology |
-| question_type | string | single_choice或multiple_choice |
-| stem | string | 题干 原样保留 |
-| options | object | 选项字母到文本的映射 不重排选项 |
-| answer | string | 单选如C 多选如ACD 仅用于本地评分 |
-| explanation | string | 来源解析 未提供时为空字符串 |
-| shared_material material_id | string或null | 共享材料及关联ID |
-| assets | array | 当前题目关联的图片 可以为空数组 |
-| has_image | boolean | 是否绑定了图片 不代表图片必要性已人工确认 |
-| image_role | string | image_required image_assistive text_sufficient unknown |
-| image_role_method | string | 旧规则判断等标签方法 |
-| source_id source_type | string | 原来源集合ID及类型 |
-| paper_id paper_group | string | 具体来源单元及切分分组 |
-| paper_title source_url original_qno | string或null | 卷名 链接 原题号 |
-| source_locator | object | 原文件 页码 备注及未取得的原件哈希 |
-| year region grade | integer或string或null | 年份为整数或null 地区年级为字符串或null |
-| domain topic knowledge_points | string或array | 领域 主题 知识点标签 |
-| cognitive_level | string或null | 原认知要求标签 不等于学生实测难度 |
-| difficulty | object | 难度值与方法 无标签时为null |
-| split | string或null | 保留物理dev test recent 生物化学尚未划分 |
-| review_status legacy_status | string或null | 当前未验收状态与原状态 |
-| risk_flags | array | 已记录的数据质量问题 |
-| content_hash | string | 原统一版本精确指纹 本次仅迁移资产时保留 用于追溯而非新文件校验 |
-| legacy_record | object | 原记录备份 可能仍含旧路径 不用于本目录图片定位 |
-
-### assets数组怎样用
-
-每张图保存 `asset_id`、`path`、`sha256`和`placement`。打包后路径类似 `assets/<哈希>.png`，哈希对应本目录实际文件。`original_path`和`original_sha256`保留旧位置及原文件哈希，便于追溯。不要用备份字段替代当前 `path`。
-
-- `placement=stem`：题干配图，放在题干后。
-- `placement=options_group`：包含多个选项的组合图，整体提供给模型，不能假装已经拆成A到D。
-- `placement=inline`：生物题内图片。`legacy_token`如`[[IMG1]]`与题干或选项内占位符对应，输入构造时在该处插入图片。
-- `placement=question_crop`：化学原题裁图，可能包含题干和选项，按附图提供。裁图正确性仍需复核，尤其不能混入其他题或答案解析。
-
-一题可以有多张图；多题可以共用一个哈希资产。`source_preview`等字段可能指向未打包的来源证据，不是本目录的模型输入图片。模型图片定位仅使用 `assets[].path`。
-
-## 5 校验和流程预演
-
-`validate.py`检查题目ID、题干、选项、答案合法性，逐图检查文件与SHA-256，并检查已标split的同卷、重复组、材料组是否跨切分。它无法证明原答案正确、题图语义准确，也无法证明空split题已完成划分。
-
-默认报告是 `results/validation.json`。缺图和未验收作为警告，结构错误会返回非零退出码。
+在evaluation目录运行：
 
 ```powershell
 python scripts/validate.py
-python scripts/run_eval.py --dry-run --subject physics --limit 20 --out results/physics-smoke
-python scripts/run_eval.py --dry-run --subject biology --out results/biology-check
-python scripts/run_eval.py --dry-run --subject chemistry --out results/chemistry-check
+python scripts/test_pipeline.py
+python scripts/run_eval.py --dry-run --out results/all-check-v7
 ```
 
-全量预演：
+普通读题、校验、预演仅需Python标准库。输出目录非空时换一个out目录。预演保存请求预览、排除原因与数量，accuracy为空，不调用模型、不产生假预测。
+
+模型调用仍留空。复制config/model.example.json为本地配置，通过环境变量提供密钥，在scripts/model_adapter.py的call_model(request, config)接入模型。具体服务商、模型、推理模式、解释保留、重试和参数对齐需统一确认并记录；新增difficulty等字段不等于已开启模型推理。
+
+输入白名单只有题干、选项、共享材料和题图。答案、来源解析、解析图、难度、知识点、来源记录均不发送。当前严格评分：单选完整字母，多选完全匹配字母集合（AC与CA等价）；重复字母、非法选项或解释性长回答解析失败计错。技术失败默认计错，无自动重试。
+
+保留内容隔离、未确认图片绑定、缺图和答案重解析失败等排除规则。结构通过不证明科学内容或图题语义正确，review_status仍保留原状态。
+
+## 5 数据划分与维护
+
+当前三科split均为空，不传split遍历全池；传test不能代表评测全部题。训练前按同卷、材料、重复/同源关联组冻结划分，不逐题随机切分造成泄漏，也不要训练全部3378题后再以原池成绩作为独立测试成绩。
+
+当前唯一正式输入为本目录JSONL。data/unified/full/、原始交付和旧预览ZIP为历史版本，不能覆盖回来。修改后同步三科导出、manifest数量和哈希，再在仓库根目录运行：
 
 ```powershell
-python scripts/run_eval.py --dry-run --out results/all-check
-```
-
-预演将生成：
-
-- `requests_preview.jsonl`：待发送内容预览，图片暂为本目录相对路径，方便人工检查，不含答案和解析。
-- `excluded.json`：排除题号和原因。
-- `summary.json`：筛选数、可调用数、排除数和分科数量。accuracy为null。
-
-预演不读取密钥、不请求模型、不生成假预测。已非空的输出目录会被拒绝覆盖，请每次换目录。`--limit`截取筛选后的前N题，排除缺图后实际可调用题数可能少于N。
-
-## 6 哪里接入模型
-
-复制 `config/model.example.json` 为本地配置，填写provider、model和base_url等，并通过环境变量设置密钥。接着只实现 **scripts/model_adapter.py中的call_model(request, config)**。
-
-函数返回最终答案文本，例如 `C`或`ACD`。如果服务商单独返回推理内容，适配器只返回最终回答，不把推理内容拼到最终答案里。具体推理模式、图像限制和重试策略需要在接入时确认并保存。
-
-`common.build_request(row, embed=True)`构造包含text与image_url的消息，图片编码为data URL；模型接口若使用不同协议，在适配器转换。不将本机路径发送给云服务。输入构造使用白名单，只选取题干、选项、共享材料和图片；答案、解析、认知标签、难度和来源记录均不发送。
-
-接入并核验后，才运行下面的命令；当前未实现调用时会明确报错：
-
-```powershell
-python scripts/run_eval.py --config config/model.local.json --subject physics --split test --out results/model-test-v1
-```
-
-真实运行保存 `results.jsonl`中的原始最终回复、解析结果、标准答案、正确与否和技术错误类别，并输出总体及分科、题型成绩。答案仅在本地评分后写入结果文件。
-
-当前评分采用严格规则：单选为完整字母，多选为无重复字母集合；`CA`与`AC`等价，解释性长回答、重复字母或非选项字母无法解析并计错。技术失败默认计错、无自动重试；改变规则需新版本记录。缺图题先排除，不纳入准确率分母，报告中单列。没有有效样本时准确率为null。
-
-## 7 数据划分与正式使用边界
-
-默认不传 `--split`会遍历整个数据池，只适合联调。物理保留既有dev/test/recent，生物和化学当前split为空。不要给三科统一传test后误以为评测了全部三科。
-
-训练前需按试卷、共享材料、近重复关联组统一冻结划分，再分别导出训练、验证和测试文件。不要把3735题全部训练后再在同一批题上报告成绩。原物理1080题结果与新划分结果分开保存。
-
-所有已提供图片会随题目输入。图文题与纯文本题的组间分差不等于去图对照实验。图片作用和标签未统一人工校准前，不据此推断严格的视觉因果效果。
-
-## 8 如何维护与重新生成
-
-原始统一题表仍在仓库根目录 `data/unified/full/items.jsonl`。本目录是便携评测副本，将图片移到单一assets目录并转换了浏览器不支持的旧格式。修改正式数据时先更新上游、重新校验，再从仓库根运行：
-
-```powershell
-python scripts/build_preview_package.py
-python scripts/build_evaluation_directory.py
+python scripts/render_evaluation_preview.py
 python evaluation/scripts/validate.py
+python evaluation/scripts/test_pipeline.py
 ```
 
-前两条构建命令需要Pillow处理WMF等文件格式；旧格式转换依赖本机图形解码支持，已打包后的评测不需要Pillow。本目录中普通JSONL读取、校验和dry-run只依赖Python 3.10+标准库。API接入后自行在requirements.txt补齐并固定相应SDK版本。
+不要直接运行旧build_preview_package.py或build_evaluation_directory.py重建当前库，它们读取历史上游，可能恢复已移除题。manifest较早的补录、替换、cleanup等嵌套字段为历史快照，当前以顶层count/by_subject和qualified_release为准。
 
-`package_manifest.json`记录上游和打包数据的SHA-256以及数量。重新生成会覆盖本目录数据与预览，不改原数据、不自动清除旧资产、不修改原评测成绩。更新预览前先完成上游预览生成，避免浏览副本与题表不同步。
-
-分发时复制整个evaluation目录；只看题可单独发送HTML。所有路径均按本目录为根解析。密钥配置和运行结果默认不提交仓库。此处完成本地整理，提交推送另按团队流程执行。
+本轮筛选脚本为仓库scripts/publish_qualified_evaluation.py，补标脚本为scripts/repair_shared_metadata.py。脚本保留不可覆盖的审计快照，不是可随意重复执行的全量构建命令。包内quality_report和移除ID表可直接阅读；本地完整备份保留，但不要求队友下载历史大文件。

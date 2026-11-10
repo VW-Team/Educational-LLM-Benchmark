@@ -19,6 +19,11 @@ def resolve_asset(asset):
 
 
 def eligible(row):
+    if 'content_review_blocked' in row.get('risk_flags', []) or row.get('content_review', {}).get('status') == 'quarantined':
+        return False, 'content_review_blocked'
+    for risk in ('image_match_number_only_unverified', 'empty_option_without_options_image', 'answer_reparse_unresolved'):
+        if risk in row.get('risk_flags', []):
+            return False, risk
     if 'required_image_missing' in row.get('risk_flags', []):
         return False, 'required_image_missing'
     if row.get('image_role') == 'image_required' and not row.get('assets'):
