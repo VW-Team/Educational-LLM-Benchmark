@@ -1,0 +1,30 @@
+{
+  "version": "science-3273-explained-20261110-v1",
+  "count": 3273,
+  "by_subject": {
+    "physics": 1098,
+    "biology": 920,
+    "chemistry": 1255
+  },
+  "answer_count": 3273,
+  "explanation_count": 3273,
+  "items_with_input_images": {
+    "physics": 448,
+    "biology": 205,
+    "chemistry": 5
+  },
+  "input_asset_files": 1001,
+  "explanation_asset_files": 377,
+  "items_sha256": "4925b56434db578cdb6c662359106543e6e327df654ad2dc5bc78ed36179fcc4",
+  "subject_sha256": {
+    "physics": "3513b545e45bb5e61f718f8bc963b8bbc13d15fa91ce0f389071a3191a0eabe8",
+    "chemistry": "34032fa61916d0d066e1e0a946873dbcd953381ecac10c41df33c974aa15c13b",
+    "biology": "bc5363aac5f748e2f15086f4ddb3ad35af8351d42b23d08d4161ff2df352b9fe"
+  },
+  "schema_sha256": "10a93909156fce3ae8b8c5e02395b2ee3f48bf1711c65e970c05b8fdc6314df6",
+  "source_repository": "https://github.com/VW-Team/Educational-LLM-Benchmark",
+  "source_branch": "chemistry/data-collection",
+  "source_commit": "1ce300809a24fb1fff38aefee630193163ec5b3a",
+  "split": "unassigned",
+  "review_scope": "见 audit/README.md；生物原始 Word 未提供。"
+}
