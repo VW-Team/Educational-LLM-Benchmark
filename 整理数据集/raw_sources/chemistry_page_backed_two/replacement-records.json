@@ -1,0 +1,143 @@
+[
+  {
+    "n": 1,
+    "old_id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_2e52e84a57e837d2ea0f",
+    "question": "下列实验方法或操作能达到目的是",
+    "choices": {
+      "A": "鉴别木炭粉和氧化铜：混合加热观察是否有红色物质生成",
+      "B": "粗盐中难溶性杂质的去除：操作依次为称量、过滤、溶解和蒸发",
+      "C": "除去氯化钠溶液中的硫酸铜：加入适量的氢氧化钠溶液并过滤",
+      "D": "增加鱼池中的氧气含量：打开鱼池水泵，将水喷向空中"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/91216223.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_page_backed_two/01-source.html",
+      "qno": "15",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "46a1cdb451950652ff8c14fed8840abc75db14ffacca10aced76936154b8e0fe"
+    },
+    "topic": "粗盐提纯顺序与实验方案评价",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.2962962962962963,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "title": "2023年重庆市中考化学试题（A卷）",
+    "year": 2023,
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_paper_page_preview",
+      "pages": [
+        3
+      ],
+      "question_number": "15",
+      "title_page": {
+        "path": "raw_sources/chemistry_page_backed_two/salt-page01.png",
+        "sha256": "4523c20eb9ed5097f16cfe5f396c72df15770a613d30bb2720c07074b60a44dc"
+      },
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/salt-page03.png",
+          "sha256": "7578bafb2561e8a631631aa14518a42827871d678c74a9a0df8508eaf12ea3fc"
+        }
+      ],
+      "source_url": "https://www.yeyulingfeng.com/wendang/91216223.html",
+      "include_in_model_input": false,
+      "official_authentication": false
+    },
+    "solution": {
+      "type": "public_original_solution_page_normalized",
+      "url": "https://www.yeyulingfeng.com/wendang/91216224.html",
+      "pages": [
+        7
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/salt-solution-page07.png",
+          "sha256": "659971fccf5957c6471e06f35120c44076838b8319c7573b85cccd66851fae30"
+        }
+      ],
+      "processing": "表格按选项逐行转成文本；解析B只保留已被题面支持的“应先溶解后过滤”，省略原解析中不严谨的步骤括注；答案D与来源一致。"
+    }
+  },
+  {
+    "n": 2,
+    "old_id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_f0db2440a2c917a75f41",
+    "question": "2025年5月12日是第17个全国防灾减灾日，主题是“人人讲安全，个个会应急——排查身边灾害隐患”。下列做法正确的是",
+    "choices": {
+      "A": "电动自行车在居民楼内充电",
+      "B": "夜间煤气泄漏开灯检查",
+      "C": "在加油站内拨打电话",
+      "D": "楼房起火时，用湿毛巾捂住口鼻，贴近地面逃离"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_page_backed_two/02-source.html",
+      "qno": "1",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "caa58ac12b4e297f429e79a704b67407932f5139431712a6fe4ca2abfbf16a9e"
+    },
+    "topic": "防灾减灾与防火安全",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.3904761904761905,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "title": "威海市2025年初中学业考试化学试题（A卷）",
+    "year": 2025,
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_docx_rendered_pdf",
+      "pages": [
+        1
+      ],
+      "question_number": "1",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/safety-original-page01.png",
+          "sha256": "08c560b505a2aef4bf4a9c826cf346e78192a4d46e94e6102baff6cf4acbed80"
+        }
+      ],
+      "document_file": {
+        "path": "raw_sources/chemistry_page_backed_two/safety-original.docx",
+        "sha256": "bd9574d946cbbafebd071a0b3f5b1f48d06329a8c295996ed932049afbe262e0"
+      },
+      "pdf_file": {
+        "path": "raw_sources/chemistry_page_backed_two/safety-original.pdf",
+        "sha256": "8fa6a1d5b3c5b1d4e638de53a013a33ed3c08f18d0a371b904caa9a8367cff9d"
+      },
+      "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "page_basis": "Word导出PDF从第1页计，排版为试卷9页+空白页+答案8页；下载文件虽名原卷但实际包含答案，与解析版下载文件相同。"
+    },
+    "solution": {
+      "type": "public_original_solution_page_normalized",
+      "url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+      "pages": [
+        11
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/safety-answer-page11.png",
+          "sha256": "16b43fb22c11789757ae8e11768f4e58ad1a4436c5410b90f78b8512008ba254"
+        }
+      ],
+      "processing": "解析据下载文档答案第1页规范化转录；PDF文件第11页。"
+    }
+  }
+]

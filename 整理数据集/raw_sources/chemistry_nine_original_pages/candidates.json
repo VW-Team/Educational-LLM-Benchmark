@@ -1,0 +1,1345 @@
+[
+  {
+    "n": 1,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_803cea34ab2103e790f1",
+      "candidate": {
+        "qno": "3",
+        "stem": "水是生命之源。下列有关水的说法正确的是",
+        "options": {
+          "A": "水变燃油可以实现",
+          "B": "冰水共存物属于混合物",
+          "C": "电解水的实验中，电源正极产生氢气",
+          "D": "生活中常用煮沸的方法降低水的硬度"
+        },
+        "answer": "D",
+        "explanation": "燃油中含碳元素，水中不含碳元素，水不能变成燃油；冰水共存物只含水，属于纯净物；电解水时正极产生氧气；生活中可通过煮沸降低水的硬度。故选D。",
+        "offset": null
+      },
+      "url": "https://www.tthaoke.com/shijuan_1631.html",
+      "snapshot": "data/review-20261129/added-four/enshi-solution.html",
+      "title": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "水的组成、硬度与净化",
+      "kp": [
+        "CHEM.PROP.SOL"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/added-four/enshi-solution-p002.jpg"
+      ],
+      "input_image": null,
+      "scope_change": ""
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_0ef3f987d512cafcbec4",
+        "question": "列关于水的说法中，正确的是",
+        "choices": {
+          "A": "水是由氢原子和氧原子构成的",
+          "B": "水是由氢气和氧气组成的",
+          "C": "水是一种常见的溶剂",
+          "D": "电解水时，正极产生氢气，负极产生氧气"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.373134328358209
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_98070e8642e2a5a785bb",
+        "question": "水是生命之源。下列关于水的说法正确的是",
+        "choices": {
+          "A": "可从海水中获得淡水",
+          "B": "水资源取之不尽，用之不竭",
+          "C": "水由氢气和氧气组成",
+          "D": "水变成水蒸气时，分子种类发生改变"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.37037037037037035
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_eef242f4d4647e5554b4",
+        "question": "变考法（2025·山东·中考真题）下列有关水和溶液的说法正确的是",
+        "choices": {
+          "A": "河水经静置、过滤后所得液体属于纯净物",
+          "B": "电解水实验说明水由氢气和氧气组成",
+          "C": "物质溶于水形成溶液时，溶质以分子或离子形式存在",
+          "D": "均一、稳定的无色液体一定是溶液"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3375
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_9d3849bf4ecf2834bf18",
+        "question": "（2025·黑龙江·中考真题）下列有关物质的性质和用途对应关系正确的是",
+        "choices": {
+          "A": "一氧化碳具有还原性——作燃料",
+          "B": "活性炭具有吸附性——降低水的硬度",
+          "C": "氮气的化学性质不活泼——可作保护气",
+          "D": "焊锡的熔点高——焊接金属"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2916666666666667
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_90a60f821682292ba826",
+        "question": "水是生命之源，下列与水有关的说法不正确地是",
+        "choices": {
+          "A": "德：地球上可利用的淡水少，我们应该爱护水资源，节约用水",
+          "B": "智：使用硬水会给生活带来许多麻烦，生活中可用煮沸的方法将硬水软化",
+          "C": "体：剧烈运动、大量出汗后，可以饮用适量食盐水补充人体所需的无机盐",
+          "D": "劳：加洗洁精洗涤餐具上的油污，是因为洗涤剂可以溶解油污"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2885572139303483
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_65ea2a9360579e03b1ca",
+        "question": "（2026·江苏连云港·中考真题）水是人类重要的自然资源。下列对水的性质描述中属于化学性质的是",
+        "choices": {
+          "A": "冰的密度比水小",
+          "B": "水是无色透明液体",
+          "C": "能与酒精以任意比例互溶",
+          "D": "通电时能分解为氢气和氧气"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2714285714285714
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_3f494efe724bd1e939b3",
+        "question": "下列有关说法不正确的是",
+        "choices": {
+          "A": "河水经过沉淀、过滤、吸附、蒸馏等净化过程得到自来水",
+          "B": "常用澄清石灰水检验蜡烛燃烧后产生的二氧化碳",
+          "C": "CO2和 CO 的化学性质差异较大是因为分子构成不同",
+          "D": "电解水实验中得到氢气与氧气，说明水是由氢、氧两种元素组成"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2711864406779661
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_ac5b4d0fca1ce5f395dd",
+        "question": "（2024秋 瑶海区期中）下列有关空气的说法正确的是（　　）",
+        "choices": {
+          "A": "空气是混合物",
+          "B": "空气是由空气分子构成",
+          "C": "空气中氮气极易溶于水",
+          "D": "空气中稀有气体的体积分数最大"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2698412698412698
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_6fa8385a0f396805220c",
+        "question": "下列有关能源利用的说法错误的是",
+        "choices": {
+          "A": "电动汽车使用的电能都来自可再生能源",
+          "B": "石油炼制可得到汽油、煤油和柴油",
+          "C": "可燃冰的利用有利于缓解传统化石能源的短缺",
+          "D": "煤燃烧产生的二氧化硫会导致酸雨的形成"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.267515923566879
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b5069598d561c6e8adb2",
+        "question": "水是重要和不可替代的生命源泉。下列对水的认识错误的是",
+        "choices": {
+          "A": "采取有效措施降低水资源消耗",
+          "B": "明矾可用于吸附水中悬浮杂质",
+          "C": "废水、污水均须处理，不能直接排放",
+          "D": "活性炭用于自来水杀菌消毒"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.26666666666666666
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_f01e9c6a0d9346f8602f",
+      "candidate": {
+        "qno": "5",
+        "stem": "下列有关碳和碳的氧化物，说法正确的是",
+        "options": {
+          "A": "金刚石和石墨物理性质不同，是因为构成它们的原子大小不同",
+          "B": "C60表示1个C60分子由60个碳原子构成",
+          "C": "碳在氧气中燃烧生成二氧化碳，在空气中燃烧生成一氧化碳",
+          "D": "二氧化碳能和碳反应生成一氧化碳且放出热量"
+        },
+        "answer": "B",
+        "explanation": "金刚石与石墨物理性质不同是因为碳原子排列方式不同；C60可以表示一个C60分子及其由60个碳原子构成；碳燃烧的产物取决于氧气是否充足；二氧化碳与碳反应生成一氧化碳时吸收热量。故选B。",
+        "offset": null
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/181204.html",
+      "snapshot": "data/review-20261129/nine-original-pages/carbon-chaoyang.html",
+      "title": "2021年辽宁省朝阳市中考化学试卷（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "碳单质结构与性质",
+      "kp": [
+        "CHEM.STRUCT.ELEM"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/nine-original-pages/carbon-chaoyang-page02.png",
+        "data/review-20261129/nine-original-pages/carbon-chaoyang-page03.png"
+      ],
+      "input_image": null,
+      "scope_change": "由同素异形体配对改为碳单质结构及碳氧化物综合辨析。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_489056685cc28eccb5d1",
+        "question": "对化学方程式的叙述正确的是",
+        "choices": {
+          "A": "反应中CO、O2的质量比为7：8",
+          "B": "2个一氧化碳分子加1个氧分子等于2个二氧化碳分子",
+          "C": "一氧化碳与氧气在点燃条件下生成二氧化碳",
+          "D": "一氧化碳加氧气点燃等于二氧化碳"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.34
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_d872e288b640f29f6184",
+        "question": "变考法（2025·云南·中考真题）下列有关碳和碳的氧化物说法不正确的是",
+        "choices": {
+          "A": "CO和CO2均可通过C和O2反应得到",
+          "B": "CO可作燃料，CO2可作气体肥料",
+          "C": "CO有毒，煤炉上放一壶水能防止煤气中毒",
+          "D": "金刚石薄膜可用于集成电路基板散热"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3054187192118227
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_eaa12935fd79d80125cf",
+        "question": "关于金刚石和石墨的说法中，不正确的是",
+        "choices": {
+          "A": "它们都是由原子构成的物质",
+          "B": "1g金刚石和1g石墨所含原子数相同",
+          "C": "石墨具有滑腻感，因此可用作电极",
+          "D": "金刚石和石墨中碳原子排列方式不同，两者物理性质不同"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3015075376884422
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_eadf9d1965c651ce49b4",
+        "question": "对下列宏观事实的微观解释错误的是（ ）",
+        "choices": {
+          "A": "水和过氧化氢化学性质不同——分子构成不同",
+          "B": "“遥知不是雪，为有暗香来”——分子在不断运动",
+          "C": "干冰升华，体积变大——二氧化碳分子的体积变大",
+          "D": "氢气在氯气中燃烧生成氯化氢——在化学变化中，分子种类发生改变"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2641509433962264
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_38a62a060a8ebd600fa3",
+        "question": "与单质碳有关的说法正确的是",
+        "choices": {
+          "A": "所有的单质碳具有相同的性质",
+          "B": "在空气中灼烧可除去氧化铜中的少量碳",
+          "C": "可以通过溶解、过滤的方法分离氧化铜和碳",
+          "D": "使用碳素墨水书写重要文档，主要是因为单质碳是黑色的"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.26
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_df4f7fe111218d62e019",
+        "question": "（2025·天津·中考真题）下列实验现象描述正确的是",
+        "choices": {
+          "A": "硫在空气中燃烧时发出蓝紫色火焰",
+          "B": "铁丝插入盛有氧气的集气瓶中剧烈燃烧",
+          "C": "乙醇在空气中燃烧生成二氧化碳和水",
+          "D": "在空气中加热铜粉，红色粉末逐渐变为黑色"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25906735751295334
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_52dd5e452cc31232289f",
+        "question": "（2024秋•鹤岗校级期中）下列分析推理的说法正确的是（ ）",
+        "choices": {
+          "A": "电解水生成氢气和氧气，因此水由氢气和氧气组成",
+          "B": "由一种分子构成的物质是纯净物，所以混合物中一定有不同种分子",
+          "C": "同种元素的粒子中质子数相同，所以具有相同质子数的粒子一定是同种元素",
+          "D": "硫在氧气中燃烧属于氧化反应，则物质与氧气发生的反应一定属于氧化反应"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2572614107883817
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_29de9349689a1c19ce52",
+        "question": "下列宏观事实对应的微观解释不正确的是",
+        "choices": {
+          "A": "变瘪的乒乓球放在热水中可恢复原形——分子体积变大",
+          "B": "金刚石和石墨的物理性质差异明显——碳原子的排列方式不同",
+          "C": "端午时节粽子飘香——分子在不断运动",
+          "D": "23g金属钠中含有钠原子约6.02×1023个——原子的质量很小"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25112107623318386
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_73c34966bfe1b68c3c06",
+        "question": "空气是一种宝贵的自然资源。下列有关空气的说法不正确的是",
+        "choices": {
+          "A": "空气中氧气的体积分数约为21%",
+          "B": "食品包装袋中充入氮气可延长食品保质期",
+          "C": "稀有气体充入灯泡中可制成五彩的霓虹灯",
+          "D": "空气中二氧化碳含量过高会造成温室效应增强，因此二氧化碳属于空气污染物"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_281a5873c21047479cf3",
+        "question": "【2020湖北鄂州】下列关于氧气的性质和用途的说法正确的是（ ）",
+        "choices": {
+          "A": "氧气能助燃，可作燃料",
+          "B": "红磷能在空气中燃烧产生大量的白色烟雾",
+          "C": "细铁丝在空气中可剧烈燃烧，火星四射",
+          "D": "氧气是一种化学性质比较活泼的气体，在一定条件下可与多种物质发生化学反应"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2465753424657534
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_20a8f4dcfa56405dd351",
+      "candidate": {
+        "qno": "考向01-典例01",
+        "stem": "下列关于离子的叙述中，正确的是",
+        "options": {
+          "A": "离子不可以直接构成物质",
+          "B": "原子能变成离子，但离子不能变成原子",
+          "C": "离子一定是带电荷的原子",
+          "D": "原子得到或失去电子变成离子后，质量几乎不变"
+        },
+        "answer": "D",
+        "explanation": "离子可以直接构成物质；原子与离子在一定条件下可以相互转化；离子也可以是带电荷的原子团。电子质量很小，因此原子得失电子形成离子后质量几乎不变。故选D。",
+        "offset": null
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "snapshot": "data/review-20261129/deep-followup/atom-solution.html",
+      "title": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "离子形成与质量变化",
+      "kp": [
+        "CHEM.STRUCT.ELEM"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/deep-followup/atom-solution-04.white.png"
+      ],
+      "input_image": null,
+      "scope_change": "由HeH+粒子计数改为离子形成概念辨析。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_3d22915fe4884e72a6f8",
+        "question": "下列关于分子的叙述正确的是 （　　）",
+        "choices": {
+          "A": "一切物质都是由分子构成的",
+          "B": "分子是保持物质性质的一种粒子",
+          "C": "由分子构成的物质发生化学变化时，分子本身没有改变",
+          "D": "同种分子构成的物质一定是纯净物"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.33548387096774196
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_28f8f0731b760f74f714",
+        "question": "微粒观是化学学科的核心思想之一，是化学学习的基石。下列关于化学微粒观的认识中，不正确的是",
+        "choices": {
+          "A": "能直接构成物质的微观粒子有分子、原子和离子",
+          "B": "化学变化是反应物的原子重新组合转变为生成物的过程",
+          "C": "化学反应前后原子种类不变、原子数目不变、原子质量不变",
+          "D": "分子可以再分，原子不能再分"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.32160804020100503
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_6fa4b5619eb7f6b24b27",
+        "question": "下列有关原子的说法正确的是（　　）",
+        "choices": {
+          "A": "原子能直接构成物质，分子不能直接构成物质",
+          "B": "原子中，质子数一定等于中子数",
+          "C": "原子在化学变化中不能再分，只能重新组合",
+          "D": "决定原子质量大小的主要是质子和电子"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.31645569620253167
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_942c0950eb925f525e0d",
+        "question": "下列有关元素、原子、分子和离子的说法正确的是",
+        "choices": {
+          "A": "决定元素化学性质的是原子的核外电子数",
+          "B": "分子、原子、离子都可以直接构成物质",
+          "C": "分子是化学变化中的最小微粒",
+          "D": "分子可以再分，原子不能再分"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3076923076923077
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b7c7a727356a6b59b2cd",
+        "question": "（2024·云南曲靖·模拟预测）下列对分子、原子和离子的认识，正确的是",
+        "choices": {
+          "A": "分子比原子大",
+          "B": "只有分子能保持物质的化学性质",
+          "C": "原子的质量主要集中在原子核上",
+          "D": "氦气由氦气分子构成，氯化钠由氯化钠分子构成"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2953020134228188
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_6704d184920e1bb710cb",
+        "question": "下列关于质量守恒定律的说法中，不正确的是",
+        "choices": {
+          "A": "化学反应前后，物质的质量总和不变",
+          "B": "化学反应前后，分子的种类和数目不变",
+          "C": "化学反应前后，原子的种类和数目不变",
+          "D": "化学反应前后，元素的种类和质量不变"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.275
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_98070e8642e2a5a785bb",
+        "question": "水是生命之源。下列关于水的说法正确的是",
+        "choices": {
+          "A": "可从海水中获得淡水",
+          "B": "水资源取之不尽，用之不竭",
+          "C": "水由氢气和氧气组成",
+          "D": "水变成水蒸气时，分子种类发生改变"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2571428571428571
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_dba652e4cc73a2bcc996",
+        "question": "下列关于溶液的说法正确的是（ ）",
+        "choices": {
+          "A": "溶液的溶剂一定是水",
+          "B": "长期放置不会分层的液体一定是溶液",
+          "C": "溶液是均一的、稳定的混合物",
+          "D": "海水晒盐得到粗盐后的母液是氯化钠不饱和溶液"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2550335570469799
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_72a33f696a6d90be3175",
+        "question": "下列化学用语解释正确的是",
+        "choices": {
+          "A": "3H：3个氢分子",
+          "B": "Be：硼元素",
+          "C": "：2个氯离子",
+          "D": "：过氧化氢由氢分子和氧分子构成"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.24793388429752067
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_44280dfe51f27b0be6a0",
+        "question": "下列有关溶液的叙述，正确的是（　　）",
+        "choices": {
+          "A": "溶液一定是无色透明的",
+          "B": "饱和溶液的浓度一定比不饱和溶液的浓度大",
+          "C": "溶液一定是混合物",
+          "D": "只有水才可以用作溶剂"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2463768115942029
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_287083b51c4fdae96a96",
+      "candidate": {
+        "qno": "考向03-即时提升3-2-第一题",
+        "stem": "某元素的阳离子A3+的核外有23个电子，核内有30个中子，则该元素原子的核电荷数和相对原子质量分别为",
+        "options": {
+          "A": "23，53",
+          "B": "26，30",
+          "C": "26，56",
+          "D": "23，46"
+        },
+        "answer": "C",
+        "explanation": "阳离子A3+由原子失去3个电子形成，因此原子核外电子数为23+3=26，核电荷数为26；相对原子质量约为质子数与中子数之和，即26+30=56。故选C。",
+        "offset": null
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "snapshot": "data/review-20261129/deep-followup/atom-solution.html",
+      "title": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "粒子数与相对原子质量计算",
+      "kp": [
+        "CHEM.STRUCT.ELEM"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/deep-followup/atom-solution-06.white.png",
+        "data/review-20261129/deep-followup/atom-solution-07.white.png"
+      ],
+      "input_image": null,
+      "scope_change": "由氧化增重求相对原子质量改为电子数、质子数、中子数计算；难度L3调整L2，不声称等难。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_d9b8b77eb0b6908ad619",
+        "question": "某原子中有40 个粒子，其中14 个粒子不带电，下列说法正确的是",
+        "choices": {
+          "A": "该原子中核外电子数为14",
+          "B": "该原子相对原子质量为40",
+          "C": "该原子中质子数为13",
+          "D": "该原子中子数为13"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_881cc6810c8487127bc2",
+        "question": "1934年，中国学者何作霖首次发现中国稀土矿（白云鄂博矿）。下列钬（huǒ）元素说法正确的是",
+        "choices": {
+          "A": "是非金属元素",
+          "B": "在化学变化中容易失去电子",
+          "C": "相对原子质量为164.9g",
+          "D": "其原子核外有7个电子层"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2953020134228188
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_8ddf60225fe485dffe83",
+        "question": "（2024秋 新晃县期中）元素周期表是中元素排列顺序的依据（　　）",
+        "choices": {
+          "A": "相对原子质量由小到大",
+          "B": "原子核电荷数由小到大",
+          "C": "中子数由小到大",
+          "D": "汉字偏旁"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.29310344827586204
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_28ceaeeba3e93b1bfee2",
+        "question": "氟元素(F)是维持正常生命活动必需的微量元素。下列表示2个氟原子的是",
+        "choices": {
+          "A": "2F",
+          "B": "2F-",
+          "C": "F2",
+          "D": "2F2"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.27522935779816515
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e71873cebbea2c5252c8",
+        "question": "某元素X的原子序数为a，能够形成Xn-，另一元素Y 能够形成与Xn-具有相同电子层结构的Ym+，则Y元素的质子数是（　　）",
+        "choices": {
+          "A": "a+m-n",
+          "B": "a-m-n",
+          "C": "a+m+n",
+          "D": "a-m+n"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2595419847328244
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_0125a996a71ccff26e24",
+        "question": "（25-26 九年级上·广东湛江·期末）已知某离子的核外电子总数比其质子数大，且质子数比其离子最外\n层电子数大9。该粒子符号可能为",
+        "choices": {
+          "A": "K+",
+          "B": "Cl-",
+          "C": "S-",
+          "D": "Ca+"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2564102564102564
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_5e5c5f4fced7203db567",
+        "question": "（2024·广东深圳）嫦娥五号从月球上带回来的样品有氦气和钛铁矿石，下列有关氦、钛元素的说法正确的是",
+        "choices": {
+          "A": "1个氦原子含有4个质子",
+          "B": "钛原子的相对原子质量为47.87g",
+          "C": "钛原子的最外层电子数为22",
+          "D": "He和Ti分别可以表示单质"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25157232704402516
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_392b910984e92b11d4a0",
+        "question": "在反应 中，镁、氧气、氧化镁的质量比是 （　　）",
+        "choices": {
+          "A": "2：1：2",
+          "B": "48：32：80",
+          "C": "24：32：40",
+          "D": "24：32：56"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.24761904761904763
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e985c8c18f68dde280a4",
+        "question": "我国“神舟”系列载人飞船使用的某种发动机利用N2H4作为燃料，其工作的原理为3N2H4口___________↑+口___________↑+2NH3↑。横线上的两种物质均为单质，方框内应填写的数字分别为",
+        "choices": {
+          "A": "2，3",
+          "B": "4，6",
+          "C": "2，6",
+          "D": "4，3"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.24489795918367346
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_1b180f6b4db7f16dcdc0",
+        "question": "对于Fe、Fe2+、Fe3+三种微粒的判断，正确的是：①核电荷数相同②核外电子数相同③质量几乎相等④\n所含质子数相同⑤化学性质相同",
+        "choices": {
+          "A": "①③④",
+          "B": "①③⑤",
+          "C": "②③④",
+          "D": "①②③④⑤"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.22695035460992907
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_d33176ea8097090365f5",
+      "candidate": {
+        "qno": "考向01-即时提升1-2",
+        "stem": "如图用带正电的α粒子轰击金箔后发现：大多数α粒子运动方向不变，一部分α粒子发生偏转，极少数α粒子反弹回来。由现象可知",
+        "options": {
+          "A": "原子是实心球体",
+          "B": "原子核带负电",
+          "C": "原子核在原子中所占体积很小",
+          "D": "原子核外有电子"
+        },
+        "answer": "C",
+        "explanation": "大多数α粒子穿过金箔后仍沿原方向前进，说明原子内部大部分空间是空的；α粒子带正电，偏转说明受到带正电原子核的排斥；极少数发生大角度偏转或反弹，说明原子核体积很小。仅凭该实验不能得出核外有电子。故选C。",
+        "offset": null
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/91339933.html",
+      "snapshot": "data/review-20261129/nine-original-pages/atom-history.html",
+      "title": "人教2026版《暑假培优讲义》第11讲原子结构（一）（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "α粒子散射实验与原子核式模型",
+      "kp": [
+        "CHEM.STRUCT.ELEM"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/nine-original-pages/atom-history-page04.png",
+        "data/review-20261129/nine-original-pages/atom-history-page05.png"
+      ],
+      "input_image": "data/review-20261129/nine-original-pages/alpha-question-figure.png",
+      "scope_change": "保留原子模型研究主题，从科学史事实辨析改为实验现象推断，增加原题图。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_630d3d8668b65b0e0cf4",
+        "question": "（2022·江苏无锡·中考真题）1909年，卢瑟福用带正电的α粒子轰击金箔后发现：绝大多数α粒子穿过金箔后仍沿原来方向前进，少数α粒子发生较大偏转，极少数α粒子偏转几乎达到180°。由该实验可得出的结论是",
+        "choices": {
+          "A": "原子是实心球体",
+          "B": "原子的质量主要集中在原子核上",
+          "C": "原子核不带电",
+          "D": "原子核在原子中占的体积很大"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.5756097560975609
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_4f125f2d54e3c7e8e31d",
+        "question": "大多数手机中使用的电池是锂离子电池。已知锂离子（Li+）的核内质子数为 3，中子数为 4。下列说\n法错误的是",
+        "choices": {
+          "A": "锂离子核外只有 1 个电子层",
+          "B": "1 个锂离子带 1 个单位正电荷",
+          "C": "锂离子得到 1 个电子可以变成锂原子",
+          "D": "锂原子的中子数为 3"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.20652173913043478
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_65feb31020cc3ac067c8",
+        "question": "（2025·山东泰安·中考真题）在氯原子变成氯离子(Cl-)的过程中，一定发生变化的是",
+        "choices": {
+          "A": "质子数",
+          "B": "中子数",
+          "C": "电子数",
+          "D": "核电荷数"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.192
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b056ab2d8e39ffdff73c",
+        "question": "新冠肺炎期间使用75%的酒精进行消毒，会闻到较浓的酒精气味，这是因为",
+        "choices": {
+          "A": "分子质量很小",
+          "B": "分子在不断运动",
+          "C": "分子的体积很小",
+          "D": "分子之间有间隔"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.19047619047619047
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_fd7edd29a04c7bf4afde",
+        "question": "“维扬一枝花，四海无同类”，我们能闻到琼花的香味说明了（　　）",
+        "choices": {
+          "A": "分子在不断运动",
+          "B": "分子的质量很小",
+          "C": "分子之间有间隔",
+          "D": "分子的体积很小"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.18571428571428572
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_c3188071c76f9f8d4dff",
+        "question": "保持二氧化硫化学性质的最小粒子是",
+        "choices": {
+          "A": "硫原子",
+          "B": "氧原子",
+          "C": "氧分子",
+          "D": "二氧化硫分子"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.18333333333333332
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b3800f08cbbb626809a8",
+        "question": "（2022·江苏盐城·中考真题）中美科学家携手创造出迄今世界上最轻的一种镁原子一镁18，有助于科学家们更好地理解原子是如何形成的。镁18原子结构与镁19、镁20、镁24等相比不同之处是",
+        "choices": {
+          "A": "质子数",
+          "B": "中子数",
+          "C": "核电荷数",
+          "D": "核外电子数"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.18181818181818182
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_9c41b11af7d39123aaf0",
+        "question": "用分子的观点分析“湿衣服晾干”的原因，合理的是（　　）",
+        "choices": {
+          "A": "水分子分解",
+          "B": "水分子的体积变小",
+          "C": "水分子不断运动",
+          "D": "水分子之间有间隔"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.17518248175182483
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b7c7a727356a6b59b2cd",
+        "question": "（2024·云南曲靖·模拟预测）下列对分子、原子和离子的认识，正确的是",
+        "choices": {
+          "A": "分子比原子大",
+          "B": "只有分子能保持物质的化学性质",
+          "C": "原子的质量主要集中在原子核上",
+          "D": "氦气由氦气分子构成，氯化钠由氯化钠分子构成"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.175
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_a148162bba8e8c31d4e7",
+        "question": "（2026·江苏扬州·中考真题）构成物质的微观粒子有分子、原子、离子等。下列物质由离子构成的是",
+        "choices": {
+          "A": "氢气",
+          "B": "氯化钠",
+          "C": "液态氧",
+          "D": "晶体硅"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.171875
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_184ef384464aad946eb6",
+      "candidate": {
+        "qno": "13",
+        "stem": "高锰酸钾制取氧气的实验如图，下列操作符合安全规范的是",
+        "options": {
+          "A": "连接仪器——将试管抵住实验台，用力塞紧胶塞",
+          "B": "加热试管——先预热，再对准试剂所在部位加热",
+          "C": "结束实验——熄灭酒精灯后，将导管移出水面",
+          "D": "整理复位——加热后的试管，立即用冷水清洗"
+        },
+        "answer": "B",
+        "explanation": "将试管抵住实验台用力塞胶塞易使试管破碎；先预热再集中加热可防止试管炸裂；结束实验应先移出导管再熄灭酒精灯，防止水倒吸；热试管不能立即用冷水清洗。故选B。",
+        "offset": null
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "snapshot": "data/review-20261129/nine-original-pages/oxygen-extra.html",
+      "title": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "高锰酸钾制氧与实验安全",
+      "kp": [
+        "CHEM.EXP.OP",
+        "CHEM.EXP.INQUIRY"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/nine-original-pages/oxygen-extra-page05.png"
+      ],
+      "input_image": "data/review-20261129/nine-original-pages/oxygen-question-figure.png",
+      "scope_change": ""
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_147ce304d473920f112d",
+        "question": "（2024·江苏苏州）在高锰酸钾制氧气实验中，一定不需要用到的仪器是",
+        "choices": {
+          "A": "酒精灯",
+          "B": "试管",
+          "C": "漏斗",
+          "D": "集气瓶"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2706766917293233
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e86aef9b74d9439b7105",
+        "question": "（2024·湖南长沙）树立安全意识，形成良好习惯。下列做法正确的是",
+        "choices": {
+          "A": "用灯帽盖灭酒精灯",
+          "B": "加热后的试管立即用冷水冲洗",
+          "C": "在加油站用手机打电话",
+          "D": "携带易燃、易爆品乘坐高铁"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25766871165644173
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_c25a955b3c71c3ea4cba",
+        "question": "（2024·江苏扬州）实验室用制取并用排水集气法收集较纯净的。下列实验操作的先后顺序合理的是",
+        "choices": {
+          "A": "检查装置气密性时，先用手握住试管，再将导管的一端伸入水中",
+          "B": "先向试管中加入固体，再检查装置气密性",
+          "C": "实验时，先将导管伸入集气瓶中，再点燃酒精灯",
+          "D": "气体收集完毕后，先将导管移出水面，再熄灭酒精灯"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25688073394495414
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e4d8f1d8824f6ea36f3e",
+        "question": "（24-25九年级上·海南儋州·阶段练习）酒精灯是实验室常用的加热仪器。下列有关加热的操作正确的是",
+        "choices": {
+          "A": "给试管中的液体加热时，液体不要超过试管容积的1/3",
+          "B": "给试管中的固体加热时，试管口略向上倾斜，以防固体洒落",
+          "C": "加热时，使用酒精灯的内焰加热，以便充分利用燃料",
+          "D": "加热结束后，用嘴吹灭酒精灯"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.23076923076923078
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_320cf7a01e01d3921fe4",
+        "question": "（24-25九年级上·湖南长沙·阶段练习）下列仪器使用操作不正确的是",
+        "choices": {
+          "A": "连接仪器时，为了防止玻璃仪器破损、减小摩擦，接口处可以用水润湿",
+          "B": "取少量液体试剂于试管中时，为了防止洒落，可以将胶头滴管放入试管内",
+          "C": "加热完液体后的试管冷却后再用冷水冲洗干净，方便下次使用",
+          "D": "洗过的玻璃仪器内壁附着的水既不聚成水滴，也不成股流下时，表明仪器已洗干净"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.22413793103448276
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_9159c636834bdeacdb1f",
+        "question": "（2024·义乌模拟）水在科学实验中应用很广。下列关于水应用的说法中错误的是（）",
+        "choices": {
+          "A": "实验桌上酒精灯因打翻而着火时，马上用水浇灭",
+          "B": "不慎将碱液溅到皮肤上，可以先用较多水冲洗",
+          "C": "连接橡皮塞和玻璃导管时，可用水先湿润导管",
+          "D": "制作洋葱表皮临时装片时，在载玻片中央滴一滴清水"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.21256038647342995
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_71741ae455908c8c8558",
+        "question": "（25-26八年级上·全国·课前预习）用胶头滴管取用液体药品时，下列操作正确的是",
+        "choices": {
+          "A": "将胶头滴管伸入试管内滴加液体",
+          "B": "将胶头滴管平放或倒拿",
+          "C": "滴加液体时胶头滴管垂直悬空在容器口上方",
+          "D": "用过的胶头滴管立即用水冲洗后再放回滴瓶中"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.20652173913043478
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_8e4c6bc467b2606f404d",
+        "question": "（25-26八年级上·全国·课前预习）取用粉末状固体药品时，下列操作正确的是",
+        "choices": {
+          "A": "直接倒入试管中",
+          "B": "用药匙或纸槽将药品送入试管底部",
+          "C": "用手将药品放入试管中",
+          "D": "将药品放在试管口，然后直立试管"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.20606060606060606
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_2832ea00a121c042aea7",
+        "question": "关于“加热高锰钾制得并用排水法收集氧气”的实验，下列说法中不正确的是",
+        "choices": {
+          "A": "取用高锰酸时将其送入试管底部，目的是防止药品打破试管",
+          "B": "装有高锰酸钾的试管口要放一小团棉花，目的是防止药品进入试管",
+          "C": "等到导管排出的气泡均匀时再开始收集，目的是使收集的氧气更纯净",
+          "D": "反应结束时先将导管移出水面再停止加热，目的是防止水倒吸炸裂试管"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.20491803278688525
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_237531b188a5eea4505a",
+        "question": "下列实验基本操作不正确的是（　　）",
+        "choices": {
+          "A": "检验二氧化碳气体",
+          "B": "吸取和滴加少量液体",
+          "C": "取用粉末状固体药品",
+          "D": "点燃和熄灭酒精灯"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.1891891891891892
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_41f67d20305d928fbfa0",
+      "candidate": {
+        "qno": "7",
+        "offset": 1808,
+        "stem": "（2024·广西·中考真题）潜水员水下作业时需要携带氧气瓶，这是因为氧气（ ）",
+        "options": {
+          "A": "无色无味",
+          "B": "密度比空气大",
+          "C": "能支持燃烧",
+          "D": "能供给呼吸"
+        },
+        "answer": "D",
+        "explanation": "潜水员水下作业时需要携带氧气瓶，这是因为氧气能供给呼吸，与氧气无色、无味、密度比空气\n大、能支持燃烧无关，故选：D",
+        "question_type": "single_choice"
+      },
+      "url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "snapshot": "data/review-20261129/nine-original-pages/oxygen-extra.html",
+      "title": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "氧气性质与用途",
+      "kp": [
+        "CHEM.PROP.AIR"
+      ],
+      "difficulty": "L1",
+      "evidence_pages": [
+        "data/review-20261129/nine-original-pages/oxygen-extra-page03.png"
+      ],
+      "input_image": null,
+      "scope_change": "从空气各成分性质用途对应改为氧气供给呼吸用途。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_REPLACEMENT_36ad3e3c084fd08d571c",
+        "question": "（25-26 九年级上·山东青岛·阶段检测）关于氢气的说法错误的是",
+        "choices": {
+          "A": "常温常压下，无色有刺激性气味",
+          "B": "密度比空气小",
+          "C": "点燃氢气前应检验纯度",
+          "D": "燃烧产物无污染"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3191489361702128
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_4332c6e5cf208055fd7a",
+        "question": "“蛟龙”号载人潜水器在深海工作时，携带的气体中能供给呼吸的是",
+        "choices": {
+          "A": "氧气",
+          "B": "氮气",
+          "C": "水蒸气",
+          "D": "二氧化碳"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.3058823529411765
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e993322162fd5ad6b8df",
+        "question": "（2024秋 安次区校级期中）嫦娥五号返回器携带的月球土壤样品需在氮气环境中存储，主要是因为氮气（　　）",
+        "choices": {
+          "A": "无色无味",
+          "B": "沸点较低",
+          "C": "性质不活泼",
+          "D": "空气中含量多"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2857142857142857
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_6727ccc301c7aa4317ad",
+        "question": "（2025·重庆·中考真题）氮气常用作文物保护气，主要是利用了氮气",
+        "choices": {
+          "A": "性质稳定",
+          "B": "难溶于水",
+          "C": "无色无味",
+          "D": "沸点低"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.25
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_213dfa22ecb641f181cd",
+        "question": "实验室收集氧气，既可以选向上排空气法又可以选排水法的原因是 \n ①氧气不易溶于水 ②氧气易溶于水 ③氧气密度比空气大 ④氧气密度比空气小",
+        "choices": {
+          "A": "①④",
+          "B": "②④",
+          "C": "②③",
+          "D": "①③"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2413793103448276
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_16086613584961e50a36",
+        "question": "下列物质在氧气中燃烧，能生成无色无味气体的是（ ）",
+        "choices": {
+          "A": "铁丝",
+          "B": "硫粉",
+          "C": "红磷",
+          "D": "木炭"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.23684210526315788
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_65ea2a9360579e03b1ca",
+        "question": "（2026·江苏连云港·中考真题）水是人类重要的自然资源。下列对水的性质描述中属于化学性质的是",
+        "choices": {
+          "A": "冰的密度比水小",
+          "B": "水是无色透明液体",
+          "C": "能与酒精以任意比例互溶",
+          "D": "通电时能分解为氢气和氧气"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.22807017543859648
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_90fe29c4e789f31433e1",
+        "question": "（2024·山东青岛·中考真题）下列对酒精性质的描述，属于化学性质的是（ ）",
+        "choices": {
+          "A": "无色液体",
+          "B": "有特殊气味",
+          "C": "易挥发",
+          "D": "能燃烧"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.225
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_1db4714bec70563398b0",
+        "question": "（2026·河北石家庄·二模）在医疗手术和精密加工领域，氦氖激光器发挥着重要作用。这种激光器能够 \n 产生特定颜色的光束，利用的是氦气和氖气在通电时能",
+        "choices": {
+          "A": "供给呼吸",
+          "B": "支持燃烧",
+          "C": "发出有色光",
+          "D": "产生大量热"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2184873949579832
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_955f6791ad507bf6f20b",
+        "question": "下列气体属于空气污染物并且在空气中大量存在会形成酸雨的是",
+        "choices": {
+          "A": "一氧化碳",
+          "B": "可吸入颗粒物",
+          "C": "二氧化氮",
+          "D": "臭氧"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.1978021978021978
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "spec": {
+      "old_id": "chemistry:EXPLAINED_REPLACEMENT_4723723c6c6f78d0583f",
+      "candidate": {
+        "qno": "6",
+        "stem": "下列替换可以达到相同效果的是",
+        "options": {
+          "A": "测定空气中氧气的含量时，用木炭替换红磷",
+          "B": "烹调食物时，用工业用盐如亚硝酸钠替换食盐",
+          "C": "扑灭图书着火时，用干粉灭火器替换二氧化碳灭火器",
+          "D": "细铁丝在充满氧气的集气瓶中燃烧时，用细沙替换瓶底少量的水"
+        },
+        "answer": "D",
+        "explanation": "木炭燃烧生成气体，不能代替红磷测定空气中氧气含量；亚硝酸钠有毒，不能代替食盐；干粉灭火器有残留物，不宜替代二氧化碳灭火器扑灭图书火灾；水和细沙都能防止高温熔融物炸裂集气瓶底。故选D。",
+        "offset": null
+      },
+      "url": "https://www.tthaoke.com/shijuan_1631.html",
+      "snapshot": "data/review-20261129/added-four/enshi-solution.html",
+      "title": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+      "grade": 9,
+      "source_subject": "化学",
+      "topic": "氧气燃烧实验及实验方案比较",
+      "kp": [
+        "CHEM.PROP.AIR",
+        "CHEM.EXP.OP"
+      ],
+      "difficulty": "L2",
+      "evidence_pages": [
+        "data/review-20261129/added-four/enshi-solution-p003.jpg",
+        "data/review-20261129/added-four/enshi-solution-p004.jpg"
+      ],
+      "input_image": null,
+      "scope_change": "铁丝燃烧现象候选与库内d898359c106031fd3bee过近而排除。最终从硫燃烧实验题改为含铁丝燃烧集气瓶保护措施的实验方案比较，范围更宽，不宣称细分考点等同。"
+    },
+    "duplicates": [],
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_ace1ae4e86b63d5838af",
+        "question": "（2022·湖南衡阳·统考中考真题）下列实验方案，不能达到相应实验目的的是",
+        "choices": {
+          "A": "证明烧碱有吸水性",
+          "B": "比较Zn和Fe的金属活动性强弱",
+          "C": "测定空气中氧气的含量",
+          "D": "验证蜡烛燃烧的产物中有水"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.28402366863905326
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_df4f7fe111218d62e019",
+        "question": "（2025·天津·中考真题）下列实验现象描述正确的是",
+        "choices": {
+          "A": "硫在空气中燃烧时发出蓝紫色火焰",
+          "B": "铁丝插入盛有氧气的集气瓶中剧烈燃烧",
+          "C": "乙醇在空气中燃烧生成二氧化碳和水",
+          "D": "在空气中加热铜粉，红色粉末逐渐变为黑色"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2826086956521739
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_3d1b159c2bda99cdfb97",
+        "question": "（2023·湖南岳阳·统考中考真题）实验是科学探究的重要手段，下列实验不能达到目的的是",
+        "choices": {
+          "A": "测定空气中氧气的含量",
+          "B": "探究燃烧需要氧气",
+          "C": "验证质量守恒定律",
+          "D": "探究石墨的导电性"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.24390243902439024
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_9c89f933b85e53b99385",
+        "question": "下列事故处理的方法不科学的是",
+        "choices": {
+          "A": "发现火势较大的火情，立即拨打“119”",
+          "B": "图书馆着火，使用二氧化碳灭火器",
+          "C": "通电的电线着火时，立即用水浇灭",
+          "D": "当煤气泄漏时，立即关闭阀门并开窗通风"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2430939226519337
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_d9c44453dd2523699f1a",
+        "question": "（2024上·河北邯郸·九年级统考期末）下列实验设计不能达到实验目的的是",
+        "choices": {
+          "A": "探究铁生锈的条件之一是与空气(或氧气)接触",
+          "B": "测定空气中氧气的含量",
+          "C": "验证质量守恒定律",
+          "D": "探究甲烷中是否含氢元素"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.23529411764705882
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_3602d7d56b8ea95391a8",
+        "question": "下列灭火原理与“釜底抽薪”相同的是",
+        "choices": {
+          "A": "油锅着火时使用锅盖盖灭",
+          "B": "使用二氧化碳灭火器熄灭图书馆大火",
+          "C": "消防员使用高压水枪熄灭高楼大火",
+          "D": "森林着火时，将大火蔓延路线前的树木砍掉"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.23204419889502761
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_62becb0b0ba6cb5ed538",
+        "question": "（2024·江西吉安·模拟预测）燃烧在生活中不可缺少，下列关于燃烧的认识说法错误的是",
+        "choices": {
+          "A": "钠保存在煤油中，可隔绝氧气防止钠自燃",
+          "B": "“人要实，火要虚”，是增加了可燃物",
+          "C": "家用电器短路着火时用二氧化碳灭火器扑灭，利用的是隔绝氧气",
+          "D": "用放大镜引燃茅草，是利用放大镜聚光生热，使可燃物的温度达到着火点"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.22018348623853212
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_67d5f79e18c840f74c07",
+        "question": "（2022·湖南衡阳·统考中考真题）下列有关实验现象描述正确的是",
+        "choices": {
+          "A": "细铁丝在氧气中燃烧生成红色固体",
+          "B": "红磷在空气中燃烧产生大量白烟",
+          "C": "Na2CO3溶液中滴加澄清石灰水，无明显现象",
+          "D": "硝酸铵溶于水时会放出大量的热"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.21739130434782608
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_9a9d8b04aec6bd178f5c",
+        "question": "（2025 无锡）下列物质中，可以为人体提供能量的是（　　）",
+        "choices": {
+          "A": "二氧化碳",
+          "B": "葡萄糖",
+          "C": "食盐",
+          "D": "水"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.21212121212121213
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_c5d7d089db7b7b8c5fdc",
+        "question": "学校图书馆在考虑消防时，应选择下列哪种灭火器比较合适",
+        "choices": {
+          "A": "消防水龙头",
+          "B": "水基型灭火器",
+          "C": "干粉灭火器",
+          "D": "二氧化碳灭火器"
+        },
+        "same_stem": false,
+        "same_options": false,
+        "similarity": 0.2077922077922078
+      }
+    ]
+  }
+]

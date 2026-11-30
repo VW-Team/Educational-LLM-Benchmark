@@ -1,0 +1,158 @@
+[
+  {
+    "id": "chemistry:EXPLAINED_POOL_fe846440cd6b6ddd5416",
+    "question": "（25-26 九年级上·山东日照·期中）已知碳-12 原子的质量为mkg，A 原子的质量为nkg。那么A 原子的\n相对原子质量是",
+    "status": "pending_original_page",
+    "answer": [
+      "C"
+    ],
+    "search": {
+      "date": "2026-11-29",
+      "status": "pending_original_page_after_expanded_search",
+      "sources": [
+        {
+          "key": "xuehai",
+          "url": "https://doc.xuehai.net/b5438b90d644df62ec23a6b36.html",
+          "finding": "同题四选项集合相同，但A/C顺序与现有题相反，不能直接以此页标现版原卷已核验。",
+          "error": "HTTPSConnectionPool(host='doc.xuehai.net', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "key": "hxzxs",
+          "url": "https://m.hxzxs.cn/view-857-1.html",
+          "finding": "相同计算原理，四个干扰项与现版不同，仅为概念佐证。",
+          "size": 27213,
+          "snapshot": "hxzxs.html"
+        },
+        {
+          "key": "jyeoo",
+          "url": "https://www.jyeoo.com/sj/3cdd981d-b1d2-4a0e-9bf5-eba0bd887119",
+          "finding": "原子质量比同题，但选项A/C换序；须保留版本区分。",
+          "size": 78087,
+          "snapshot": "jyeoo.html"
+        }
+      ],
+      "same_original_mirror": {
+        "url": "https://max.book118.com/html/2026/0812/5040202013013304.shtm",
+        "total_pages": 11,
+        "public_preview_pages": 4,
+        "result": "对应题不在公开前4页，未尝试访问非公开页"
+      },
+      "cached_pdf_scan": {
+        "files": 103,
+        "hits": 0
+      },
+      "evidence": [
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/ae05ec2cc43f700b3ce9dc4e.html",
+          "sha256": "ae05ec2cc43f700b3ce9dc4e166e6efbb1b26e83d7996ba53d7b08e80590f8a1",
+          "source_snapshot_name": "book118.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/4f87e1e8507e71783c718a3e.html",
+          "sha256": "4f87e1e8507e71783c718a3e0b2396ffc3a3a0910dd8d29e94a97e93bda01fb0",
+          "source_snapshot_name": "hxzxs.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/eb8dd3843b6c1e3b4f3cb90e.txt",
+          "sha256": "eb8dd3843b6c1e3b4f3cb90e9bbb5706185f30f55ec373bef60aaa10a927268b",
+          "source_snapshot_name": "hxzxs.txt"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/2c1690f257d7465468248fad.html",
+          "sha256": "2c1690f257d7465468248faded18fffbbbff3699bfcff56df21f7f5d47332053",
+          "source_snapshot_name": "jyeoo.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/179e7f430bd1b7108c3e0339.txt",
+          "sha256": "179e7f430bd1b7108c3e03399704d90387fe9995925bb54890e191c3b88c829d",
+          "source_snapshot_name": "jyeoo.txt"
+        }
+      ],
+      "scope": [
+        "同名原卷及解析版镜像",
+        "题干与分式全文检索",
+        "其他题库的同题和换序版本",
+        "本地103份历史PDF"
+      ],
+      "note": "新增不同版本支持公式计算，但选项顺序或干扰项不同，不将其视为现有题对应原卷页。未修改题干、选项、答案、解析或来源主记录。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_85e78e254a453229452c",
+    "question": "甲原子与乙原子的质量比为 a：b，而乙原子与碳 12 原子的质量比为 c：d，则甲原子的相对原子质\n量为",
+    "status": "pending_original_page",
+    "answer": [
+      "C"
+    ],
+    "search": {
+      "date": "2026-11-29",
+      "status": "pending_original_page_after_expanded_search",
+      "sources": [
+        {
+          "key": "xuehai",
+          "url": "https://doc.xuehai.net/b5438b90d644df62ec23a6b36.html",
+          "finding": "同题四选项集合相同，但A/C顺序与现有题相反，不能直接以此页标现版原卷已核验。",
+          "error": "HTTPSConnectionPool(host='doc.xuehai.net', port=443): Read timed out. (read timeout=30)"
+        },
+        {
+          "key": "hxzxs",
+          "url": "https://m.hxzxs.cn/view-857-1.html",
+          "finding": "相同计算原理，四个干扰项与现版不同，仅为概念佐证。",
+          "size": 27213,
+          "snapshot": "hxzxs.html"
+        },
+        {
+          "key": "jyeoo",
+          "url": "https://www.jyeoo.com/sj/3cdd981d-b1d2-4a0e-9bf5-eba0bd887119",
+          "finding": "原子质量比同题，但选项A/C换序；须保留版本区分。",
+          "size": 78087,
+          "snapshot": "jyeoo.html"
+        }
+      ],
+      "same_original_mirror": {
+        "url": "https://max.book118.com/html/2026/0812/5040202013013304.shtm",
+        "total_pages": 11,
+        "public_preview_pages": 4,
+        "result": "对应题不在公开前4页，未尝试访问非公开页"
+      },
+      "cached_pdf_scan": {
+        "files": 103,
+        "hits": 0
+      },
+      "evidence": [
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/ae05ec2cc43f700b3ce9dc4e.html",
+          "sha256": "ae05ec2cc43f700b3ce9dc4e166e6efbb1b26e83d7996ba53d7b08e80590f8a1",
+          "source_snapshot_name": "book118.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/4f87e1e8507e71783c718a3e.html",
+          "sha256": "4f87e1e8507e71783c718a3e0b2396ffc3a3a0910dd8d29e94a97e93bda01fb0",
+          "source_snapshot_name": "hxzxs.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/eb8dd3843b6c1e3b4f3cb90e.txt",
+          "sha256": "eb8dd3843b6c1e3b4f3cb90e9bbb5706185f30f55ec373bef60aaa10a927268b",
+          "source_snapshot_name": "hxzxs.txt"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/2c1690f257d7465468248fad.html",
+          "sha256": "2c1690f257d7465468248faded18fffbbbff3699bfcff56df21f7f5d47332053",
+          "source_snapshot_name": "jyeoo.html"
+        },
+        {
+          "file": "raw_sources/chemistry_expanded_final_two/179e7f430bd1b7108c3e0339.txt",
+          "sha256": "179e7f430bd1b7108c3e03399704d90387fe9995925bb54890e191c3b88c829d",
+          "source_snapshot_name": "jyeoo.txt"
+        }
+      ],
+      "scope": [
+        "同名原卷及解析版镜像",
+        "题干与分式全文检索",
+        "其他题库的同题和换序版本",
+        "本地103份历史PDF"
+      ],
+      "note": "新增不同版本支持公式计算，但选项顺序或干扰项不同，不将其视为现有题对应原卷页。未修改题干、选项、答案、解析或来源主记录。"
+    }
+  }
+]

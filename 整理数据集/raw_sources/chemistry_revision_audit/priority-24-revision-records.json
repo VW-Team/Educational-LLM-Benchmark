@@ -1,0 +1,725 @@
+[
+  {
+    "id": "chemistry:EXPLAINED_POOL_242bebcb9b089d8d4072",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-heilongjiang-07c431df40-paper/",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/1ca740ef8810841cdf8c655f.html",
+      "sha256": "1ca740ef8810841cdf8c655f27f4536d9397f164e1e72e5ac288365ebc0add04"
+    },
+    "source_question_number": "4",
+    "paper_name": "2023年黑龙江省牡丹江市中考化学",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/a938db6c7aa4f4ef957156b7.pdf",
+      "sha256": "a938db6c7aa4f4ef957156b718c254e386d9d898e06085675301fae42210dd41",
+      "pages": [
+        1
+      ],
+      "question_number": "4",
+      "document_file": {
+        "path": "raw_sources/chemistry_revision_audit/a3a7f5e12d07ed37a7dae37b.docx",
+        "sha256": "a3a7f5e12d07ed37a7dae37bfa668ef53c66355903c6ce0833562de99861ffef"
+      },
+      "preview": {
+        "path": "raw_sources/chemistry_revision_audit/c2b011f40ef93f2f8b3e9fac.png",
+        "sha256": "c2b011f40ef93f2f8b3e9face9a8909931143f54e0d11c001b0a2f402c609678"
+      },
+      "download_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-heilongjiang-07c431df40-paper/2023_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E7%89%A1%E4%B8%B9%E6%B1%9F%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "kind": "public_original_docx_rendered_pdf",
+      "page_basis": "Word导出PDF的文件页，从1开始；非官方扫描版认证。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2023年黑龙江省牡丹江市中考化学"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_16ed2c543301d815e680",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-liaoning-518b09f25e-paper/",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/58fc80c63f9443e31c106932.html",
+      "sha256": "58fc80c63f9443e31c1069324327832ae66b9aef55ee41a557014ec3a8341bda"
+    },
+    "source_question_number": "5",
+    "paper_name": "2023年辽宁省丹东市中考化学",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/c14113f80cea9b000ef123c7.jpg",
+      "sha256": "c14113f80cea9b000ef123c7453cc3ed936a839018fe59440e88193342e2a47a",
+      "pages": [
+        1
+      ],
+      "question_number": "5",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开原卷预览的文件页，从1开始。"
+    },
+    "manual_repair_history": false,
+    "independent_expert_verified": false,
+    "resource_name": "2023年辽宁省丹东市中考化学"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_36ad3e3c084fd08d571c",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "note": "同题原资源第8页已找回，未换题。",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339960.html",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/e538aa7cae9d5be2582b8582.html",
+      "sha256": "e538aa7cae9d5be2582b8582e87e28c1f651a12d178107fa41aeb9ce28a1c35e"
+    },
+    "source_question_number": "1",
+    "paper_name": "人教2026版《暑假培优讲义》第15讲水的组成（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339960.html",
+      "question_number": "1",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/checked-01-page08.png",
+          "sha256": "322d0fbca5e7be261aa90977d78b9100f331663bf71f2acdb245d32f10a3ea99"
+        }
+      ],
+      "title_page": {
+        "path": "raw_sources/chemistry_nine_original_pages/checked-01-page01.png",
+        "sha256": "2ac48384039fed6c672105273368b9c8708f7437d3af81593f79c544a1f13c7d"
+      },
+      "pages": [
+        8
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true
+    },
+    "manual_repair_history": false,
+    "independent_expert_verified": false,
+    "resource_name": "人教2026版《暑假培优讲义》第15讲水的组成（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_9d5848dafd2eacd4bc7b",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_803cea34ab2103e790f1",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "resource_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+    "resource_question_number": "3",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+      "question_number": "3",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p002.jpg",
+          "sha256": "768fa7e0d487ed014dc7afafaeb8275c2ce51c4ee416526296f46c60bf2a3505"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_9bebedce96d7aae56436",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://zy.21cnjy.com/26877987",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/9a3fdf3392031926c3d58607.png",
+      "sha256": "9a3fdf3392031926c3d58607c8fe031c54c68c41d0fc17319ebfe920ad7a622b"
+    },
+    "source_question_number": "12",
+    "paper_name": "9.1常见的金属材料 同步训练（含解析）初中化学鲁教版（新教材）九年级下册_21世纪教育网-二一教育",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/9a3fdf3392031926c3d58607.png",
+      "sha256": "9a3fdf3392031926c3d58607c8fe031c54c68c41d0fc17319ebfe920ad7a622b",
+      "pages": [
+        3
+      ],
+      "question_number": "12",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开预览文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "9.1常见的金属材料 同步训练（含解析）初中化学鲁教版（新教材）九年级下册_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_0cbf5e2a5de87b2431b7",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_f01e9c6a0d9346f8602f",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "2021年辽宁省朝阳市中考化学试卷（解析版）",
+    "resource_name": "2021年辽宁省朝阳市中考化学试卷（解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/181204.html",
+    "resource_question_number": "5",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/181204.html",
+      "question_number": "5",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/carbon-chaoyang-page02.png",
+          "sha256": "c6ff3c1a29e1c6b65b44a160894b2ce7840480ce8309d8070e077e7719cd3e0c"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/carbon-chaoyang-page03.png",
+          "sha256": "ed0067ff6e720ffe6d1b4e1d4bc9981cc37e61329284721d15f168bf53de8f08"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "由同素异形体配对改为碳单质结构及碳氧化物综合辨析。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_72024237cae61c661f36",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://zy.21cnjy.com/18532070",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/87331bb809fa4b5ae7de4e0a.png",
+      "sha256": "87331bb809fa4b5ae7de4e0af2a3b54771a5625acbd7b0c34a0bd9ca6f1479bb"
+    },
+    "source_question_number": "10",
+    "paper_name": "第六单元课题2二氧化碳制取的研究 九年级化学上册同步讲练（含解析）_21世纪教育网-二一教育",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/87331bb809fa4b5ae7de4e0a.png",
+      "sha256": "87331bb809fa4b5ae7de4e0af2a3b54771a5625acbd7b0c34a0bd9ca6f1479bb",
+      "pages": [
+        5
+      ],
+      "question_number": "10",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开预览文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "第六单元课题2二氧化碳制取的研究 九年级化学上册同步讲练（含解析）_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_d2de502909923a09aeda",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://www.yeyulingfeng.com/wendang/169001.html",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/4307bcfee1ce47087678ead5.html",
+      "sha256": "4307bcfee1ce47087678ead5306c058b2e931384d6fc79109a58749b5c92021d"
+    },
+    "source_question_number": "10",
+    "paper_name": "2023年江苏省苏州市中考化学（解析版）",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/0dff5dab64b43f02d9fa4cd1.png",
+      "sha256": "0dff5dab64b43f02d9fa4cd1808b6f6abaa40ae99a60c5fc00be6494777975e8",
+      "pages": [
+        5
+      ],
+      "question_number": "10",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开原卷预览的文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2023年江苏省苏州市中考化学（解析版）"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_c648d89ee8966023cd0f",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://zy.21cnjy.com/18688068",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/0e31a9a633dd58a88db48559.png",
+      "sha256": "0e31a9a633dd58a88db48559484630059c28440d48ba23d42828170b78b76442"
+    },
+    "source_question_number": "10",
+    "paper_name": "实验7粗盐的提纯同步练习（含解析） 仁爱版初中化学九年级下册_21世纪教育网-二一教育",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/0e31a9a633dd58a88db48559.png",
+      "sha256": "0e31a9a633dd58a88db48559484630059c28440d48ba23d42828170b78b76442",
+      "pages": [
+        3
+      ],
+      "question_number": "10",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开预览文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "实验7粗盐的提纯同步练习（含解析） 仁爱版初中化学九年级下册_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_cc90869d411225782a9f",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_20a8f4dcfa56405dd351",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "resource_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+    "resource_question_number": "考向01-典例01",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "question_number": "考向01-典例01",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-04.white.png",
+          "sha256": "cfcef82b5e8d41dc14022347800be62c13288d686ba7663cb8986be8dac3cc1d"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "由HeH+粒子计数改为离子形成概念辨析。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_46da180f9f424223a2a8",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://www.tthaoke.com/shijuan_1401.html",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/bf45ec1d2b7a73fcf73150cf.jpg",
+      "sha256": "bf45ec1d2b7a73fcf73150cfd9fe674c39faf3773eb72ce81c38976f78fe297b"
+    },
+    "source_question_number": "11",
+    "paper_name": "2022年江苏省泰州市中考化学真题（解析版）",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/736cee90f23b1b5bfffdf586.jpg",
+      "sha256": "736cee90f23b1b5bfffdf586ceb1452c23add4be545f188f4bbb4924b6f208e6",
+      "pages": [
+        4,
+        5
+      ],
+      "additional_page": {
+        "path": "raw_sources/chemistry_revision_audit/bf45ec1d2b7a73fcf73150cf.jpg",
+        "sha256": "bf45ec1d2b7a73fcf73150cfd9fe674c39faf3773eb72ce81c38976f78fe297b"
+      },
+      "question_number": "11",
+      "kind": "public_original_page_preview",
+      "page_basis": "第4页起题、第5页续题。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2022年江苏省泰州市中考化学真题（解析版）"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_f8bbd5f691885324462e",
+    "replaces_item_id": "chemistry:EXPLAINED_POOL_fe846440cd6b6ddd5416",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+    "source_question_number": "考向05-典例04",
+    "source_snapshot": {
+      "file": "data/science-data-collection/raw_sources/chemistry_last_two_replacement/01-source.html",
+      "qno": "考向05-典例04",
+      "offset": 5844,
+      "offset_basis": "BeautifulSoup.get_text newline strip=True; fallback label if applicable",
+      "sha256": "2be1012c97b50ec18e6bc8a5171fa95a621b7129e98cecc856da18bb8308b0a1"
+    },
+    "note": "此前已附第8页，按当前原卷证据状态统一分类。",
+    "independent_expert_verified": false,
+    "paper_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网",
+    "resource_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网",
+    "original_document": {
+      "status": "located",
+      "page_numbers": [
+        8
+      ],
+      "preview_path": "raw_sources/chemistry_last_two_replacement/01-original-page8.png",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "contains_answer": true,
+      "usage": "audit_only_not_model_input"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_fd235cdf0bb5ac64108f",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_287083b51c4fdae96a96",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "resource_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+    "resource_question_number": "考向03-即时提升3-2-第一题",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "question_number": "考向03-即时提升3-2-第一题",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-06.white.png",
+          "sha256": "97190612be6d461cc41fc16077c499257e9d6a41cec132dabb2d615d8806bfba"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-07.white.png",
+          "sha256": "fa2dfc53b61c6d3193a02446c991b47e3d56054dc97591ff22e68d3626bc1a72"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "由氧化增重求相对原子质量改为电子数、质子数、中子数计算；难度L3调整L2，不声称等难。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_dc01b486415fab21e897",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_d33176ea8097090365f5",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "人教2026版《暑假培优讲义》第11讲原子结构（一）（解析版）",
+    "resource_name": "人教2026版《暑假培优讲义》第11讲原子结构（一）（解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339933.html",
+    "resource_question_number": "考向01-即时提升1-2",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339933.html",
+      "question_number": "考向01-即时提升1-2",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-history-page04.png",
+          "sha256": "83d54f7b6181390c88fc37a1e84d55f4b864a8b2cd2e6da2fecf37bfeca2471e"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-history-page05.png",
+          "sha256": "be5d1310c325a0eaa77e631e50457492a5b4633f694d2603927ad9b92d2368de"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "保留原子模型研究主题，从科学史事实辨析改为实验现象推断，增加原题图。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_8ae56263b6a5c4ef730e",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "本轮重新搜索取得完整同题公开PDF页，已逐项对照；非官方原件认证。",
+    "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-chongqing-2a3208c4c6-paper/",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/ac9f2c1fcd1b9ab9ff4c4915.html",
+      "sha256": "ac9f2c1fcd1b9ab9ff4c491523646005a19dc965f62d82842d0d4b65d07c3127"
+    },
+    "source_question_number": "10",
+    "paper_name": "2025年重庆市中考化学",
+    "original_document": {
+      "path": "raw_sources/chemistry_deep_followup/7afb2c737858b9ca6135bce7.pdf",
+      "sha256": "7afb2c737858b9ca6135bce77a7f42201a63bdd1668c816fc1e098110a5d3f1a",
+      "pages": [
+        2
+      ],
+      "question_number": "10",
+      "evidence_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-chongqing-2a3208c4c6-paper/",
+      "status": "public_copy_located",
+      "include_in_model_input": false
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2026年安徽省中考九年级化学一轮复习 水和溶液（知识·方法·能力清单）(解析版)_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_65ea2a9360579e03b1ca",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://max.book118.com/html/2026/0618/5221111302013231.shtm",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/f400da6d08669067930e4ebc.html",
+      "sha256": "f400da6d08669067930e4ebc4176a12ac56bbb697216ae2f891dbf841a041511"
+    },
+    "source_question_number": "2",
+    "paper_name": "2026年江苏省连云港市中考化学（解析版）",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/54dcb7a16817a6d85533e971.png",
+      "sha256": "54dcb7a16817a6d85533e971f4926afc892a961ddc76153704f13d659eaaf390",
+      "pages": [
+        1
+      ],
+      "question_number": "2",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开原卷预览的文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2026年江苏省连云港市中考化学（解析版）"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_616439786b46103ce536",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://zy.21cnjy.com/18632734",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/09319bfaf8568f2003381301.png",
+      "sha256": "09319bfaf8568f20033813018868988d46bf5469442292c8ba22668581a6922c"
+    },
+    "source_question_number": "8",
+    "paper_name": "第9课制取氧气（一） 九年级化学人教版上册同步学与练(含解析)_21世纪教育网-二一教育",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/09319bfaf8568f2003381301.png",
+      "sha256": "09319bfaf8568f20033813018868988d46bf5469442292c8ba22668581a6922c",
+      "pages": [
+        3
+      ],
+      "question_number": "8",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开预览文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "第9课制取氧气（一） 九年级化学人教版上册同步学与练(含解析)_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_d70431ede53a5e3bf0bb",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_184ef384464aad946eb6",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "resource_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+    "resource_question_number": "13",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "question_number": "13",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/oxygen-extra-page05.png",
+          "sha256": "92f975ab4f47500507cacc2ecc2c573c80351c5b7f124555f4770e9cb4e7e87e"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_281a5873c21047479cf3",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "本轮重新搜索取得完整同题公开PDF页，已逐项对照；非官方原件认证。",
+    "source_url": "https://dfiles.jiajiaoban.com/ohr/2021/01/20/222211_60083c93e6d4a.pdf",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/6606ac9027cdb2adf046c51f.html",
+      "sha256": "6606ac9027cdb2adf046c51ffbaa2e0799bd60bc3ab1ee670305f7a2e6ddff86"
+    },
+    "source_question_number": "10",
+    "paper_name": "练习10空气和氧气（转引2020鄂州中考题）",
+    "original_document": {
+      "path": "raw_sources/chemistry_deep_followup/de2d01695c905ebef3e6e630.pdf",
+      "sha256": "de2d01695c905ebef3e6e630f987baed21e5443181d0f8a94f2a7afaac131888",
+      "pages": [
+        3,
+        4
+      ],
+      "question_number": "10",
+      "evidence_url": "https://dfiles.jiajiaoban.com/ohr/2021/01/20/222211_60083c93e6d4a.pdf",
+      "status": "public_copy_located",
+      "include_in_model_input": false
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "第02单元我们周围的空气单元测试卷（B卷提升篇）（解析版）_1、初中学习资料_4-5、化学_4-5-5、初三化学上册_人教化学九年级上单元试卷（040份）_单元试卷第3套下载 - 夜雨聆风学习网"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_b7d01cee67b056998f28",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://zy.21cnjy.com/26877984",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/ace11e825040e75ccdc3c43a.png",
+      "sha256": "ace11e825040e75ccdc3c43ab84ef9c625ffc7ab297a2bfba8cc385c2f420d97"
+    },
+    "source_question_number": "10",
+    "paper_name": "9.3金属材料的锈蚀与防护 同步训练（含解析）初中化学>鲁教版（新教材）九年级下册_21世纪教育网-二一教育",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/ace11e825040e75ccdc3c43a.png",
+      "sha256": "ace11e825040e75ccdc3c43ab84ef9c625ffc7ab297a2bfba8cc385c2f420d97",
+      "pages": [
+        4
+      ],
+      "question_number": "10",
+      "kind": "public_original_page_preview",
+      "page_basis": "来源公开预览文件页，从1开始。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "9.3金属材料的锈蚀与防护 同步训练（含解析）初中化学>鲁教版（新教材）九年级下册_21世纪教育网-二一教育"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_2f67109c7225431fd833",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_41f67d20305d928fbfa0",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "resource_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+    "resource_question_number": "7",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "question_number": "7",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/oxygen-extra-page03.png",
+          "sha256": "c7878e8ca840d6e8e922ba1304a2fa42a30e4b5e49350a52d7eca9337258fc14"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "从空气各成分性质用途对应改为氧气供给呼吸用途。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_2cd2604167a937bdd364",
+    "replaces_item_id": "chemistry:EXPLAINED_REPLACEMENT_4723723c6c6f78d0583f",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "resource_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+    "resource_question_number": "6",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+      "question_number": "6",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p003.jpg",
+          "sha256": "0670d9393d3f5f6c8bc898151443983802017aa5e6df6be209ded914090bc2a8"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p004.jpg",
+          "sha256": "5b00aa61c1a64a2ff476f92c282036d30927c032519f45233ab0b4548c4f40bf"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "note": "新采集相似题及原页入库，原题归档，逐题查重未发现重复。",
+    "scope_change": "铁丝燃烧现象候选与库内d898359c106031fd3bee过近而排除。最终从硫燃烧实验题改为含铁丝燃烧集气瓶保护措施的实验方案比较，范围更宽，不宣称细分考点等同。",
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_aa40c3b0145d7dea1fe0",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-longdong-a12e8ff94f-paper/",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/e3435a9908459954f62b8f07.html",
+      "sha256": "e3435a9908459954f62b8f074c89de1ec45b2fb77285545628750dcc70706bdc"
+    },
+    "source_question_number": "17",
+    "paper_name": "2024年黑龙江省龙东地区中考化学",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/1b3d324c2b0d43d25fe21776.pdf",
+      "sha256": "1b3d324c2b0d43d25fe217766bc42d7dcd35a941d83c3583478392e3d2c3cd2a",
+      "pages": [
+        4
+      ],
+      "question_number": "17",
+      "document_file": {
+        "path": "raw_sources/chemistry_revision_audit/031e29b73cb7c629feb35d47.docx",
+        "sha256": "031e29b73cb7c629feb35d4708e79a62ee0532c70b4c40b3a1b5a650a955b9fc"
+      },
+      "preview": {
+        "path": "raw_sources/chemistry_revision_audit/8a261646f6061b6624fd68c1.png",
+        "sha256": "8a261646f6061b6624fd68c161a1a9738a0601b3be3b4a55de9395b3ef66e35a"
+      },
+      "download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-longdong-a12e8ff94f-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E9%BE%99%E4%B8%9C%E5%9C%B0%E5%8C%BA_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "kind": "public_original_docx_rendered_pdf",
+      "page_basis": "Word导出PDF的文件页，从1开始；非官方扫描版认证。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2024年黑龙江省龙东地区中考化学"
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_2d188e8b176f402c74fe",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "已附当前同题公开原卷页；不等于独立专家复核。",
+    "source_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-tianjin-045401f007-paper/",
+    "source_snapshot": {
+      "path": "raw_sources/chemistry_revision_audit/3a9cb99823bb96aea0f1f651.html",
+      "sha256": "3a9cb99823bb96aea0f1f65155c7df2ffd9f4bf79af75e83c9cfb0cdb7d86640"
+    },
+    "source_question_number": "2",
+    "paper_name": "2024年天津市中考化学",
+    "original_document": {
+      "path": "raw_sources/chemistry_revision_audit/d405abdbc0c186f6e0c1315a.pdf",
+      "sha256": "d405abdbc0c186f6e0c1315a1a38c035f9a5f19575fac0e58e2a6acc2483b592",
+      "pages": [
+        1
+      ],
+      "question_number": "2",
+      "document_file": {
+        "path": "raw_sources/chemistry_revision_audit/2c80bbadd8ea436818be9d7c.docx",
+        "sha256": "2c80bbadd8ea436818be9d7cde322d15e31e64523e958d176b7a884212d851dd"
+      },
+      "preview": {
+        "path": "raw_sources/chemistry_revision_audit/8d3f69a35670994b68e7fa34.png",
+        "sha256": "8d3f69a35670994b68e7fa34dd73621fdd5f9ce8ef836f91a53d0227ea925375"
+      },
+      "download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-tianjin-045401f007-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%A4%A9%E6%B4%A5%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "kind": "public_original_docx_rendered_pdf",
+      "page_basis": "Word导出PDF的文件页，从1开始；非官方扫描版认证。"
+    },
+    "manual_repair_history": true,
+    "independent_expert_verified": false,
+    "resource_name": "2024年天津市中考化学"
+  }
+]

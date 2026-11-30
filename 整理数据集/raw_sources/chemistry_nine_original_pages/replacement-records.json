@@ -1,0 +1,426 @@
+[
+  {
+    "n": 1,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_803cea34ab2103e790f1",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_9d5848dafd2eacd4bc7b",
+    "question": "水是生命之源。下列有关水的说法正确的是",
+    "choices": {
+      "A": "水变燃油可以实现",
+      "B": "冰水共存物属于混合物",
+      "C": "电解水的实验中，电源正极产生氢气",
+      "D": "生活中常用煮沸的方法降低水的硬度"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/01-source.html",
+      "qno": "3",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "305ee17f9d0408a7a22ee0156ffa76d3b0af34e318fb77c0720ee1382f5e9299"
+    },
+    "topic": "水的组成、硬度与净化",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.38235294117647056,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+      "question_number": "3",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p002.jpg",
+          "sha256": "768fa7e0d487ed014dc7afafaeb8275c2ce51c4ee416526296f46c60bf2a3505"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "",
+    "has_question_image": false
+  },
+  {
+    "n": 2,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_f01e9c6a0d9346f8602f",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_0cbf5e2a5de87b2431b7",
+    "question": "下列有关碳和碳的氧化物，说法正确的是",
+    "choices": {
+      "A": "金刚石和石墨物理性质不同，是因为构成它们的原子大小不同",
+      "B": "C60表示1个C60分子由60个碳原子构成",
+      "C": "碳在氧气中燃烧生成二氧化碳，在空气中燃烧生成一氧化碳",
+      "D": "二氧化碳能和碳反应生成一氧化碳且放出热量"
+    },
+    "answer": [
+      "B"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/181204.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/02-source.html",
+      "qno": "5",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "0d80b3c8452644a378414cfe1aa407a2c8a468bd2ff076c29b4268c6098f6ca9"
+    },
+    "topic": "碳单质结构与性质",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.3465346534653465,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "2021年辽宁省朝阳市中考化学试卷（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/181204.html",
+      "question_number": "5",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/carbon-chaoyang-page02.png",
+          "sha256": "c6ff3c1a29e1c6b65b44a160894b2ce7840480ce8309d8070e077e7719cd3e0c"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/carbon-chaoyang-page03.png",
+          "sha256": "ed0067ff6e720ffe6d1b4e1d4bc9981cc37e61329284721d15f168bf53de8f08"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "由同素异形体配对改为碳单质结构及碳氧化物综合辨析。",
+    "has_question_image": false
+  },
+  {
+    "n": 3,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_20a8f4dcfa56405dd351",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_cc90869d411225782a9f",
+    "question": "下列关于离子的叙述中，正确的是",
+    "choices": {
+      "A": "离子不可以直接构成物质",
+      "B": "原子能变成离子，但离子不能变成原子",
+      "C": "离子一定是带电荷的原子",
+      "D": "原子得到或失去电子变成离子后，质量几乎不变"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/03-source.html",
+      "qno": "考向01-典例01",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "2be1012c97b50ec18e6bc8a5171fa95a621b7129e98cecc856da18bb8308b0a1"
+    },
+    "topic": "离子形成与质量变化",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.34394904458598724,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "question_number": "考向01-典例01",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-04.white.png",
+          "sha256": "cfcef82b5e8d41dc14022347800be62c13288d686ba7663cb8986be8dac3cc1d"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "由HeH+粒子计数改为离子形成概念辨析。",
+    "has_question_image": false
+  },
+  {
+    "n": 4,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_287083b51c4fdae96a96",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_fd235cdf0bb5ac64108f",
+    "question": "某元素的阳离子A3+的核外有23个电子，核内有30个中子，则该元素原子的核电荷数和相对原子质量分别为",
+    "choices": {
+      "A": "23，53",
+      "B": "26，30",
+      "C": "26，56",
+      "D": "23，46"
+    },
+    "answer": [
+      "C"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/04-source.html",
+      "qno": "考向03-即时提升3-2-第一题",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "2be1012c97b50ec18e6bc8a5171fa95a621b7129e98cecc856da18bb8308b0a1"
+    },
+    "topic": "粒子数与相对原子质量计算",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.29577464788732394,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+      "question_number": "考向03-即时提升3-2-第一题",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-06.white.png",
+          "sha256": "97190612be6d461cc41fc16077c499257e9d6a41cec132dabb2d615d8806bfba"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-solution-07.white.png",
+          "sha256": "fa2dfc53b61c6d3193a02446c991b47e3d56054dc97591ff22e68d3626bc1a72"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "由氧化增重求相对原子质量改为电子数、质子数、中子数计算；难度L3调整L2，不声称等难。",
+    "has_question_image": false
+  },
+  {
+    "n": 5,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_d33176ea8097090365f5",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_dc01b486415fab21e897",
+    "question": "如图用带正电的α粒子轰击金箔后发现：大多数α粒子运动方向不变，一部分α粒子发生偏转，极少数α粒子反弹回来。由现象可知",
+    "choices": {
+      "A": "原子是实心球体",
+      "B": "原子核带负电",
+      "C": "原子核在原子中所占体积很小",
+      "D": "原子核外有电子"
+    },
+    "answer": [
+      "C"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/91339933.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/05-source.html",
+      "qno": "考向01-即时提升1-2",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "4023a96b50ecb2842fc7858d6bbc8eead83326e3733f64f5424d3223246cfe79"
+    },
+    "topic": "α粒子散射实验与原子核式模型",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.5797101449275363,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "人教2026版《暑假培优讲义》第11讲原子结构（一）（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/91339933.html",
+      "question_number": "考向01-即时提升1-2",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-history-page04.png",
+          "sha256": "83d54f7b6181390c88fc37a1e84d55f4b864a8b2cd2e6da2fecf37bfeca2471e"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/atom-history-page05.png",
+          "sha256": "be5d1310c325a0eaa77e631e50457492a5b4633f694d2603927ad9b92d2368de"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "保留原子模型研究主题，从科学史事实辨析改为实验现象推断，增加原题图。",
+    "has_question_image": true
+  },
+  {
+    "n": 6,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_184ef384464aad946eb6",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_d70431ede53a5e3bf0bb",
+    "question": "高锰酸钾制取氧气的实验如图，下列操作符合安全规范的是",
+    "choices": {
+      "A": "连接仪器——将试管抵住实验台，用力塞紧胶塞",
+      "B": "加热试管——先预热，再对准试剂所在部位加热",
+      "C": "结束实验——熄灭酒精灯后，将导管移出水面",
+      "D": "整理复位——加热后的试管，立即用冷水清洗"
+    },
+    "answer": [
+      "B"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/06-source.html",
+      "qno": "13",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "4248bd4e80cef545322f47df361c4fb22e765aecfba202e9146696857366835a"
+    },
+    "topic": "高锰酸钾制氧与实验安全",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.2814814814814815,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "question_number": "13",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/oxygen-extra-page05.png",
+          "sha256": "92f975ab4f47500507cacc2ecc2c573c80351c5b7f124555f4770e9cb4e7e87e"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "",
+    "has_question_image": true
+  },
+  {
+    "n": 7,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_41f67d20305d928fbfa0",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_2f67109c7225431fd833",
+    "question": "（2024·广西·中考真题）潜水员水下作业时需要携带氧气瓶，这是因为氧气（ ）",
+    "choices": {
+      "A": "无色无味",
+      "B": "密度比空气大",
+      "C": "能支持燃烧",
+      "D": "能供给呼吸"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/07-source.html",
+      "qno": "7",
+      "offset": 1808,
+      "offset_basis": "document-text-body",
+      "sha256": "4248bd4e80cef545322f47df361c4fb22e765aecfba202e9146696857366835a"
+    },
+    "topic": "氧气性质与用途",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.3333333333333333,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "专题03氧气（2023—2025中考真题分类汇编，解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/335691.html",
+      "question_number": "7",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/oxygen-extra-page03.png",
+          "sha256": "c7878e8ca840d6e8e922ba1304a2fa42a30e4b5e49350a52d7eca9337258fc14"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "从空气各成分性质用途对应改为氧气供给呼吸用途。",
+    "has_question_image": false
+  },
+  {
+    "n": 8,
+    "old_id": "chemistry:EXPLAINED_REPLACEMENT_4723723c6c6f78d0583f",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_2cd2604167a937bdd364",
+    "question": "下列替换可以达到相同效果的是",
+    "choices": {
+      "A": "测定空气中氧气的含量时，用木炭替换红磷",
+      "B": "烹调食物时，用工业用盐如亚硝酸钠替换食盐",
+      "C": "扑灭图书着火时，用干粉灭火器替换二氧化碳灭火器",
+      "D": "细铁丝在充满氧气的集气瓶中燃烧时，用细沙替换瓶底少量的水"
+    },
+    "answer": [
+      "D"
+    ],
+    "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+    "source_locator": {
+      "file": "data/science-data-collection/raw_sources/chemistry_nine_original_pages/08-source.html",
+      "qno": "6",
+      "offset": null,
+      "offset_basis": "document-text-body",
+      "sha256": "305ee17f9d0408a7a22ee0156ffa76d3b0af34e318fb77c0720ee1382f5e9299"
+    },
+    "topic": "氧气燃烧实验及实验方案比较",
+    "grade": 9,
+    "source_subject": "化学",
+    "compared_other_questions": 999,
+    "exact_duplicates": 0,
+    "option_order_duplicates": 0,
+    "max_similarity": 0.29239766081871343,
+    "nearest_content_review": "Top three inspected: different questions; automatic checks cannot exclude all semantic paraphrases.",
+    "resource_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "original_document": {
+      "status": "located",
+      "kind": "public_source_document_page_copy",
+      "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+      "question_number": "6",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p003.jpg",
+          "sha256": "0670d9393d3f5f6c8bc898151443983802017aa5e6df6be209ded914090bc2a8"
+        },
+        {
+          "path": "raw_sources/chemistry_nine_original_pages/enshi-solution-p004.jpg",
+          "sha256": "5b00aa61c1a64a2ff476f92c282036d30927c032519f45233ab0b4548c4f40bf"
+        }
+      ],
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "page_basis": "原始来源公开文档预览文件页；具体页见文件名。"
+    },
+    "scope_change": "铁丝燃烧现象候选与库内d898359c106031fd3bee过近而排除。最终从硫燃烧实验题改为含铁丝燃烧集气瓶保护措施的实验方案比较，范围更宽，不宣称细分考点等同。",
+    "has_question_image": false
+  }
+]

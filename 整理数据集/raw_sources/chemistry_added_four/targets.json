@@ -1,0 +1,92 @@
+[
+  {
+    "n": 1,
+    "id": "chemistry:EXPLAINED_POOL_4cab3134eab12e2f6f84",
+    "question": "(2025·湖北恩施土家族苗族自治州·中考真题）某公司生产的融雪剂由NaCl、CaCl2、Na2CO3和CuSO4中的一种或两种物质组成。小洁同学将该融雪剂加水溶解,得到无色溶液,向该溶液中加入K2CO3溶液,有白色沉淀生成。由此可知，该融雪剂的组成可能是（ ）",
+    "choices": {
+      "A": "CuSO4、NaCl",
+      "B": "Na2CO3 NaCl",
+      "C": "CaCl2 NaCl",
+      "D": "CuSO4 CaCl2"
+    },
+    "answer": [
+      "C"
+    ],
+    "explanation": "小洁同学将该融雪剂加水溶解,得到无色溶液,故融雪剂中肯定不含硫酸铜,碳酸钾和氯化钙生成碳酸钙沉淀和氯化钾,向该溶液中参加K2CO3溶液,有白色沉淀生成,肯定有氯化钙。 \n A、由分析可知,肯定不含硫酸铜,A错误。 \n B、由分析可知肯定含氯化钙,B错误。 \n C、由分析可知,肯定含有氯化钙,肯定不含硫酸铜,C正确。 \n D、由分析可知,肯定不含硫酸铜,D错误。 \n 应选:C。 \n 【专项练习】",
+    "source_url": "https://zy.21cnjy.com/24788130",
+    "snapshot": "data\\science-data-collection\\raw_sources\\chemistry_revision_audit\\281d590c62dffa4323ceb943.html",
+    "previews": []
+  },
+  {
+    "n": 2,
+    "id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+    "question": "（2023下•江苏扬州•九年级校考期中）除去粗盐中难溶性杂质时，因操作不当会导致精盐产率的误差，以下 \n 分析错误的是（）",
+    "choices": {
+      "A": "称量粗盐时，把砝码放在左盘，产率偏高（未使用游码）",
+      "B": "过滤时，没有用蒸馏水冲洗滤渣，产率偏低",
+      "C": "蒸发时，有液滴飞溅，产率偏低",
+      "D": "称量精盐时，只在左盘垫纸，产率偏高"
+    },
+    "answer": [
+      "A"
+    ],
+    "explanation": "A、称量粗盐时砝码放在左盘，且未使用游码，两盘平衡时称量质量不变，不会使产率偏高，A的分析错误。B、未用蒸馏水冲洗滤渣，会损失附着的氯化钠，使所得精盐质量偏小、产率偏低，B正确。C、蒸发时液滴飞溅会损失氯化钠，产率偏低，C正确。D、称量精盐时只在左盘垫纸，称得的质量包含纸的质量，会高估精盐质量，使计算产率偏高，因此D的分析正确。故选A。",
+    "source_url": "https://www.renrendoc.com/paper/498010018.html",
+    "snapshot": "data\\science-data-collection\\raw_sources\\chemistry_revision_audit\\fc545862fda782bbc5d1bf1a.html",
+    "previews": [
+      "https://file4.renrendoc.com/view18/M00/33/0F/wKhkGmlFP1uAGVkdAAK90-QC7VY630.jpg",
+      "https://file4.renrendoc.com/view18/M00/33/0F/wKhkGmlFP1uAGVkdAAK90-QC7VY6302.jpg",
+      "https://file4.renrendoc.com/view18/M00/33/0F/wKhkGmlFP1uAGVkdAAK90-QC7VY6303.jpg",
+      "https://file4.renrendoc.com/view18/M00/33/0F/wKhkGmlFP1uAGVkdAAK90-QC7VY6304.jpg",
+      "https://file4.renrendoc.com/view18/M00/33/0F/wKhkGmlFP1uAGVkdAAK90-QC7VY6305.jpg"
+    ]
+  },
+  {
+    "n": 3,
+    "id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+    "question": "变情境（2025·山东济宁·中考真题）下列实验设计能达到实验目的的是 \n 选项 实验目的 实验设计",
+    "choices": {
+      "A": "鉴别N2和CO2 将燃着的木条分别放入两种气体的集气瓶中，观察现象",
+      "B": "除去Na2CO3固体中混有的少量NaHCO3 将固体充分加热",
+      "C": "除去NaCl溶液中混有的少量MgCl2 加入过量的KOH溶液，过滤",
+      "D": "检验溶液中是否含有Cl- 取少量溶液于试管中，滴加AgNO3溶液，观察现象"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "A、N2和CO2均不能支持木条燃烧，燃着的木条都会熄灭，不能鉴别。B、NaHCO3受热分解：2NaHCO3 —加热→ Na2CO3+H2O+CO2↑；水和二氧化碳逸出，得到目标物Na2CO3，能达到目的。C、MgCl2+2KOH=Mg(OH)2↓+2KCl；过量KOH以及生成的KCl会引入新杂质，不能达到目的。D、仅滴加AgNO3观察沉淀不能排除CO3²⁻等离子的干扰，不能据此确认Cl⁻。故选B。",
+    "source_url": "https://zy.21cnjy.com/25465772",
+    "snapshot": "data\\science-data-collection\\raw_sources\\chemistry_revision_audit\\eb56af054d80507e3d32807c.html",
+    "previews": [
+      "https://preview.21cnjy.com/f2/2026/04/e8/e875b254db152f182d075a50898cd5a5.png",
+      "https://preview.21cnjy.com/f2/2026/04/ed/ed0da3bf64077953497097385a4a4f6c.png",
+      "https://preview.21cnjy.com/f2/2026/04/4c/4c457c248f0654bc89954293e2dd29d9.png",
+      "https://preview.21cnjy.com/f2/2026/04/81/8118fa72d647479e8210b852b7892c4b.png",
+      "https://preview.21cnjy.com/f2/2026/04/99/992bf75276f16d6ca13153e3ae6c3beb.png"
+    ]
+  },
+  {
+    "n": 4,
+    "id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+    "question": "【2021山东烟台】2021年5月12日是我国第13个防灾减灾日。下列做法不符合安全要求的是（）",
+    "choices": {
+      "A": "加油站、面粉加工厂等场所必须严禁烟火",
+      "B": "在有明火的区域内喷洒含酒精的消毒剂",
+      "C": "炒菜时油锅着火，立即盖上锅盖，使可燃物隔绝空气而灭火",
+      "D": "发现家中天然气或者液化气泄漏时，应先关闭阀门，并开窗通风"
+    },
+    "answer": [
+      "B"
+    ],
+    "explanation": "A、加油站和面粉加工厂可能存在可燃气体或粉尘，遇火可能爆炸，严禁烟火符合安全要求。B、酒精可燃，在明火区域喷洒含酒精的消毒剂可能引发火灾，不符合安全要求。C、油锅着火后盖上锅盖可隔绝空气，符合安全要求。D、燃气泄漏时先关闭阀门并开窗通风，符合安全要求。故选B。",
+    "source_url": "https://www.renrendoc.com/paper/521243178.html",
+    "snapshot": "data\\science-data-collection\\raw_sources\\chemistry_revision_audit\\63e8521cd6a085ca09f76502.html",
+    "previews": [
+      "https://file4.renrendoc.com/view19/M02/1F/13/wKhkHWn6mouACmafAAHB-BSq5sA679.jpg",
+      "https://file4.renrendoc.com/view19/M02/1F/13/wKhkHWn6mouACmafAAHB-BSq5sA6792.jpg",
+      "https://file4.renrendoc.com/view19/M02/1F/13/wKhkHWn6mouACmafAAHB-BSq5sA6793.jpg",
+      "https://file4.renrendoc.com/view19/M02/1F/13/wKhkHWn6mouACmafAAHB-BSq5sA6794.jpg",
+      "https://file4.renrendoc.com/view19/M02/1F/13/wKhkHWn6mouACmafAAHB-BSq5sA6795.jpg"
+    ]
+  }
+]

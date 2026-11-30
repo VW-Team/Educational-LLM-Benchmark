@@ -1,0 +1,14 @@
+{
+  "date": "2026-11-30",
+  "repaired_in_place": 8,
+  "equation_option_repairs": 3,
+  "replacement_count": 0,
+  "difficulty_synchronized": 980,
+  "difficulty_counts": {
+    "L1": 319,
+    "L2": 607,
+    "L3": 71,
+    "L4": 3
+  },
+  "ledger": "raw_sources/chemistry_equation_repairs_20261130/revisions.json"
+}

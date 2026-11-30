@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-30",
+  "stem_repairs": 2,
+  "solution_repairs": 7,
+  "unique_content_repairs": 8,
+  "numbering_repairs": 17,
+  "affected_items": 25,
+  "answer_changes": 0,
+  "ledger": "raw_sources/chemistry_quality_repairs_20261130/revision-records.json"
+}

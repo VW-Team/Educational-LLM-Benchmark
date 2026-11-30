@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-29",
+  "archive_checks": {
+    "matched": 2000
+  },
+  "priority_records": {
+    "物理": 9,
+    "生物": 29
+  },
+  "priority_source_answers_matched": 38,
+  "content_repairs": [
+    {
+      "id": "physics:w3-phy-0061",
+      "type": "stray_glyph_image",
+      "note": "原题海豚图片保留；去除插入题干的单字“的”图，按来源正文恢复“东南海域水质改善”。"
+    },
+    {
+      "id": "biology:BIO-2022-LIAONING-205",
+      "type": "source_solution_erratum",
+      "note": "原解析混入无关的灭菌文字，并将裸子植物描述为有花、果实且种子不裸露；依据题面和生物学概念勘误，非原文逐字抄录。"
+    },
+    {
+      "id": "biology:BIO-2022-OTHER-730",
+      "type": "existing_erratum_confirmed",
+      "note": "原文近视解析有远近笔误，当前正式数据在本轮前已改为远处；本轮核实并补对应页及勘误来源记录。"
+    }
+  ],
+  "answer_changes": 0,
+  "pending_original_page_ids": [],
+  "scope_note": "2000条完成归档文件与SHA核查；38条重点记录完成原文题面、选项、答案对照及页定位；并非2000条全部内容人工精校。",
+  "source_note": "来源为已有解析版DOCX和本地合集副本，不等于官方发布认证。",
+  "new_content_repairs": 2,
+  "confirmed_existing_repairs": 1
+}

@@ -1,0 +1,637 @@
+[
+  {
+    "id": "chemistry:EXPLAINED_POOL_e0eda1eb5076be10158d",
+    "paper": "suzhou",
+    "resource_qno": "6",
+    "dataset_qno": "13",
+    "answer": [
+      "D"
+    ],
+    "original_exam_locator": {
+      "title": "2024年苏州市初中学业水平考试化学试卷",
+      "url": "https://finance.sina.com.cn/stock/stockzmt/2024-06-20/doc-inazkcpi3174775.shtml",
+      "question_number": "13",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        2
+      ],
+      "pages": [
+        2
+      ],
+      "page_number_basis": "苏州市教育考试院水印卷面页脚第2页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/suzhou-paper-02.png",
+          "sha256": "81b64b9a824a7e9cc01ed5b1444bd5f56d3844b4d44a84b1b85a65a3315ec78c",
+          "page": 2,
+          "asset_url": "https://n.sinaimg.cn/spider20240620/647/w1080h13167/20240620/c7e3-17b043670781434f0ce94eb924ab6ef6.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_0b7852d141247ebe1053",
+    "paper": "changzhou",
+    "resource_qno": "21",
+    "dataset_qno": "2",
+    "answer": [
+      "C"
+    ],
+    "original_exam_locator": {
+      "title": "2024年江苏省常州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+      "question_number": "2",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+        "pages": [
+          1
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-01.png",
+            "sha256": "23fd69a718468a897c4e4a804459f910bad0a5637475e1d551c242afc2cae7fa",
+            "page": 1,
+            "source_file_page_or_image_index": 1
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/changzhou.docx",
+          "sha256": "d8e02932bcaed437b655c097a220a0d35db2739048c819a197dc835789b4cfdb",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_0a5cebde3e4ea3956742",
+    "paper": "henan",
+    "resource_qno": "1",
+    "dataset_qno": "10",
+    "answer": [
+      "C"
+    ],
+    "original_exam_locator": {
+      "title": "2024年河南省中考化学试卷",
+      "url": "https://zy.21cnjy.com/20669525",
+      "question_number": "10",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        2
+      ],
+      "pages": [
+        2
+      ],
+      "page_number_basis": "化学试卷页脚第2页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/henan-original-02.png",
+          "sha256": "9d905603e7e1e9117d7e59ea892f8176cd428145a4342390a179315b0b64296b",
+          "page": 2,
+          "source_file_page_or_image_index": 2,
+          "asset_url": "https://preview.21cnjy.com/f2/2024/06/21/2126e19a7c7c569614229b518cb706e4.png"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_93dd477f5f26e0b6528a",
+    "paper": "leshan",
+    "resource_qno": "5",
+    "dataset_qno": "13",
+    "answer": [
+      "A"
+    ],
+    "original_exam_locator": {
+      "title": "2024年四川省乐山市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-sichuan-c104385999-paper/",
+      "question_number": "13",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-sichuan-c104385999-paper/",
+        "pages": [
+          3
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/leshan-word-03.png",
+            "sha256": "7add0607837c4db33302ce143e57c9b739b924c63ea00a465b7acb0f3fbb9125",
+            "page": 3,
+            "source_file_page_or_image_index": 3
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/leshan.docx",
+          "sha256": "1600335555f5e7dc95975ffe7535e80881e1ed927a58e7549453053138a2d9fc",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_14a270dd2c075b690b38",
+    "paper": "nanchong",
+    "resource_qno": "15",
+    "dataset_qno": "1",
+    "answer": [
+      "C"
+    ],
+    "original_exam_locator": {
+      "title": "2024年四川省南充市中考化学试卷",
+      "url": "https://zy.21cnjy.com/20596225",
+      "question_number": "1",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        7
+      ],
+      "pages": [
+        7
+      ],
+      "page_number_basis": "理科综合卷页脚第7页，化学部分第1页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/nanchong-original-01.png",
+          "sha256": "4cabc07caaaba238280e76b02085b1a23647608a14bcdc97b894d5ff23e07b1d",
+          "page": 7,
+          "source_file_page_or_image_index": 1,
+          "asset_url": "https://preview.21cnjy.com/f2/2024/06/e7/e755e6f6648a7e7fa2f651c814517e3a.png"
+        }
+      ],
+      "subject_section_pages": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_ec44492792fe57651c4c",
+    "paper": "chongqing",
+    "resource_qno": "16",
+    "dataset_qno": "13",
+    "answer": [
+      "B"
+    ],
+    "original_exam_locator": {
+      "title": "2024年重庆市中考化学试卷（B卷）",
+      "url": "https://www.zizzs.com/gk/chongqingxingaokao/166260_7.html",
+      "question_number": "13",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        2
+      ],
+      "pages": [
+        2
+      ],
+      "page_number_basis": "化学试题B卷页脚第2页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/chongqing-original-02.png",
+          "sha256": "c7727e35f90249f34f71cc25c71ecc25883a11c623e9e9707767c5a139fdb306",
+          "page": 2,
+          "source_file_page_or_image_index": 2,
+          "asset_url": "https://cdn.zizzs.com/17182712276072024%E5%B9%B4%E9%87%8D%E5%BA%86%E4%B8%AD%E8%80%83%E5%8C%96%E5%AD%A6%EF%BC%88B%E5%8D%B7%EF%BC%89.pdf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_f39b4eee4daf5b46f6d4",
+    "paper": "anhui",
+    "resource_qno": "17",
+    "dataset_qno": "5",
+    "answer": [
+      "D"
+    ],
+    "original_exam_locator": {
+      "title": "2024年安徽省中考化学试卷",
+      "url": "https://www.zizzs.com/gk/anhuixingaokao/166720.html",
+      "question_number": "5",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        23
+      ],
+      "pages": [
+        23
+      ],
+      "page_number_basis": "来源文件的印刷页脚为23，PDF第1页，从化学卷开头起算第1页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/anhui-original-01.png",
+          "sha256": "25287def4b2e1da97079f6172fd1c89060560b7b20142b1328abbff666d626ef",
+          "page": 23,
+          "source_file_page_or_image_index": 1
+        }
+      ],
+      "subject_section_pages": [
+        1
+      ],
+      "version_comparison_note": "安徽原页选项附器材图，当前题库以器材名称呈现，选项含义和顺序一致。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_eff044203988235eca02",
+    "paper": "binzhou",
+    "resource_qno": "33",
+    "dataset_qno": "13",
+    "answer": [
+      "D"
+    ],
+    "original_exam_locator": {
+      "title": "2024年山东省滨州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-240301e4a6-paper/",
+      "question_number": "13",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-240301e4a6-paper/",
+        "pages": [
+          3
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/binzhou-word-03.png",
+            "sha256": "087e8be4050094c43d0bf7aca0266cff5a0aa1166db724722ab4e7fbdcd0366e",
+            "page": 3,
+            "source_file_page_or_image_index": 3
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/binzhou.docx",
+          "sha256": "a2a54e1115ad441e1f5bd22a30d583f5200aeaf34cd584ac353d86593f8edc5d",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_34a8f16e52c242f0ae52",
+    "paper": "dazhou",
+    "resource_qno": "34",
+    "dataset_qno": "6",
+    "answer": [
+      "A"
+    ],
+    "original_exam_locator": {
+      "title": "达州市2024年初中学业水平考试物理、化学、生物试卷",
+      "url": "https://zy.21cnjy.com/20618150",
+      "question_number": "18",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "subject_only_reprint_question_number": "6",
+      "subject_only_reprint_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-sichuan-dazhou-90de9e3209-paper/",
+      "printed_pages": [
+        5
+      ],
+      "pages": [
+        5
+      ],
+      "page_number_basis": "理化生合卷页脚第5页，同图右边是第6页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/dazhou-original-03.png",
+          "sha256": "27ee36cda987f46b6a12261548915053246e0b4216a07baf5622682a88b1a31a",
+          "page": 5,
+          "source_file_page_or_image_index": 3,
+          "asset_url": "https://preview.21cnjy.com/f2/2024/06/df/df9b208e3e9f88b329ec4999ab1e3f12.png"
+        }
+      ],
+      "version_comparison_note": "理化生合卷印的是第18题。化学单科转载版编号第6题，专题汇编编号第34题。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_767eebb67c8543410199",
+    "paper": "changzhou",
+    "resource_qno": "2",
+    "dataset_qno": "3",
+    "answer": [
+      "A"
+    ],
+    "original_exam_locator": {
+      "title": "2024年江苏省常州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+      "question_number": "3",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+        "pages": [
+          1
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-01.png",
+            "sha256": "23fd69a718468a897c4e4a804459f910bad0a5637475e1d551c242afc2cae7fa",
+            "page": 1,
+            "source_file_page_or_image_index": 1
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/changzhou.docx",
+          "sha256": "d8e02932bcaed437b655c097a220a0d35db2739048c819a197dc835789b4cfdb",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_7854d04698c5cf74eeb1",
+    "paper": "changzhou",
+    "resource_qno": "6",
+    "dataset_qno": "13",
+    "answer": [
+      "A"
+    ],
+    "original_exam_locator": {
+      "title": "2024年江苏省常州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+      "question_number": "13",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+        "pages": [
+          2,
+          3
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-02.png",
+            "sha256": "e488c9e77036c89ec85adcc3b376c652a284356d1be326976be4c57c272ac92c",
+            "page": 2,
+            "source_file_page_or_image_index": 2
+          },
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-03.png",
+            "sha256": "45b666ad82af06cbd7be01236d11a0f9c1b89f13ce9643f122122a3fbce75ba3",
+            "page": 3,
+            "source_file_page_or_image_index": 3
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/changzhou.docx",
+          "sha256": "d8e02932bcaed437b655c097a220a0d35db2739048c819a197dc835789b4cfdb",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      },
+      "version_comparison_note": "常州转载原卷版B项明确写氮肥NH4Cl，当前题库B项缺NH4Cl。需按来源复核转写。",
+      "dataset_alignment_status": "variant_needs_review"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_699ab8667e68f069f35f",
+    "paper": "changzhou",
+    "resource_qno": "2",
+    "dataset_qno": "5",
+    "answer": [
+      "A"
+    ],
+    "original_exam_locator": {
+      "title": "2024年江苏省常州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+      "question_number": "5",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+        "pages": [
+          1
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-01.png",
+            "sha256": "23fd69a718468a897c4e4a804459f910bad0a5637475e1d551c242afc2cae7fa",
+            "page": 1,
+            "source_file_page_or_image_index": 1
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/changzhou.docx",
+          "sha256": "d8e02932bcaed437b655c097a220a0d35db2739048c819a197dc835789b4cfdb",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_d0c7142ed9863689bb60",
+    "paper": "changzhou",
+    "resource_qno": "1",
+    "dataset_qno": "8",
+    "answer": [
+      "B"
+    ],
+    "original_exam_locator": {
+      "title": "2024年江苏省常州市中考化学试卷",
+      "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+      "question_number": "8",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "pending_original_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [],
+      "reference_copy": {
+        "kind": "retypeset_original_question_docx_export",
+        "url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-7d4ef444d5-paper/",
+        "pages": [
+          2
+        ],
+        "page_files": [
+          {
+            "path": "raw_sources/chemistry_original_pages_20261130/changzhou-word-02.png",
+            "sha256": "e488c9e77036c89ec85adcc3b376c652a284356d1be326976be4c57c272ac92c",
+            "page": 2,
+            "source_file_page_or_image_index": 2
+          }
+        ],
+        "source_document": {
+          "path": "raw_sources/chemistry_original_pages_20261130/changzhou.docx",
+          "sha256": "d8e02932bcaed437b655c097a220a0d35db2739048c819a197dc835789b4cfdb",
+          "page": null
+        },
+        "detail": "Word 导出页码。纸卷页码待核。"
+      }
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_1e4724b2ad105a2af4a4",
+    "paper": "suzhou",
+    "resource_qno": "2",
+    "dataset_qno": "1",
+    "answer": [
+      "B"
+    ],
+    "original_exam_locator": {
+      "title": "2024年苏州市初中学业水平考试化学试卷",
+      "url": "https://finance.sina.com.cn/stock/stockzmt/2024-06-20/doc-inazkcpi3174775.shtml",
+      "question_number": "1",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        1
+      ],
+      "pages": [
+        1
+      ],
+      "page_number_basis": "苏州市教育考试院水印卷面页脚第1页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/suzhou-paper-01.png",
+          "sha256": "7cecb4e745b0e81e1c09217518177d7c563e17f55e5ab9873a35f3a89a45c7e5",
+          "page": 1,
+          "asset_url": "https://n.sinaimg.cn/spider20240620/647/w1080h13167/20240620/c7e3-17b043670781434f0ce94eb924ab6ef6.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_5b7eddd4b08677c6689e",
+    "paper": "suzhou",
+    "resource_qno": "38",
+    "dataset_qno": "14",
+    "answer": [
+      "B"
+    ],
+    "original_exam_locator": {
+      "title": "2024年苏州市初中学业水平考试化学试卷",
+      "url": "https://finance.sina.com.cn/stock/stockzmt/2024-06-20/doc-inazkcpi3174775.shtml",
+      "question_number": "14",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        2
+      ],
+      "pages": [
+        2
+      ],
+      "page_number_basis": "苏州市教育考试院水印卷面页脚第2页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/suzhou-paper-02.png",
+          "sha256": "81b64b9a824a7e9cc01ed5b1444bd5f56d3844b4d44a84b1b85a65a3315ec78c",
+          "page": 2,
+          "asset_url": "https://n.sinaimg.cn/spider20240620/647/w1080h13167/20240620/c7e3-17b043670781434f0ce94eb924ab6ef6.jpg"
+        }
+      ]
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_35aa2435d3d2c2380538",
+    "paper": "suzhou",
+    "resource_qno": "1",
+    "dataset_qno": "3",
+    "answer": [
+      "C"
+    ],
+    "original_exam_locator": {
+      "title": "2024年苏州市初中学业水平考试化学试卷",
+      "url": "https://finance.sina.com.cn/stock/stockzmt/2024-06-20/doc-inazkcpi3174775.shtml",
+      "question_number": "3",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        1
+      ],
+      "pages": [
+        1
+      ],
+      "page_number_basis": "苏州市教育考试院水印卷面页脚第1页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/suzhou-paper-01.png",
+          "sha256": "7cecb4e745b0e81e1c09217518177d7c563e17f55e5ab9873a35f3a89a45c7e5",
+          "page": 1,
+          "asset_url": "https://n.sinaimg.cn/spider20240620/647/w1080h13167/20240620/c7e3-17b043670781434f0ce94eb924ab6ef6.jpg"
+        }
+      ],
+      "version_comparison_note": "原卷第3题含四幅粒子图，水排在A。题库专题汇编为文字选项，水排在C，当前金标C对应同一个正确选项。保留汇编版并标注版本差异。",
+      "dataset_alignment_status": "variant_needs_review"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_1f8bcd2a17f24ebe1db9",
+    "paper": "suzhou",
+    "resource_qno": "25",
+    "dataset_qno": "4",
+    "answer": [
+      "D"
+    ],
+    "original_exam_locator": {
+      "title": "2024年苏州市初中学业水平考试化学试卷",
+      "url": "https://finance.sina.com.cn/stock/stockzmt/2024-06-20/doc-inazkcpi3174775.shtml",
+      "question_number": "4",
+      "evidence_kind": "matching_question_in_online_exam_transcription",
+      "page_verification": "verified_printed_page",
+      "date": "2026-11-30",
+      "include_in_model_input": false,
+      "printed_pages": [
+        1
+      ],
+      "pages": [
+        1
+      ],
+      "page_number_basis": "苏州市教育考试院水印卷面页脚第1页",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_original_pages_20261130/suzhou-paper-01.png",
+          "sha256": "7cecb4e745b0e81e1c09217518177d7c563e17f55e5ab9873a35f3a89a45c7e5",
+          "page": 1,
+          "asset_url": "https://n.sinaimg.cn/spider20240620/647/w1080h13167/20240620/c7e3-17b043670781434f0ce94eb924ab6ef6.jpg"
+        }
+      ]
+    }
+  }
+]

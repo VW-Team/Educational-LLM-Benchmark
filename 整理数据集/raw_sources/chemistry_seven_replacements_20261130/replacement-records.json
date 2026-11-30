@@ -1,0 +1,497 @@
+[
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_0b7852d141247ebe1053",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_5b7ae3e8886319ec9184",
+    "topic": "纯净物与混合物",
+    "original_document": {
+      "status": "located",
+      "kind": "public_exam_pdf_page",
+      "question_number": "4",
+      "page_number_basis": "source_pdf_page",
+      "pages": [
+        1
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/nanning-01.png",
+          "sha256": "a606d154bb251d53e6978d0da150256b4f7ba3bfb7016e4070747da6c5e95133",
+          "page": 1
+        }
+      ],
+      "source_url": "https://cdn.att.tthaoke.com/testpaper/release/c/c4a03f67b23e910904c366b9a2769784/广西南宁市2015年中考化学真题试题（含答案）.pdf",
+      "include_in_model_input": false,
+      "subject_section_pages": [
+        1
+      ],
+      "document_path": "raw_sources/chemistry_seven_replacements_20261130/nanning.pdf",
+      "document_sha256": "762a8ca8d0e933fc3ee8e52239a13b8cc018ec0d1a5f6368917b48ebf4b7d030"
+    },
+    "answer": "D",
+    "solution_source": "https://cdn.att.tthaoke.com/testpaper/release/c/c4a03f67b23e910904c366b9a2769784/广西南宁市2015年中考化学真题试题（含答案）.pdf",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_0b7852d141247ebe1053",
+        "stem": "（2024·江苏常州·中考真题）下列物质属于纯净物的是",
+        "choices": {
+          "A": "海水",
+          "B": "食醋",
+          "C": "干冰",
+          "D": "碘酒"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 1.0,
+        "option_score": 0.4
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_7f350cfc9f96c8bc7655",
+        "stem": "下列物质属于纯净物的是",
+        "choices": {
+          "A": "液氢",
+          "B": "汽水",
+          "C": "糖水",
+          "D": "碘酒"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 1.0,
+        "option_score": 0.24
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_523918c9df7fd9b9ec1f",
+        "stem": "下列属于纯净物的是",
+        "choices": {
+          "A": "矿泉水",
+          "B": "液态氮",
+          "C": "加碘盐",
+          "D": "不锈钢"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.9,
+        "option_score": 0.276
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_767eebb67c8543410199",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_fd22d9beb3febad32b01",
+    "topic": "化学科学史与科学家贡献",
+    "original_document": {
+      "status": "located",
+      "kind": "printed_exam_page_copy",
+      "question_number": "3",
+      "page_number_basis": "printed_exam_footer",
+      "pages": [
+        1
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/henan-original-01.png",
+          "sha256": "eb9d7fc76fec2eee4819ac8af1c7ea2f07d79f62eeb4c0d0ae0ebc89d52b16aa",
+          "page": 1
+        }
+      ],
+      "source_url": "https://zy.21cnjy.com/20669525",
+      "include_in_model_input": false
+    },
+    "answer": "A",
+    "solution_source": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-henan-e3b39950cf-paper/",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_f7d85297d4f11948d8b1",
+        "stem": "稀土是重要战略资源，有“工业的维生素”的美誉。研发稀土分离技术，打破发达国家垄断地位的中国科学家是（ ）",
+        "choices": {
+          "A": "徐光宪",
+          "B": "张青莲",
+          "C": "闵恩泽",
+          "D": "侯德榜"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.16,
+        "option_score": 0.8
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_c2bdd5d4caae26bb7726",
+        "stem": "稀土元素是储量较少的一类金属元素，有“工业的维生素”的美誉，为我国稀土分离技术作出巨大贡献的科学家是",
+        "choices": {
+          "A": "徐寿",
+          "B": "张青莲",
+          "C": "屠呦呦",
+          "D": "徐光宪"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.156,
+        "option_score": 0.621
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f06b7066abff98daeb4a",
+        "stem": "被誉为“中国催化剂之父”的化学家是（ ）",
+        "choices": {
+          "A": "屠呦呦",
+          "B": "张青莲",
+          "C": "闵恩泽",
+          "D": "徐光宪"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.174,
+        "option_score": 0.6
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_699ab8667e68f069f35f",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_4d0e535f3baedc10c385",
+    "topic": "酸碱性与石蕊指示剂",
+    "original_document": {
+      "status": "located",
+      "kind": "printed_exam_page_copy",
+      "question_number": "8",
+      "page_number_basis": "printed_exam_footer",
+      "pages": [
+        2
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/chongqing-original-02.png",
+          "sha256": "c7727e35f90249f34f71cc25c71ecc25883a11c623e9e9707767c5a139fdb306",
+          "page": 2
+        }
+      ],
+      "source_url": "https://www.zizzs.com/gk/chongqingxingaokao/166260_7.html",
+      "include_in_model_input": false
+    },
+    "answer": "C",
+    "solution_source": "https://jx.panqjy.cn/doc-16866780.html",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_dba652e4cc73a2bcc996",
+        "stem": "下列关于溶液的说法正确的是（ ）",
+        "choices": {
+          "A": "溶液的溶剂一定是水",
+          "B": "长期放置不会分层的液体一定是溶液",
+          "C": "溶液是均一的、稳定的混合物",
+          "D": "海水晒盐得到粗盐后的母液是氯化钠不饱和溶液"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.611,
+        "option_score": 0.186
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_bde7d997827816c3c08e",
+        "stem": "（2025·山东威海·中考真题）下列关于溶液的说法不正确的是",
+        "choices": {
+          "A": "溶液是一种均一、稳定的混合物",
+          "B": "可以用溶解度判断某种物质在某种溶剂中的溶解能力",
+          "C": "不饱和溶液变成饱和溶液后，溶质质量分数一定变大",
+          "D": "两种溶质质量分数不同的食盐水会有不同的性质，从而有不同的应用"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.649,
+        "option_score": 0.127
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_afc4f95947b441bd961e",
+        "stem": "下列关于溶液的说法正确的是（ ）",
+        "choices": {
+          "A": "饱和溶液升高温度一定变为不饱和溶液",
+          "B": "均一、稳定的液体一定是溶液",
+          "C": "硝酸铵溶于水使溶液的温度降低",
+          "D": "只有固体和液体可以作为溶质"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.611,
+        "option_score": 0.157
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_7854d04698c5cf74eeb1",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_d2048c020a707d0c1c41",
+    "topic": "氮肥与复合肥分类",
+    "original_document": {
+      "status": "located",
+      "kind": "printed_exam_page_copy",
+      "question_number": "5",
+      "page_number_basis": "printed_exam_footer",
+      "pages": [
+        1
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/chongqing-original-01.png",
+          "sha256": "97a308dd1c1b5b5cbf99fbd035943aab31795e1765335825ea63ceff74b05a9e",
+          "page": 1
+        }
+      ],
+      "source_url": "https://www.zizzs.com/gk/chongqingxingaokao/166260_7.html",
+      "include_in_model_input": false
+    },
+    "answer": "B",
+    "solution_source": "https://jx.panqjy.cn/doc-16866780.html",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_ac0830521920a64c9fd0",
+        "stem": "〔2025·湖南湘潭市·中考真题〕“庄稼一枝花,全靠肥当家”,以下化肥属于含钾复合肥的是（ ）",
+        "choices": {
+          "A": "CO (NH2) 2",
+          "B": "KNO3",
+          "C": "KCI",
+          "D": "Ca3 (PO4) 2"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.203,
+        "option_score": 0.667
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_4a638170dfb1fb54a145",
+        "stem": "(2025·湖南衡阳市·中考真题）化肥对提高农作物的产量具有重要作用。以下不属于复合肥料的是（ ）",
+        "choices": {
+          "A": "(NH4)2HPO4",
+          "B": "KH2PO4",
+          "C": "KNO3",
+          "D": "NH4NO3"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.314,
+        "option_score": 0.49
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f3041571bd3c6b7f2a4b",
+        "stem": "【2024辽宁营口】下列物质中氯元素的化合价最低的是（ ）",
+        "choices": {
+          "A": "NaClO3",
+          "B": "Cl2",
+          "C": "NaCl",
+          "D": "HClO"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.213,
+        "option_score": 0.429
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_d0c7142ed9863689bb60",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_f045e297b4120b822445",
+    "topic": "合金的分类与性质",
+    "original_document": {
+      "status": "located",
+      "kind": "printed_exam_page_copy",
+      "question_number": "32",
+      "page_number_basis": "printed_exam_footer",
+      "pages": [
+        10
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/hubei-02.jpg",
+          "sha256": "e59caef846d41b5da20a65cf7506540b3ce1dea057156bfbb71ffc03b2fd31bf",
+          "page": 10
+        }
+      ],
+      "source_url": "https://www.wh111.com/lihuasheng/xitidaan/zhongkaolizongzhenti/2024-06-25/72780.html",
+      "include_in_model_input": false,
+      "subject_section_pages": [
+        2
+      ]
+    },
+    "answer": "A",
+    "solution_source": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-hubei-b16bc93c23-paper/",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_0b72b231183cc8d0e77b",
+        "stem": "《神农本草经》中有石胆“能化铁为铜”的记载。石胆的主要成分是，溶于水得到硫酸铜溶液。下列说法不正确的是（ ）",
+        "choices": {
+          "A": "石胆溶于水，溶液呈蓝色",
+          "B": "石胆化铁为铜发生了置换反应",
+          "C": "石胆也能化锌为铜",
+          "D": "铁、铜都能与稀盐酸反应产生氢气"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.333,
+        "option_score": 0.278
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_d0c7142ed9863689bb60",
+        "stem": "（2024·江苏常州·中考真题）高层建筑建造时常使用铝合金材料。下列说法正确的是",
+        "choices": {
+          "A": "铝合金材料属于复合材料",
+          "B": "铝土矿是主要含铝矿物之一",
+          "C": "铝合金的硬度小于单质铝",
+          "D": "铝材致密氧化膜要及时除去"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.317,
+        "option_score": 0.225
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_41a8b5b48207f72ac4ac",
+        "stem": "（2024·湖南）下列有关物质的性质或用途说法正确的是",
+        "choices": {
+          "A": "生石灰不能与水反应",
+          "B": "浓硫酸有挥发性",
+          "C": "催化剂不能加快化学反应速率",
+          "D": "熟石灰可用来改良酸性土壤"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.345,
+        "option_score": 0.187
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_eff044203988235eca02",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_bb7f672bc86dfe9cf58d",
+    "topic": "酸性溶液中物质共存",
+    "original_document": {
+      "status": "located",
+      "kind": "public_exam_pdf_page",
+      "question_number": "10",
+      "page_number_basis": "source_pdf_page",
+      "pages": [
+        2
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/xiangyang-02.png",
+          "sha256": "68a9f0b9d7c8e2053aa9f38fea21645a597f718881ed0ccbdf97e3b5fb4d8a69",
+          "page": 2
+        }
+      ],
+      "source_url": "https://cdn.att.tthaoke.com/testpaper/release/9/9fd2f105c77f972e23f0a64f2a2cbb08/2023年湖北省襄阳市中考化学真题（原卷版）.pdf",
+      "include_in_model_input": false,
+      "document_path": "raw_sources/chemistry_seven_replacements_20261130/xiangyang.pdf",
+      "document_sha256": "8fdf6e327d7a0e7b543adbdd6504869def6609c41b8b827329c78f0537b07485"
+    },
+    "answer": "C",
+    "solution_source": "https://www.yeyulingfeng.com/wendang/91221044.html",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_34a8f16e52c242f0ae52",
+        "stem": "（2024四川达州，6）下列各组离子，可以在水中大量共存且溶液为无色的是",
+        "choices": {
+          "A": "K+、Na+、SO42－、Cl－",
+          "B": "H+、Fe2+、CO32－、NO3－",
+          "C": "H+、Ca2+、OH－、Cl－",
+          "D": "Ba2+、Cu2+、SO42－、NO3－"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.604,
+        "option_score": 0.322
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_eff044203988235eca02",
+        "stem": "（2024山东滨州，13）下列各组离子在pH = 12的溶液中能大量共存的是",
+        "choices": {
+          "A": "H+、SO42－、Ba2+、Cl－",
+          "B": "Ag+、NO3－、Mg2+、Na+",
+          "C": "Ca2+、SO42－、NH4+、CO32－",
+          "D": "Na+、K+、NO3－、Cl－"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.717,
+        "option_score": 0.202
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f3041571bd3c6b7f2a4b",
+        "stem": "【2024辽宁营口】下列物质中氯元素的化合价最低的是（ ）",
+        "choices": {
+          "A": "NaClO3",
+          "B": "Cl2",
+          "C": "NaCl",
+          "D": "HClO"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.259,
+        "option_score": 0.436
+      }
+    ]
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_93dd477f5f26e0b6528a",
+    "new_id": "chemistry:EXPLAINED_REPLACEMENT_9235341b9a50086e8c16",
+    "topic": "反应现象与混合溶液成分推断",
+    "original_document": {
+      "status": "located",
+      "kind": "public_exam_pdf_page",
+      "question_number": "12",
+      "page_number_basis": "source_pdf_page",
+      "pages": [
+        2
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_seven_replacements_20261130/xiangyang-02.png",
+          "sha256": "68a9f0b9d7c8e2053aa9f38fea21645a597f718881ed0ccbdf97e3b5fb4d8a69",
+          "page": 2
+        }
+      ],
+      "source_url": "https://cdn.att.tthaoke.com/testpaper/release/9/9fd2f105c77f972e23f0a64f2a2cbb08/2023年湖北省襄阳市中考化学真题（原卷版）.pdf",
+      "include_in_model_input": false,
+      "document_path": "raw_sources/chemistry_seven_replacements_20261130/xiangyang.pdf",
+      "document_sha256": "8fdf6e327d7a0e7b543adbdd6504869def6609c41b8b827329c78f0537b07485"
+    },
+    "answer": "C",
+    "solution_source": "https://www.yeyulingfeng.com/wendang/389580.html",
+    "nearest": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_e62a116fd24936a4a9ac",
+        "stem": "20℃时，把36克氯化钠放入64克水中，使其充分溶解（20℃时氯化钠的溶解度为36克）。对所得溶液的有关说法错误的是（　　）",
+        "choices": {
+          "A": "该溶液是饱和溶液",
+          "B": "溶液中Na+和Cl﹣个数一定相等",
+          "C": "溶液质量为100克",
+          "D": "溶质与溶剂质量比为9：25"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.263,
+        "option_score": 0.284
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_27e4a7ec6a4776469ff5",
+        "stem": "（2023·辽宁锦州·中考真题）向AgNO3和Cu（NO3）2的混合溶液中加入一定量铁粉，充分反应后，过滤。下列说法正确的是",
+        "choices": {
+          "A": "若滤渣中没有Cu。滤液中一定含有AgNO3",
+          "B": "若滤渣中有Cu，滤液中一定没有AgNO3和Cu（NO3）2",
+          "C": "若滤渣中没有Fe，滤液中一定含有Fe（NO3）2，可能含有AgNO3和Cu（NO3）2",
+          "D": "若滤渣中有Fe，滤液中一定没有Cu（NO3）2和Fe（NO3）2"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.329,
+        "option_score": 0.216
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_181fa10ea4407ca146fe",
+        "stem": "（2023·山东青岛·中考真题）向含有硝酸银和硝酸铜的废液中加入—定质量的锌粉，充分反应后过滤，将滤渣洗涤、干燥、称量，所得滤渣的质量与加入锌粉的质量相等。下列说法不正确的是",
+        "choices": {
+          "A": "滤液可能呈蓝色",
+          "B": "滤渣中至少含有两种物质",
+          "C": "向滤渣中滴加稀盐酸，一定没有气泡产生",
+          "D": "向滤液中滴加稀盐酸，一定没有白色沉淀生成"
+        },
+        "all_options_match": false,
+        "exact": false,
+        "stem_score": 0.405,
+        "option_score": 0.14
+      }
+    ]
+  }
+]

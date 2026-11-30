@@ -1,0 +1,35 @@
+{
+  "old_id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+  "new_id": "chemistry:EXPLAINED_REPLACEMENT_250f9a8e8d2876c5365d",
+  "source_url": "https://www.yeyulingfeng.com/wendang/323008.html",
+  "question_number": "7",
+  "answer": "B",
+  "original_document": {
+    "status": "located",
+    "kind": "public_original_paper_solution_copy",
+    "source_url": "https://www.yeyulingfeng.com/wendang/323008.html",
+    "question_number": "7",
+    "pages": [
+      4
+    ],
+    "page_files": [
+      {
+        "path": "raw_sources/chemistry_final_solution_replacement/page04.png",
+        "sha256": "b04ea056ffbf0d0c688ef646c4ae5c667e66fe9cabd20ae3458eac45a6872abf"
+      }
+    ],
+    "title_page": {
+      "path": "raw_sources/chemistry_final_solution_replacement/page01.png",
+      "sha256": "cefb655212fd01bed84ffc5b6f2f60d7f0911f78247c4de8b0fe330a6029512f"
+    },
+    "all_four_options_visible": true,
+    "solution_visible": true,
+    "include_in_model_input": false,
+    "official_authentication": false
+  },
+  "compared_other_chemistry_questions": 999,
+  "exact_duplicates": 0,
+  "option_order_duplicates": 0,
+  "semantic_nearest_review": "nearest3_inspected_distinct_options_and_experimental_tasks",
+  "question_image": "assets/chemistry_250f9a8e8d2876c5365d_question.png"
+}

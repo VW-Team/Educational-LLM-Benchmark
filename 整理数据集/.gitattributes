@@ -1,0 +1,2 @@
+# Preserve the byte hashes recorded in manifest.json.
+* -text -filter -ident

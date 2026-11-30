@@ -1,0 +1,751 @@
+[
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_ebc9715f6983b4290423",
+    "new_id": "chemistry:CHEM-FORMULA-REPLACEMENT-f0dc1a0f045884f8d3",
+    "focus": "由燃烧产物反推元素质量及物质组成",
+    "reference": {
+      "status": "located",
+      "kind": "public_exam_and_solution_reprints",
+      "title": "2023年四川省乐山市中考化学",
+      "question_number": "14",
+      "source_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-sichuan-88c683fc6e-paper/",
+      "question_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-sichuan-88c683fc6e-paper/#online-paper",
+      "solution_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-sichuan-88c683fc6e-paper/#answers",
+      "document_path": "raw_sources/chemistry_formula_replacements_20261130/leshan23-exam.docx",
+      "solution_document_path": "raw_sources/chemistry_formula_replacements_20261130/leshan23-solution.docx",
+      "document_sha256": "a2c9125ab807863f6210c0261c86dc59284453d5e7b00fd6f2f21b85ecaa1693",
+      "solution_document_sha256": "6afd3829e147f76ff28ab84e8b2330d9af4bceab9f96610c2719e485adda053c",
+      "question_pages": [
+        4
+      ],
+      "solution_pages": [
+        7,
+        8
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/leshan23-exam-p04.png",
+          "sha256": "2cda3699d64c3a017a21e3a96333b1d0e238f62da62a2176eb105a6de2498c0d",
+          "edition": "exam",
+          "page": 4
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/leshan23-solution-p07.png",
+          "sha256": "346225d7fcdcfb528681bdfa5c441c1cb1446d577c088e8da505283bb394bd60",
+          "edition": "solution",
+          "page": 7
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/leshan23-solution-p08.png",
+          "sha256": "a0d4b9dde66d8ecd752ea4835491114f70f30f0927f928bf0cd2f44038fddd41",
+          "edition": "solution",
+          "page": 8
+        }
+      ],
+      "source_exam_download_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-sichuan-88c683fc6e-paper/2023_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%9B%9B%E5%B7%9D%E7%9C%81%E4%B9%90%E5%B1%B1%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "source_solution_download_url": "https://kaosj.com/papers/2023/07/2023-zhongkao-paper-sichuan-88c683fc6e-paper/2023_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%9B%9B%E5%B7%9D%E7%9C%81%E4%B9%90%E5%B1%B1%E5%B8%82_%E8%A7%A3%E6%9E%90%E7%89%88%5Bkaosj.com%5D.docx",
+      "page_number_basis": "所附公开 DOCX 导出 PDF 的文件页码，第 1 页起算",
+      "source_answer": "C",
+      "formula_page_verified": true,
+      "include_in_model_input": false
+    },
+    "old_difficulty": "L2",
+    "new_difficulty": "L2",
+    "answer": "C",
+    "submission_status": "adopted",
+    "nearest_before_replacement": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_ebc9715f6983b4290423",
+        "stem": 0.5556,
+        "options": 0.1102,
+        "score": 0.3552,
+        "same_options": false,
+        "flagged": false,
+        "source": "〖同步解读〗1.3 化学反应中物质的质量关系 -2025-2026学年浙教版八年级下册科学（含解析）_21世纪教育网-二一教育 ｜ 题号 26"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_07af93976340b9c0728f",
+        "stem": 0.3265,
+        "options": 0.1236,
+        "score": 0.2352,
+        "same_options": false,
+        "flagged": false,
+        "source": "人教版九年级化学上册第四单元课题2水的组成知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 4"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e2cba0560daaf9dc8495",
+        "stem": 0.2824,
+        "options": 0.1765,
+        "score": 0.2347,
+        "same_options": false,
+        "flagged": false,
+        "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 53"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_973b3e446710ff122c8a",
+        "stem": 0.2162,
+        "options": 0.2293,
+        "score": 0.2221,
+        "same_options": false,
+        "flagged": false,
+        "source": "第一章 第一节 物质的分类及转化 讲义（原卷版+解析版）暑假初升高人教版化学必修一_21世纪教育网-二一教育 ｜ 题号 13"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_740fce55210bb2ff12cb",
+        "stem": 0.2772,
+        "options": 0.1387,
+        "score": 0.2149,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024·黑龙江齐齐哈尔·中考真题） 收录于《2025年中考九年级化学一轮专题复习重难点突破03 金属与盐溶液反应后滤液、滤渣分析（解析版）_21世纪教育网-二一教育》 ｜ 汇编题号 4"
+      }
+    ],
+    "dedup": {
+      "original_pool_compared": 1000,
+      "final_other_items_compared": 999,
+      "duplicate_hits": [],
+      "nearest_final": [
+        {
+          "id": "chemistry:CHEM-FORMULA-REPLACEMENT-f2fe97cb7bf27064c6",
+          "stem": 0.2292,
+          "options": 0.3459,
+          "score": 0.2817,
+          "same_options": false,
+          "flagged": false,
+          "source": "2024年北京市中考化学 ｜ 第20题"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_07af93976340b9c0728f",
+          "stem": 0.3265,
+          "options": 0.1236,
+          "score": 0.2352,
+          "same_options": false,
+          "flagged": false,
+          "source": "人教版九年级化学上册第四单元课题2水的组成知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 4"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_973b3e446710ff122c8a",
+          "stem": 0.2162,
+          "options": 0.2293,
+          "score": 0.2221,
+          "same_options": false,
+          "flagged": false,
+          "source": "第一章 第一节 物质的分类及转化 讲义（原卷版+解析版）暑假初升高人教版化学必修一_21世纪教育网-二一教育 ｜ 题号 13"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_740fce55210bb2ff12cb",
+          "stem": 0.2772,
+          "options": 0.1387,
+          "score": 0.2149,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024·黑龙江齐齐哈尔·中考真题） 收录于《2025年中考九年级化学一轮专题复习重难点突破03 金属与盐溶液反应后滤液、滤渣分析（解析版）_21世纪教育网-二一教育》 ｜ 汇编题号 4"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_4682c76d6bb97b55d10a",
+          "stem": 0.2368,
+          "options": 0.1733,
+          "score": 0.2083,
+          "same_options": false,
+          "flagged": false,
+          "source": "第六单元课题2二氧化碳制取的研究 九年级化学上册同步讲练（含解析）_21世纪教育网-二一教育 ｜ 题号 18"
+        }
+      ]
+    }
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_65048f02e46fbb548c06",
+    "new_id": "chemistry:CHEM-FORMULA-REPLACEMENT-aa6fe04408896fef75",
+    "focus": "判断方程式中的配平、反应产物和反应条件",
+    "reference": {
+      "status": "located",
+      "kind": "public_exam_and_solution_reprints",
+      "title": "2024年黑龙江省大庆市中考化学",
+      "question_number": "6",
+      "source_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-07d26acb05-paper/",
+      "question_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-07d26acb05-paper/#online-paper",
+      "solution_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-07d26acb05-paper/#answers",
+      "document_path": "raw_sources/chemistry_formula_replacements_20261130/daqing24-exam.docx",
+      "solution_document_path": "raw_sources/chemistry_formula_replacements_20261130/daqing24-solution.docx",
+      "document_sha256": "1949e567ceb03bfeebcba593e85978cf26f56a8a9a345fdcee3d69f6ba043c66",
+      "solution_document_sha256": "801a50b004ee0d823618632453470d538108d0bdc9cc0a15a76917aee6144a84",
+      "question_pages": [
+        2
+      ],
+      "solution_pages": [
+        4
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/daqing24-exam-p02.png",
+          "sha256": "9a8a86a7abdae156382087d5f8b5bbcdbd47644ad8196f20f1d7cd38cfbfef49",
+          "edition": "exam",
+          "page": 2
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/daqing24-solution-p04.png",
+          "sha256": "ae5e84c8dc3e0c9d44f33d6aafc06fc8bf66a4b086820056859ee23cae85625e",
+          "edition": "solution",
+          "page": 4
+        }
+      ],
+      "source_exam_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-07d26acb05-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%BA%86%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "source_solution_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-heilongjiang-07d26acb05-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E9%BB%91%E9%BE%99%E6%B1%9F%E7%9C%81%E5%A4%A7%E5%BA%86%E5%B8%82_%E8%A7%A3%E6%9E%90%E7%89%88%5Bkaosj.com%5D.docx",
+      "page_number_basis": "所附公开 DOCX 导出 PDF 的文件页码，第 1 页起算",
+      "source_answer": "D",
+      "formula_page_verified": true,
+      "include_in_model_input": false
+    },
+    "old_difficulty": "L2",
+    "new_difficulty": "L2",
+    "answer": "D",
+    "submission_status": "adopted",
+    "nearest_before_replacement": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_65048f02e46fbb548c06",
+        "stem": 0.8966,
+        "options": 0.1702,
+        "score": 0.5697,
+        "same_options": false,
+        "flagged": false,
+        "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 35"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f84535244eab3dbeb75c",
+        "stem": 0.7586,
+        "options": 0.1653,
+        "score": 0.4916,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 13"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_489056685cc28eccb5d1",
+        "stem": 0.6923,
+        "options": 0.101,
+        "score": 0.4262,
+        "same_options": false,
+        "flagged": false,
+        "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 51"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_208c5aec4122b5804d16",
+        "stem": 0.6087,
+        "options": 0.1026,
+        "score": 0.3809,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2023·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 10"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_72a33f696a6d90be3175",
+        "stem": 0.64,
+        "options": 0.0637,
+        "score": 0.3807,
+        "same_options": false,
+        "flagged": false,
+        "source": "人教版九年级化学上册第四单元课题3物质组成的表示知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 6"
+      }
+    ],
+    "dedup": {
+      "original_pool_compared": 1000,
+      "final_other_items_compared": 999,
+      "duplicate_hits": [],
+      "nearest_final": [
+        {
+          "id": "chemistry:EXPLAINED_POOL_f84535244eab3dbeb75c",
+          "stem": 0.7586,
+          "options": 0.1653,
+          "score": 0.4916,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 13"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_489056685cc28eccb5d1",
+          "stem": 0.6923,
+          "options": 0.101,
+          "score": 0.4262,
+          "same_options": false,
+          "flagged": false,
+          "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 51"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_208c5aec4122b5804d16",
+          "stem": 0.6087,
+          "options": 0.1026,
+          "score": 0.3809,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2023·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 10"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_72a33f696a6d90be3175",
+          "stem": 0.64,
+          "options": 0.0637,
+          "score": 0.3807,
+          "same_options": false,
+          "flagged": false,
+          "source": "人教版九年级化学上册第四单元课题3物质组成的表示知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 6"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_38b5a66ef43aad26348e",
+          "stem": 0.4444,
+          "options": 0.2829,
+          "score": 0.3718,
+          "same_options": false,
+          "flagged": false,
+          "source": "〖新课标新思维〗2026中考化学一轮复习学案〖专题01 物质的变化和性质〗（学生版+解析版）_21世纪教育网-二一教育 ｜ 题号 9"
+        }
+      ]
+    }
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_e2cba0560daaf9dc8495",
+    "new_id": "chemistry:CHEM-FORMULA-REPLACEMENT-f2fe97cb7bf27064c6",
+    "focus": "根据配平方程式求反应物质量比",
+    "reference": {
+      "status": "located",
+      "kind": "public_exam_and_solution_reprints",
+      "title": "2024年北京市中考化学",
+      "question_number": "20",
+      "source_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-beijing-829be4e90f-paper/",
+      "question_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-beijing-829be4e90f-paper/#online-paper",
+      "solution_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-beijing-829be4e90f-paper/#answers",
+      "document_path": "raw_sources/chemistry_formula_replacements_20261130/beijing24-exam.docx",
+      "solution_document_path": "raw_sources/chemistry_formula_replacements_20261130/beijing24-solution.docx",
+      "document_sha256": "d327f62f10485286fb0569641e30f0940123037540d29b9cde5e3f4225942367",
+      "solution_document_sha256": "cc4727104dee0e4003bad1eb6eadea4a0685b435ec0d6276aefcc4102b0f2345",
+      "question_pages": [
+        3
+      ],
+      "solution_pages": [
+        8
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/beijing24-exam-p03.png",
+          "sha256": "cf9bbe199a980508f223472d7a4ec7fe7f20cbf437bd84b4d5a13fb6a9c92af1",
+          "edition": "exam",
+          "page": 3
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/beijing24-solution-p08.png",
+          "sha256": "4ed9aca24f12b08e6497d9d1e910309fd6e90fe18830a4ec0f76da77a06b14f1",
+          "edition": "solution",
+          "page": 8
+        }
+      ],
+      "source_exam_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-beijing-829be4e90f-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%8C%97%E4%BA%AC%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "source_solution_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-beijing-829be4e90f-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%8C%97%E4%BA%AC%E5%B8%82_%E8%A7%A3%E6%9E%90%E7%89%88%5Bkaosj.com%5D.docx",
+      "page_number_basis": "所附公开 DOCX 导出 PDF 的文件页码，第 1 页起算",
+      "source_answer": "C",
+      "formula_page_verified": true,
+      "include_in_model_input": false
+    },
+    "old_difficulty": "L3",
+    "new_difficulty": "L2",
+    "answer": "C",
+    "submission_status": "adopted",
+    "nearest_before_replacement": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_8a4f00a1aa721f25ab9a",
+        "stem": 0.5063,
+        "options": 0.2243,
+        "score": 0.3794,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 4"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_7964ed9efb2466419bcb",
+        "stem": 0.3,
+        "options": 0.3248,
+        "score": 0.3112,
+        "same_options": false,
+        "flagged": false,
+        "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 52"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_0abe8e25103383a12676",
+        "stem": 0.3488,
+        "options": 0.2243,
+        "score": 0.2928,
+        "same_options": false,
+        "flagged": false,
+        "source": "实验活动6 酸、碱的化学性质 课时作业 (含解析)_21世纪教育网-二一教育 ｜ 题号 9"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_ae96cf5c3ec6bc858b3e",
+        "stem": 0.3226,
+        "options": 0.2564,
+        "score": 0.2928,
+        "same_options": false,
+        "flagged": false,
+        "source": "第02单元我们周围的空气单元测试卷（B卷提升篇）（解析版）_1、初中学习资料_4-5、化学_4-5-5、初三化学上册_人教化学九年级上单元试卷（040份）_单元试卷第3套下载 - 夜雨聆风学习网 ｜ 题号 19"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_1ce461b604af366371da",
+        "stem": 0.3333,
+        "options": 0.2419,
+        "score": 0.2922,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024秋 桥西区期中） 收录于《专题05 制取氧气（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 41"
+      }
+    ],
+    "dedup": {
+      "original_pool_compared": 1000,
+      "final_other_items_compared": 999,
+      "duplicate_hits": [],
+      "nearest_final": [
+        {
+          "id": "chemistry:EXPLAINED_POOL_8a4f00a1aa721f25ab9a",
+          "stem": 0.5063,
+          "options": 0.2243,
+          "score": 0.3794,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024·江苏镇江·中考真题） 收录于《备战2025年中考化学 (江苏专用)专题07常见的盐(原卷版+解析版)_21世纪教育网-二一教育》 ｜ 汇编题号 4"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_7964ed9efb2466419bcb",
+          "stem": 0.3,
+          "options": 0.3248,
+          "score": 0.3112,
+          "same_options": false,
+          "flagged": false,
+          "source": "第五单元 化学反应的定量关系 单元讲义（原卷版+解析版）--人教版（2024）化学九年级上册_21世纪教育网-二一教育 ｜ 题号 52"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_0abe8e25103383a12676",
+          "stem": 0.3488,
+          "options": 0.2243,
+          "score": 0.2928,
+          "same_options": false,
+          "flagged": false,
+          "source": "实验活动6 酸、碱的化学性质 课时作业 (含解析)_21世纪教育网-二一教育 ｜ 题号 9"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_ae96cf5c3ec6bc858b3e",
+          "stem": 0.3226,
+          "options": 0.2564,
+          "score": 0.2928,
+          "same_options": false,
+          "flagged": false,
+          "source": "第02单元我们周围的空气单元测试卷（B卷提升篇）（解析版）_1、初中学习资料_4-5、化学_4-5-5、初三化学上册_人教化学九年级上单元试卷（040份）_单元试卷第3套下载 - 夜雨聆风学习网 ｜ 题号 19"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_1ce461b604af366371da",
+          "stem": 0.3333,
+          "options": 0.2419,
+          "score": 0.2922,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024秋 桥西区期中） 收录于《专题05 制取氧气（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 41"
+        }
+      ]
+    }
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_3f7d818feea267ccf114",
+    "new_id": "chemistry:CHEM-FORMULA-REPLACEMENT-086106d39918e8c50b",
+    "focus": "按化合价代数和为零求未知元素价态",
+    "reference": {
+      "status": "located",
+      "kind": "public_exam_and_solution_reprints",
+      "title": "2025年四川省泸州市中考化学",
+      "question_number": "6",
+      "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-sichuan-luzhou-68de8b6af4-paper/",
+      "question_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-sichuan-luzhou-68de8b6af4-paper/#online-paper",
+      "solution_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-sichuan-luzhou-68de8b6af4-paper/#answers",
+      "document_path": "raw_sources/chemistry_formula_replacements_20261130/luzhou25-exam.docx",
+      "solution_document_path": "raw_sources/chemistry_formula_replacements_20261130/luzhou25-solution.docx",
+      "document_sha256": "f4daafd8cb7822c69a0a4eb80987d0a7657d2487666fc8f2e261e64a39a4e3d2",
+      "solution_document_sha256": "f4daafd8cb7822c69a0a4eb80987d0a7657d2487666fc8f2e261e64a39a4e3d2",
+      "question_pages": [
+        1
+      ],
+      "solution_pages": [
+        9
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/luzhou25-exam-p01.png",
+          "sha256": "56a02f7aca3da4376edfcc90460f829be96ac94a42584366c5914fe6bafd89d3",
+          "edition": "exam",
+          "page": 1
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/luzhou25-solution-p09.png",
+          "sha256": "cc7879fb79fa072773bd6b0f6a558c1e165e4f30fefac73741bab21f2a14a14a",
+          "edition": "solution",
+          "page": 9
+        }
+      ],
+      "source_exam_download_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-sichuan-luzhou-68de8b6af4-paper/2025_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%9B%9B%E5%B7%9D%E7%9C%81%E6%B3%B8%E5%B7%9E_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "source_solution_download_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-sichuan-luzhou-68de8b6af4-paper/2025_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%9B%9B%E5%B7%9D%E7%9C%81%E6%B3%B8%E5%B7%9E_%E8%A7%A3%E6%9E%90%E7%89%88%5Bkaosj.com%5D.docx",
+      "page_number_basis": "所附公开 DOCX 导出 PDF 的文件页码，第 1 页起算",
+      "source_answer": "A",
+      "formula_page_verified": true,
+      "include_in_model_input": false
+    },
+    "old_difficulty": "L1",
+    "new_difficulty": "L2",
+    "answer": "A",
+    "submission_status": "adopted",
+    "nearest_before_replacement": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_35d71a6b37ef3f4e1328",
+        "stem": 0.2482,
+        "options": 0.177,
+        "score": 0.2161,
+        "same_options": false,
+        "flagged": false,
+        "source": "备战2025年中考化学 (江苏专用)专题03碳和碳的氧化物(原卷版+解析版)_21世纪教育网-二一教育 ｜ 题号 12"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_29b03c1b0fbce729c4b5",
+        "stem": 0.2449,
+        "options": 0.177,
+        "score": 0.2143,
+        "same_options": false,
+        "flagged": false,
+        "source": "湖南省湘潭市 ｜ 2023年湘潭市初中学业水平考试 ｜ 题号 13"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f01a2c7ddf1c19c98151",
+        "stem": 0.1613,
+        "options": 0.2453,
+        "score": 0.1991,
+        "same_options": false,
+        "flagged": false,
+        "source": "人教版九年级化学上册第六单元课题1碳单质的多样性知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 4"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_45f48656d66267e4935a",
+        "stem": 0.2692,
+        "options": 0.1125,
+        "score": 0.1987,
+        "same_options": false,
+        "flagged": false,
+        "source": "2025年中考化学一轮复习考点研究 物质组成的表示（解析版）_21世纪教育网-二一教育 ｜ 题号 5"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_ce48558e3f97780298c8",
+        "stem": 0.2326,
+        "options": 0.1404,
+        "score": 0.1911,
+        "same_options": false,
+        "flagged": false,
+        "source": "湖南省湘潭市 ｜ 2023年湘潭市初中学业水平考试 ｜ 题号 9"
+      }
+    ],
+    "dedup": {
+      "original_pool_compared": 1000,
+      "final_other_items_compared": 999,
+      "duplicate_hits": [],
+      "nearest_final": [
+        {
+          "id": "chemistry:EXPLAINED_POOL_35d71a6b37ef3f4e1328",
+          "stem": 0.2482,
+          "options": 0.177,
+          "score": 0.2161,
+          "same_options": false,
+          "flagged": false,
+          "source": "备战2025年中考化学 (江苏专用)专题03碳和碳的氧化物(原卷版+解析版)_21世纪教育网-二一教育 ｜ 题号 12"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_29b03c1b0fbce729c4b5",
+          "stem": 0.2449,
+          "options": 0.177,
+          "score": 0.2143,
+          "same_options": false,
+          "flagged": false,
+          "source": "湖南省湘潭市 ｜ 2023年湘潭市初中学业水平考试 ｜ 题号 13"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_f01a2c7ddf1c19c98151",
+          "stem": 0.1613,
+          "options": 0.2453,
+          "score": 0.1991,
+          "same_options": false,
+          "flagged": false,
+          "source": "人教版九年级化学上册第六单元课题1碳单质的多样性知识点总结+重点知识讲解+随堂练+提升练（教师版+原卷板）_21世纪教育网-二一教育 ｜ 题号 4"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_45f48656d66267e4935a",
+          "stem": 0.2692,
+          "options": 0.1125,
+          "score": 0.1987,
+          "same_options": false,
+          "flagged": false,
+          "source": "2025年中考化学一轮复习考点研究 物质组成的表示（解析版）_21世纪教育网-二一教育 ｜ 题号 5"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_ce48558e3f97780298c8",
+          "stem": 0.2326,
+          "options": 0.1404,
+          "score": 0.1911,
+          "same_options": false,
+          "flagged": false,
+          "source": "湖南省湘潭市 ｜ 2023年湘潭市初中学业水平考试 ｜ 题号 9"
+        }
+      ]
+    }
+  },
+  {
+    "old_id": "chemistry:EXPLAINED_POOL_f3041571bd3c6b7f2a4b",
+    "new_id": "chemistry:CHEM-FORMULA-REPLACEMENT-e2a00af2708c1a5d41",
+    "focus": "比较不同化合物中非金属元素的化合价",
+    "reference": {
+      "status": "located",
+      "kind": "public_exam_and_solution_reprints",
+      "title": "2024年山东省济宁市中考化学",
+      "question_number": "4",
+      "source_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-2987ba5f35-paper/",
+      "question_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-2987ba5f35-paper/#online-paper",
+      "solution_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-2987ba5f35-paper/#answers",
+      "document_path": "raw_sources/chemistry_formula_replacements_20261130/jining24-exam.docx",
+      "solution_document_path": "raw_sources/chemistry_formula_replacements_20261130/jining24-solution.docx",
+      "document_sha256": "2ec80a82969e2db45a798a6f016e2f2d1c1ad923a6ba169509171aebda5d54a2",
+      "solution_document_sha256": "cd3fce9ffb2972188faeb0b6d06c531ebad6df69481fae39326c4cd2d42148ba",
+      "question_pages": [
+        1
+      ],
+      "solution_pages": [
+        2,
+        3
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/jining24-exam-p01.png",
+          "sha256": "477d61afe9fc72b324cafccf6914ab3085b6c173e4f8692ba1f2d072632acf3e",
+          "edition": "exam",
+          "page": 1
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/jining24-solution-p02.png",
+          "sha256": "755d7516d7d3884f6ecd7abe8fa5bea7b83a868aafd287679c5d09bfc29eb683",
+          "edition": "solution",
+          "page": 2
+        },
+        {
+          "path": "raw_sources/chemistry_formula_replacements_20261130/jining24-solution-p03.png",
+          "sha256": "7eef8301a609b5c45858dc9e1ad8ee948c38ce8128c01763ff4b318148311222",
+          "edition": "solution",
+          "page": 3
+        }
+      ],
+      "source_exam_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-2987ba5f35-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%B1%B1%E4%B8%9C%E7%9C%81%E6%B5%8E%E5%AE%81%E5%B8%82_%E5%8E%9F%E5%8D%B7%E7%89%88%5Bkaosj.com%5D.docx",
+      "source_solution_download_url": "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-shandong-2987ba5f35-paper/2024_%E4%B8%AD%E8%80%83_%E5%8C%96%E5%AD%A6_%E5%B1%B1%E4%B8%9C%E7%9C%81%E6%B5%8E%E5%AE%81%E5%B8%82_%E8%A7%A3%E6%9E%90%E7%89%88%5Bkaosj.com%5D.docx",
+      "page_number_basis": "所附公开 DOCX 导出 PDF 的文件页码，第 1 页起算",
+      "source_answer": "B",
+      "formula_page_verified": true,
+      "include_in_model_input": false
+    },
+    "old_difficulty": "L1",
+    "new_difficulty": "L2",
+    "answer": "B",
+    "submission_status": "adopted",
+    "nearest_before_replacement": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_f3041571bd3c6b7f2a4b",
+        "stem": 0.5909,
+        "options": 0.439,
+        "score": 0.5226,
+        "same_options": false,
+        "flagged": false,
+        "source": "专题10 价类图 化合价 物质分类-2025年中考化学〖高频考点〗（全国通用）（原卷版+解析版）_21世纪教育网-二一教育 ｜ 题号 1"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_f72fe22c6e77645a6ad2",
+        "stem": 0.5,
+        "options": 0.4865,
+        "score": 0.4939,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024秋 顺义区校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 5"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_359cf72100863562cff8",
+        "stem": 0.619,
+        "options": 0.3279,
+        "score": 0.488,
+        "same_options": false,
+        "flagged": false,
+        "source": "2023-2024学年浙教版八年级科学下册期末考点大串讲--专题07 化学式、化合价、化学式周边数字含义（含解析）_21世纪教育网-二一教育 ｜ 题号 9"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_6142d452f74fd7c33202",
+        "stem": 0.5333,
+        "options": 0.375,
+        "score": 0.4621,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024秋 南昌校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 25"
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_ec23b152414b9e46dcd1",
+        "stem": 0.5,
+        "options": 0.3111,
+        "score": 0.415,
+        "same_options": false,
+        "flagged": false,
+        "source": "（2024秋 咸阳校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 24"
+      }
+    ],
+    "dedup": {
+      "original_pool_compared": 1000,
+      "final_other_items_compared": 999,
+      "duplicate_hits": [],
+      "nearest_final": [
+        {
+          "id": "chemistry:EXPLAINED_POOL_f72fe22c6e77645a6ad2",
+          "stem": 0.5,
+          "options": 0.4865,
+          "score": 0.4939,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024秋 顺义区校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 5"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_359cf72100863562cff8",
+          "stem": 0.619,
+          "options": 0.3279,
+          "score": 0.488,
+          "same_options": false,
+          "flagged": false,
+          "source": "2023-2024学年浙教版八年级科学下册期末考点大串讲--专题07 化学式、化合价、化学式周边数字含义（含解析）_21世纪教育网-二一教育 ｜ 题号 9"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_6142d452f74fd7c33202",
+          "stem": 0.5333,
+          "options": 0.375,
+          "score": 0.4621,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024秋 南昌校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 25"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_ec23b152414b9e46dcd1",
+          "stem": 0.5,
+          "options": 0.3111,
+          "score": 0.415,
+          "same_options": false,
+          "flagged": false,
+          "source": "（2024秋 咸阳校级期中） 收录于《专题08 元素（word）2025-2026学年九上化学人教版2024期中复习学案知识点+习题_21世纪教育网-二一教育》 ｜ 汇编题号 24"
+        },
+        {
+          "id": "chemistry:EXPLAINED_POOL_f3b4764f9dfe20ca1c0c",
+          "stem": 0.4444,
+          "options": 0.3607,
+          "score": 0.4067,
+          "same_options": false,
+          "flagged": false,
+          "source": "(2025·黑龙江·中考真题) 收录于《〖新课标新思维〗2026中考化学一轮复习学案〖专题 11〗盐和化肥（学生版+解析版）_21世纪教育网-二一教育》 ｜ 汇编题号 3"
+        }
+      ]
+    }
+  }
+]

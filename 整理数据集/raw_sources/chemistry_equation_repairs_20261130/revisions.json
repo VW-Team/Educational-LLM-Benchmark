@@ -1,0 +1,301 @@
+[
+  {
+    "id": "chemistry:EXPLAINED_POOL_f84535244eab3dbeb75c",
+    "priority": "options_first",
+    "before": {
+      "question": "（2024·江苏镇江·中考真题）下列指定反应的化学方程式正确的是",
+      "choices": {
+        "A": "甲烷完全燃烧：CH4+O2CO2+H2O",
+        "B": "湿法炼铜：2Fe+3CuSO4═Fe2（SO4）3+3Cu",
+        "C": "小苏打治疗胃酸过多：Na2CO3+2HCl═2NaCl+CO2↑+H2O",
+        "D": "汽车尾气中CO和NO催化转化为无毒气体：2NO+2CON2+2CO2"
+      },
+      "answers": [
+        "D"
+      ],
+      "explanation": "A、甲烷完全燃烧生成二氧化碳和水，该反应的化学方程式为：，错误是：未配平，不符合题意； \n B、湿法炼铜为铁和硫酸铜反应生成硫酸亚铁和铜，该反应的化学方程式为：，错误是：生成物错误，不符合题意； \n C、小苏打是碳酸氢钠的俗称，碳酸氢钠能与胃液中的盐酸反应生成氯化钠、二氧化碳和水，故小苏打可用于治疗胃酸过多，小苏打不是碳酸钠，该反应的化学方程式为：，不符合题意； \n D、汽车尾气中CO和NO催化转化为无毒气体，根据质量守恒定律，化学反应前后，元素的种类不变，反应物中含C、N、O，生成物中也应含C、N、O，故生成的无毒气体是氮气和二氧化碳，该反应的化学方程式为：，符合题意。 \n 故选D"
+    },
+    "after": {
+      "question": "（2024·江苏镇江·中考真题）下列指定反应的化学方程式正确的是",
+      "choices": {
+        "A": "甲烷完全燃烧：CH4 + O2 —点燃→ CO2 + H2O",
+        "B": "湿法炼铜：2Fe+3CuSO4═Fe2（SO4）3+3Cu",
+        "C": "小苏打治疗胃酸过多：Na2CO3+2HCl═2NaCl+CO2↑+H2O",
+        "D": "汽车尾气中CO和NO催化转化为无毒气体：2NO + 2CO —催化剂→ N2 + 2CO2"
+      },
+      "answers": [
+        "D"
+      ],
+      "explanation": "A中甲烷燃烧式未配平，正确式为 CH4 + 2O2 —点燃→ CO2 + 2H2O。B中湿法炼铜的铁盐产物写错，正确式为 Fe + CuSO4 → FeSO4 + Cu。C把小苏打写成Na2CO3，正确式为 NaHCO3 + HCl → NaCl + CO2↑ + H2O。D中 2NO + 2CO —催化剂→ N2 + 2CO2，产物正确且原子数守恒。故选D。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/22871591",
+      "archive_file": "raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "related_references": [
+        "https://kaosj.com/papers/2024/07/2024-zhongkao-paper-jiangsu-d19352173b-paper/",
+        "https://www.yeyulingfeng.com/wendang/336026.html"
+      ],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。",
+      "choice_restoration": "按原有反应物、产物和选项设错机制恢复连接符。反应条件由同题转载或原解析核对、复原。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_65048f02e46fbb548c06",
+    "priority": "options_first",
+    "before": {
+      "question": "下列反应的化学方程式书写正确的是",
+      "choices": {
+        "A": "2H2O2H2+O2",
+        "B": "CaCO3+2HCl=CaCl2+CO2↑+H2O",
+        "C": "P+O2P2O5",
+        "D": "4Fe+3O22Fe2O3"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "A、化学方程式的书写是否正确，包括反应事实、配平、状态符号和条件等，该化学反应方程式表示水在通电条件下生成氧气和氢气，反应事实正确，但生成物氢气和氧气均为气体，而反应物水为液体，生成物中的气体应标注“↑”符号，此处未标注气体符号，书写不完整，正确化学方程式为：,此选项错误； \n B、该化学反应方程式表示碳酸钙与盐酸反应生成氯化钙、二氧化碳和水，反应事实正确，反应前后各原子的数目相等，已配平，状态符号正确，二氧化碳为气体，标注“↑”，水为液体，不标注符号，反应在常温下进行，无需写条件，使用“=”合理，此选项正确； \n C、该化学反应方程式表示磷的燃烧，磷在氧气中燃烧生成五氧化二磷，符合反应事实，但未配平，正确化学方程式为,此选项错误； \n D、该化学反应方程式表示铁的燃烧，铁在氧气中燃烧的产物是四氧化三铁，而不是氧化铁，虽然原子配平，但反应事实错误，正确化学方程式为：，此选项错误。 \n 故选B"
+    },
+    "after": {
+      "question": "下列反应的化学方程式书写正确的是",
+      "choices": {
+        "A": "2H2O —通电→ 2H2 + O2",
+        "B": "CaCO3+2HCl=CaCl2+CO2↑+H2O",
+        "C": "P + O2 —点燃→ P2O5",
+        "D": "4Fe + 3O2 —点燃→ 2Fe2O3"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "A的产物是气体，题给式未标气体符号，规范写法为 2H2O —通电→ 2H2↑ + O2↑。B的反应事实、配平和状态符号均正确，CaCO3 + 2HCl → CaCl2 + CO2↑ + H2O。C未配平，规范写法为 4P + 5O2 —点燃→ 2P2O5。D的铁燃烧产物写错，初中实验所示反应为 3Fe + 2O2 —点燃→ Fe3O4。故选B。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/23966682",
+      "archive_file": "raw_sources/chemistry_revision_audit/5300701011796ad6de490f9f.html",
+      "related_references": [
+        "https://zy.21cnjy.com/23966682",
+        "https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/f21039d7-8d9e-4fd8-9c47-d420c3017231.pkg/pdf.pdf"
+      ],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。",
+      "choice_restoration": "按原有反应物、产物和选项设错机制恢复连接符。反应条件由同题转载或原解析核对、复原。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_c7ee72b0ac12853b62a9",
+    "priority": "options_first",
+    "before": {
+      "question": "变考法（2025·四川凉山·中考真题）下列化学方程式和相应说法均正确的是",
+      "choices": {
+        "A": "S+O2SO2硫在空气中燃烧产生明亮的蓝紫色火焰",
+        "B": "3CO+Fe2O32Fe+3CO2该反应属于置换反应",
+        "C": "C+CO22CO该反应要吸收热量",
+        "D": "Fe+ZnSO4=Zn+FeSO4该反应说明Fe的金属活动性比Zn强"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "A、硫在空气中燃烧生成二氧化硫，该反应的化学方程式为：，现象是：发出淡蓝色火焰，放出热量，生成具有刺激性气味的气体，不符合题意； \n B、一氧化碳和氧化铁在高温下反应生成铁和二氧化碳，该反应的化学方程式为：，置换反应是一种单质与一种化合物反应生成另一种单质和另一种化合物的反应，该反应的反应物均是化合物，不属于置换反应，不符合题意； \n C、二氧化碳和碳在高温下反应生成一氧化碳，该反应的化学方程式为：，该反应吸收热量，符合题意； \n D、锌比铁活泼，铁与硫酸锌不反应，不符合题意。 \n 故选：C"
+    },
+    "after": {
+      "question": "变考法（2025·四川凉山·中考真题）下列化学方程式和相应说法均正确的是",
+      "choices": {
+        "A": "S + O2 —点燃→ SO2；硫在空气中燃烧产生明亮的蓝紫色火焰",
+        "B": "3CO + Fe2O3 —高温→ 2Fe + 3CO2；该反应属于置换反应",
+        "C": "C + CO2 —高温→ 2CO；该反应要吸收热量",
+        "D": "Fe+ZnSO4=Zn+FeSO4该反应说明Fe的金属活动性比Zn强"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "A中 S + O2 —点燃→ SO2 的方程式正确，但硫在空气中燃烧发出淡蓝色火焰。B中 3CO + Fe2O3 —高温→ 2Fe + 3CO2 的反应物都是化合物，不属于置换反应。C中 C + CO2 —高温→ 2CO，反应吸热。D中铁的金属活动性比锌弱，不能从硫酸锌溶液中置换锌。故选C。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/25465776",
+      "archive_file": "raw_sources/chemistry_revision_audit/d47e0dac44db2824c44705ec.html",
+      "related_references": [
+        "https://www.yeyulingfeng.com/wendang/168881.html"
+      ],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。",
+      "choice_restoration": "按原有反应物、产物和选项设错机制恢复连接符。反应条件由同题转载或原解析核对、复原。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_ebc9715f6983b4290423",
+    "priority": "solution_followup",
+    "before": {
+      "question": "已知2.3g某纯净物在足量的氧气中充分燃烧后，生成4.4g二氧化碳和2.7g水。下列关于该纯净物组成的说法正确的是（　　）",
+      "choices": {
+        "A": "只含有碳、氢元素",
+        "B": "一定含有碳、氢、氧三种元素",
+        "C": "一定含有碳、氢元素，可能含有氧元素",
+        "D": "一定含有碳元素，可能含有氢、氧元素"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "【分析】根据化学反应前后元素种类和质量不变，结合元素质量为物质质量×元素质量分数分析。 \n 【解答】已知某纯净物在足量的氧气中充分燃烧后，生成二氧化碳和水。根据质量守恒定律，化学反应前后元素的种类和质量不变，故该纯净物中一定含碳、氢元素，碳元素的质量为，氢元素的质量为，则该纯净物中还一定含氧元素。 \n 故选B"
+    },
+    "after": {
+      "question": "已知2.3g某纯净物在足量的氧气中充分燃烧后，生成4.4g二氧化碳和2.7g水。下列关于该纯净物组成的说法正确的是（　　）",
+      "choices": {
+        "A": "只含有碳、氢元素",
+        "B": "一定含有碳、氢、氧三种元素",
+        "C": "一定含有碳、氢元素，可能含有氧元素",
+        "D": "一定含有碳元素，可能含有氢、氧元素"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "燃烧产物中的碳和氢来自该纯净物。碳的质量为 4.4 g×12/44=1.2 g，氢的质量为 2.7 g×2/18=0.3 g。两者合计1.5 g，小于样品质量2.3 g，差值0.8 g为样品中的氧。因此一定含碳、氢、氧三种元素。故选B。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/25310423",
+      "archive_file": "raw_sources/chemistry_revision_audit/89e7b63b81f89b830b3c5f53.html",
+      "related_references": [],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_57ce77d2cec3d34eb016",
+    "priority": "solution_followup",
+    "before": {
+      "question": "（2023·江苏镇江·中考真题）将一定量的澄清石灰水与Na2CO3溶液充分混合，过滤得到白色固体和无色滤液，将滤液分为三等份，分别进行下列实验。 \n 实验①：向第一份溶液中滴加酚酞溶液。 \n 实验②：向第二份溶液中滴加少量稀盐酸。 \n 实验③：向第三份溶液中滴加BaCl2溶液，振荡、静置。 \n 下列说法不正确的是",
+      "choices": {
+        "A": "产生白色固体的反应为Ca（OH）2+Na2CO3=CaCO3↓+2NaOH",
+        "B": "实验①中溶液变红，不能说明滤液中是否含有Na2CO3",
+        "C": "实验②中无气泡产生，说明滤液中不含有Na2CO3",
+        "D": "实验③中出现白色浑浊，说明滤液中不含有Ca（OH）2"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "A、产生白色固体的反应为碳酸钠和氢氧化钙反应生成碳酸钙和氢氧化钠，该反应的化学方程式为：，不符合题意； \n B、氢氧化钙与碳酸钠反应生成了碳酸钙和氢氧化钠，氢氧化钠溶液显碱性，能使无色酚酞试液变红，故实验①中溶液变红，不能说明滤液中是否含有Na2CO3，不符合题意； \n C、碳酸钠与氢氧化钙反应生成碳酸钙和氢氧化钠，向溶液中滴加少量稀盐酸，稀盐酸先与氢氧化钠反应生成氯化钠和水，待氢氧化钠完全反应后，碳酸钠和稀盐酸反应生成氯化钠、二氧化碳和水，故实验②中无气泡产生，不能说明滤液中不含有Na2CO3，符合题意； \n D、氯化钡能与碳酸钠反应生成碳酸钡和氯化钠，故实验③中出现白色浑浊，说明滤液中含碳酸钠，碳酸钠能与氢氧化钙反应，不能共存，故说明滤液中不含有氢氧化钙，不符合题意。 \n 故选C"
+    },
+    "after": {
+      "question": "（2023·江苏镇江·中考真题）将一定量的澄清石灰水与Na2CO3溶液充分混合，过滤得到白色固体和无色滤液，将滤液分为三等份，分别进行下列实验。 \n 实验①：向第一份溶液中滴加酚酞溶液。 \n 实验②：向第二份溶液中滴加少量稀盐酸。 \n 实验③：向第三份溶液中滴加BaCl2溶液，振荡、静置。 \n 下列说法不正确的是",
+      "choices": {
+        "A": "产生白色固体的反应为Ca（OH）2+Na2CO3=CaCO3↓+2NaOH",
+        "B": "实验①中溶液变红，不能说明滤液中是否含有Na2CO3",
+        "C": "实验②中无气泡产生，说明滤液中不含有Na2CO3",
+        "D": "实验③中出现白色浑浊，说明滤液中不含有Ca（OH）2"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "A：Ca(OH)2 + Na2CO3 → CaCO3↓ + 2NaOH，白色固体为CaCO3。B：生成的NaOH本身能使酚酞变红。C：少量盐酸可能只消耗部分NaOH，或将少量CO3²⁻转化为HCO3⁻，无气泡不能排除Na2CO3。D：BaCl2与滤液中过量的Na2CO3反应生成BaCO3白色沉淀，说明原混合时Na2CO3过量，Ca(OH)2已反应完。故选C。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/22871591",
+      "archive_file": "raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "related_references": [],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_e2cba0560daaf9dc8495",
+    "priority": "solution_followup",
+    "before": {
+      "question": "铝在氧气中燃烧生成氧化铝。在这个反应中，铝、氧气、氧化铝的质量比是",
+      "choices": {
+        "A": "27 ： 32 ： 102",
+        "B": "108 ： 96 ： 204",
+        "C": "4 ： 3 ： 2",
+        "D": "27 ： 16 ： 4"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "铝在氧气中燃烧生成氧化铝，该反应的化学方程式为：，则该反应中，铝、氧气、氧化铝的质量比是：。 \n 故选B"
+    },
+    "after": {
+      "question": "铝在氧气中燃烧生成氧化铝。在这个反应中，铝、氧气、氧化铝的质量比是",
+      "choices": {
+        "A": "27 ： 32 ： 102",
+        "B": "108 ： 96 ： 204",
+        "C": "4 ： 3 ： 2",
+        "D": "27 ： 16 ： 4"
+      },
+      "answers": [
+        "B"
+      ],
+      "explanation": "配平得 4Al + 3O2 —点燃→ 2Al2O3。铝、氧气、氧化铝的质量比为 (4×27)∶(3×32)∶[2×(2×27+3×16)]=108∶96∶204。故选B。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/23966682",
+      "archive_file": "raw_sources/chemistry_revision_audit/5300701011796ad6de490f9f.html",
+      "related_references": [],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_3f7d818feea267ccf114",
+    "priority": "solution_followup",
+    "before": {
+      "question": "（2025九上·高州期中）冬季鱼池由于水位低，冰雪封冻后水中的溶氧量容易提早耗尽，可在鱼池中加入适量过量化钙(化学式为CaO2)快速增氧，避免冬季鱼池中的鱼缺氧死亡。过氧化钙中氧元素的化合价为",
+      "choices": {
+        "A": "+4",
+        "B": "-4",
+        "C": "-2",
+        "D": "-1"
+      },
+      "answers": [
+        "D"
+      ],
+      "explanation": "【解答】在化合物中各元素化合价的代数和为零。过氧化钙（CaO2）中Ca显+2价，则O的化合价为。 \n 故答案为：D"
+    },
+    "after": {
+      "question": "（2025九上·高州期中）冬季鱼池由于水位低，冰雪封冻后水中的溶氧量容易提早耗尽，可在鱼池中加入适量过氧化钙(化学式为CaO2)快速增氧，避免冬季鱼池中的鱼缺氧死亡。过氧化钙中氧元素的化合价为",
+      "choices": {
+        "A": "+4",
+        "B": "-4",
+        "C": "-2",
+        "D": "-1"
+      },
+      "answers": [
+        "D"
+      ],
+      "explanation": "CaO2中钙的化合价为+2。设氧的化合价为x，由化合价代数和为零，得 (+2)+2x=0，所以x=−1。故选D。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/25231459",
+      "archive_file": "raw_sources/chemistry_revision_audit/69ca6986ae59a6e1888edbf3.html",
+      "related_references": [],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。"
+    }
+  },
+  {
+    "id": "chemistry:EXPLAINED_POOL_f3041571bd3c6b7f2a4b",
+    "priority": "solution_followup",
+    "before": {
+      "question": "【2024辽宁营口】下列物质中氯元素的化合价最低的是（ ）",
+      "choices": {
+        "A": "NaClO3",
+        "B": "Cl2",
+        "C": "NaCl",
+        "D": "HClO"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "A、在化合物中，钠元素显+1价，氧元素通常显-2价，设NaClO3中氯元素的化合价是，根据在化合物中正负化合价代数和为零，则NaClO3中氯元素的化合价是+5价；B、根据单质中元素的化合价为0，Cl2属于单质，故氯元素的化合价为0；C、在化合物中，钠元素显+1价，设NaCl中氯元素的化合价是，根据在化合物中正负化合价代数和为零，可得：，则NaCl中氯元素的化合价是-1价；D、在化合物中，氢元素显+1价，氧元素通常显-2价，设HClO中氯元素的化合价是，根据在化合物中正负化合价代数和为零，可得：，则HClO中氯元素的化合价是+1价。故四种物质中氯元素的化合价最低为-1价。故选C"
+    },
+    "after": {
+      "question": "【2024辽宁营口】下列物质中氯元素的化合价最低的是（ ）",
+      "choices": {
+        "A": "NaClO3",
+        "B": "Cl2",
+        "C": "NaCl",
+        "D": "HClO"
+      },
+      "answers": [
+        "C"
+      ],
+      "explanation": "设氯的化合价为x。NaClO3中(+1)+x+3×(−2)=0，x=+5；Cl2是单质，氯为0价；NaCl中(+1)+x=0，x=−1；HClO中(+1)+x+(−2)=0，x=+1。最低的是NaCl中的−1价。故选C。"
+    },
+    "evidence": {
+      "collection_url": "https://zy.21cnjy.com/22777623",
+      "archive_file": "raw_sources/chemistry_revision_audit/f38edfbb1ff91d7637035e9f.html",
+      "related_references": [],
+      "basis": "依据原收录题及解析恢复缺项。补入公式为可核算的编辑整理。"
+    }
+  }
+]

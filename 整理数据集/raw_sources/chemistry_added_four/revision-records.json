@@ -1,0 +1,173 @@
+[
+  {
+    "id": "chemistry:EXPLAINED_POOL_4cab3134eab12e2f6f84",
+    "date": "2026-11-29",
+    "status": "original_page_located",
+    "note": "题面、四选项、答案C及解析已对照原卷解析副本第5—6页；封面第1页确认2021。纠正原汇编2025误标、移除解析尾部栏目文字并规范整理解析。",
+    "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+    "resource_question_number": "10",
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_paper_solution_copy",
+      "question_number": "10",
+      "pages": [
+        5,
+        6
+      ],
+      "title_page": {
+        "path": "raw_sources/chemistry_added_four/enshi-solution-p001.jpg",
+        "sha256": "b591ca169de24db18f5919d35549109cef920bd00788a9e527406be74cb75f04"
+      },
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_added_four/enshi-solution-p005.jpg",
+          "sha256": "ef2d8bdbeaeb6c7f9212dee58c35afae10522205f5c4a8e5e50f65ac288249ab"
+        },
+        {
+          "path": "raw_sources/chemistry_added_four/enshi-solution-p006.jpg",
+          "sha256": "29f651da5c45fb7271f2d3200db56b2fcf32704ea6fac5361a99199b41393907"
+        }
+      ],
+      "source_url": "https://www.tthaoke.com/shijuan_1631.html",
+      "include_in_model_input": false,
+      "official_authentication": false
+    },
+    "independent_expert_verified": false,
+    "resource_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）",
+    "paper_name": "湖北恩施州2021年初中毕业学业水平考试化学试题（解析版）"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_2e52e84a57e837d2ea0f",
+    "replaces_item_id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "note": "旧题归档，新题已核验完整原卷题面、四选项、答案和解析页，查重未发现重复。",
+    "source_url": "https://www.yeyulingfeng.com/wendang/91216223.html",
+    "resource_name": "2023年重庆市中考化学试题（A卷）",
+    "paper_name": "2023年重庆市中考化学试题（A卷）",
+    "resource_question_number": "15",
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_paper_page_preview",
+      "pages": [
+        3
+      ],
+      "question_number": "15",
+      "title_page": {
+        "path": "raw_sources/chemistry_page_backed_two/salt-page01.png",
+        "sha256": "4523c20eb9ed5097f16cfe5f396c72df15770a613d30bb2720c07074b60a44dc"
+      },
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/salt-page03.png",
+          "sha256": "7578bafb2561e8a631631aa14518a42827871d678c74a9a0df8508eaf12ea3fc"
+        }
+      ],
+      "source_url": "https://www.yeyulingfeng.com/wendang/91216223.html",
+      "include_in_model_input": false,
+      "official_authentication": false
+    },
+    "solution": {
+      "type": "public_original_solution_page_normalized",
+      "url": "https://www.yeyulingfeng.com/wendang/91216224.html",
+      "pages": [
+        7
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/salt-solution-page07.png",
+          "sha256": "659971fccf5957c6471e06f35120c44076838b8319c7573b85cccd66851fae30"
+        }
+      ],
+      "processing": "表格按选项逐行转成文本；解析B只保留已被题面支持的“应先溶解后过滤”，省略原解析中不严谨的步骤括注；答案D与来源一致。"
+    },
+    "independent_expert_verified": false
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_250f9a8e8d2876c5365d",
+    "replaces_item_id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "paper_name": "江苏省徐州市2021年中考化学试题（解析版）",
+    "resource_name": "江苏省徐州市2021年中考化学试题（解析版）",
+    "source_url": "https://www.yeyulingfeng.com/wendang/323008.html",
+    "resource_question_number": "7",
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_paper_solution_copy",
+      "source_url": "https://www.yeyulingfeng.com/wendang/323008.html",
+      "question_number": "7",
+      "pages": [
+        4
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_final_solution_replacement/page04.png",
+          "sha256": "b04ea056ffbf0d0c688ef646c4ae5c667e66fe9cabd20ae3458eac45a6872abf"
+        }
+      ],
+      "title_page": {
+        "path": "raw_sources/chemistry_final_solution_replacement/page01.png",
+        "sha256": "cefb655212fd01bed84ffc5b6f2f60d7f0911f78247c4de8b0fe330a6029512f"
+      },
+      "all_four_options_visible": true,
+      "solution_visible": true,
+      "include_in_model_input": false,
+      "official_authentication": false
+    },
+    "independent_expert_verified": false,
+    "note": "最后一条补写解析原文待核记录已替换；新题原卷和完整解析同页，旧记录归档。"
+  },
+  {
+    "id": "chemistry:EXPLAINED_REPLACEMENT_f0db2440a2c917a75f41",
+    "replaces_item_id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+    "date": "2026-11-29",
+    "status": "replacement_original_page_located",
+    "note": "旧题归档，新题已核验完整原卷题面、四选项、答案和解析页，查重未发现重复。",
+    "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+    "resource_name": "威海市2025年初中学业考试化学试题（A卷）",
+    "paper_name": "威海市2025年初中学业考试化学试题（A卷）",
+    "resource_question_number": "1",
+    "original_document": {
+      "status": "located",
+      "kind": "public_original_docx_rendered_pdf",
+      "pages": [
+        1
+      ],
+      "question_number": "1",
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/safety-original-page01.png",
+          "sha256": "08c560b505a2aef4bf4a9c826cf346e78192a4d46e94e6102baff6cf4acbed80"
+        }
+      ],
+      "document_file": {
+        "path": "raw_sources/chemistry_page_backed_two/safety-original.docx",
+        "sha256": "bd9574d946cbbafebd071a0b3f5b1f48d06329a8c295996ed932049afbe262e0"
+      },
+      "pdf_file": {
+        "path": "raw_sources/chemistry_page_backed_two/safety-original.pdf",
+        "sha256": "8fa6a1d5b3c5b1d4e638de53a013a33ed3c08f18d0a371b904caa9a8367cff9d"
+      },
+      "source_url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+      "include_in_model_input": false,
+      "official_authentication": false,
+      "page_basis": "Word导出PDF从第1页计，排版为试卷9页+空白页+答案8页；下载文件虽名原卷但实际包含答案，与解析版下载文件相同。"
+    },
+    "solution": {
+      "type": "public_original_solution_page_normalized",
+      "url": "https://kaosj.com/papers/2025/07/2025-zhongkao-paper-shandong-weihai-ad745008f1-paper/",
+      "pages": [
+        11
+      ],
+      "page_files": [
+        {
+          "path": "raw_sources/chemistry_page_backed_two/safety-answer-page11.png",
+          "sha256": "16b43fb22c11789757ae8e11768f4e58ad1a4436c5410b90f78b8512008ba254"
+        }
+      ],
+      "processing": "解析据下载文档答案第1页规范化转录；PDF文件第11页。"
+    },
+    "independent_expert_verified": false
+  }
+]

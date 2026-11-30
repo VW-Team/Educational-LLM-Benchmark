@@ -1,0 +1,5216 @@
+{
+  "summary": {
+    "original_page_recovered": 2,
+    "original_page_still_pending": 2,
+    "previously_filled_numbers_verified": 290,
+    "additional_empty_numbers_filled": 52,
+    "remaining_empty_numbers": 0,
+    "candidates_reviewed": 133,
+    "bounded_source_matches": 124,
+    "assistant_individual_reviews": 9,
+    "answer_changes": 0,
+    "content_changes": [
+      {
+        "id": "chemistry:EXPLAINED_POOL_4cab3134eab12e2f6f84",
+        "question_changed": true,
+        "explanation_changed": false
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+        "question_changed": false,
+        "explanation_changed": true
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+        "question_changed": false,
+        "explanation_changed": true
+      },
+      {
+        "id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+        "question_changed": false,
+        "explanation_changed": true
+      }
+    ],
+    "total": 3000,
+    "chemistry": 1000
+  },
+  "number_checks": [
+    {
+      "id": "chemistry:EXPLAINED_POOL_21eb77cf143a64461968",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d42cf95234e26ea14183",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_714b31c566c0e859586f",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_897fbe01c104f7b20a0e",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bfbc6126072eec24f231",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_11b067c0656576a4ab4d",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bb4ae6757ccf8560ed7d",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_03d4fdb7d6a44df37abf",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ab0dc67b9cc72526951c",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b585a32fa3dfb8285501",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7864ed75db78198a3359",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d9bb88ae789989a892b3",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_aff7130ff2745921a7f6",
+      "date": "2026-11-29",
+      "before_question_number": "30",
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_65b42451df680db936f7",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9218b53aa3835aceaf37",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_426a50e0fdcd9615f87d",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f759a1a071eaa3e24307",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1c69492e40f4c7961eff",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_47a5b4cc0facce67b174",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_85d133a11b2c62a4b883",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_46c23dde9c6c299013e1",
+      "date": "2026-11-29",
+      "before_question_number": "14",
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_932174fa6407663d6bbf",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_19a4adfa27a1b87ff7f4",
+      "date": "2026-11-29",
+      "before_question_number": "32",
+      "after_question_number": "32",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5fde94cd31ea312a2c7b",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_35d33a9478aafa3cb9a8",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b9620d5995d900fcc584",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_883058402c9bc3d7afad",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_33f134b3cb17e70265dc",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4091aeca7e6932631cc8",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6052fcd80f669430e44d",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0bd0da129ba8d37b4da2",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d4cdec13a8076e668da3",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d755d7327bff38fd2a3f",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_67d5f79e18c840f74c07",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e2b509e75ba25227964d",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0aa341bfde0a052c6221",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_372c0497da7524ac2a35",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ace1ae4e86b63d5838af",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_87b0b45976595bdd528b",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4542bc254adcea764c70",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1db4714bec70563398b0",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a7ffae4de5fb6595ebce",
+      "date": "2026-11-29",
+      "before_question_number": "20",
+      "after_question_number": "20",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3e55d069ee7b7961d858",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5e59d17591b6c9ba36f9",
+      "date": "2026-11-29",
+      "before_question_number": "22",
+      "after_question_number": "22",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0a4ff5f0427fcc7f3684",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_360254c3767adf4e2d53",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_30738a1324cabe581d23",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_cb72afecf00c087c7c46",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ac942d87fa3b5b357628",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_da62d6def8b3d41b76a6",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dbb1fac0216b5b69cda1",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3ff1f6a9cbd5f916ed71",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_df4f7fe111218d62e019",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ed9415e252263698042f",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_990c6c17705dea1821ea",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6727ccc301c7aa4317ad",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fa87576bc4afc73c147c",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_19d3f4818735493cc7e3",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0999b738c9b95c06a9b2",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5c782776695edc3d757c",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b72dec8cc86e4381c2f7",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e0336427e9737329878e",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c62b41760549148400ff",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4eee8219071289af9503",
+      "date": "2026-11-29",
+      "before_question_number": "17",
+      "after_question_number": "17",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e240a1be9a3a0b296478",
+      "date": "2026-11-29",
+      "before_question_number": "14",
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4c457aa367e92dd226ef",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_91d60856bd75ce6f29d6",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5802b300fd55cb43cf95",
+      "date": "2026-11-29",
+      "before_question_number": "24",
+      "after_question_number": "24",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_be34213abb228a3c05bd",
+      "date": "2026-11-29",
+      "before_question_number": "25",
+      "after_question_number": "25",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c64e797ae530293f7837",
+      "date": "2026-11-29",
+      "before_question_number": "26",
+      "after_question_number": "26",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c3188071c76f9f8d4dff",
+      "date": "2026-11-29",
+      "before_question_number": "27",
+      "after_question_number": "27",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_36bfa95f81e25339a844",
+      "date": "2026-11-29",
+      "before_question_number": "28",
+      "after_question_number": "28",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b056ab2d8e39ffdff73c",
+      "date": "2026-11-29",
+      "before_question_number": "29",
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fd3601e150ce6f9336df",
+      "date": "2026-11-29",
+      "before_question_number": "30",
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f23c2ed62d62aac0c050",
+      "date": "2026-11-29",
+      "before_question_number": "40",
+      "after_question_number": "40",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1ce461b604af366371da",
+      "date": "2026-11-29",
+      "before_question_number": "41",
+      "after_question_number": "41",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_77217820e72232114e8d",
+      "date": "2026-11-29",
+      "before_question_number": "31",
+      "after_question_number": "31",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_942c0950eb925f525e0d",
+      "date": "2026-11-29",
+      "before_question_number": "36",
+      "after_question_number": "36",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_363a50f7c2e3d315251a",
+      "date": "2026-11-29",
+      "before_question_number": "42",
+      "after_question_number": "42",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_57fc062364b79640e8ef",
+      "date": "2026-11-29",
+      "before_question_number": "48",
+      "after_question_number": "48",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0180bd0a8bbf0415732d",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e6f9cea560fb59f104b3",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ac52fd49866c9ea758c2",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_84c23838643aad683766",
+      "date": "2026-11-29",
+      "before_question_number": "49",
+      "after_question_number": "49",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fc068914f868f9e7f04d",
+      "date": "2026-11-29",
+      "before_question_number": "57",
+      "after_question_number": "57",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b6912e4581bee61c4c57",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a2d11b76ccfd10dbf77f",
+      "date": "2026-11-29",
+      "before_question_number": "58",
+      "after_question_number": "58",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2405371a845f5af11b55",
+      "date": "2026-11-29",
+      "before_question_number": "59",
+      "after_question_number": "59",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_86e0b40e22c59815fa0c",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_68ba6eed16ba583a0590",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_615f8e8d6372fef98a20",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a25432ecf1d74a60be74",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_97804aa4c5ba87540d5c",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7e17dcfbbaab154a1b54",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f3b4764f9dfe20ca1c0c",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6557b03a1554342788be",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_45d5e4adffc721b54edf",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_61f01d16f9d1c687ec31",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_19491fc1e771acc271fb",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5080c5a7f512e2bc265d",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4a638170dfb1fb54a145",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e76d31b61fb49b253ff8",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4cab3134eab12e2f6f84",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "5",
+      "question_changed": true,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_cab8569f677bf943cc85",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_26d4137cac827259c3aa",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d0bf7b5f99ccb5242d6a",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1bbcd964969676cf728c",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_23f89390600109fb753c",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e04f6a4c9f8c1e5b8264",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_726b913ff7ab6cb86fd8",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0dfea04ab59cf92c3a1b",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5d8629dc9ac2f2ee3edb",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8d498f878fe8b7bc75e4",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_debe44ffda6bdb7dfd36",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3c4c0d691f182d9d1ae1",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_88052aff369f7d65feed",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a10abb4d83811a17c0f9",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0f0a7f0f5ae5a2320ff3",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_90fe29c4e789f31433e1",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6349f612347bd0158ffa",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9806e90e366db9bc282a",
+      "date": "2026-11-29",
+      "before_question_number": "15",
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7240a982e9ab363ee7bc",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_821d7c7edfa5c02ef8db",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_88112b72208c844bb5b0",
+      "date": "2026-11-29",
+      "before_question_number": "20",
+      "after_question_number": "20",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5a9985a7246cee33d815",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c98cd52999d0a444942f",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c47825cc30c5e03f26bd",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f723e19da22184e19a24",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_589e14928fd033f2958a",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0c9f01aa29d500611581",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0f11c8ed0387cb6ee264",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_758ac5ea0b35abef1035",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8a4f00a1aa721f25ab9a",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c77d431333ffa7d16d7f",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_18b30e3e625151d4533e",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6c63b14b7747e6d9d7fa",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_685474994a3e0ef5182b",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f9d2217ed65a06fb1a30",
+      "date": "2026-11-29",
+      "before_question_number": "14",
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8d7d0d74b97e07bfd55c",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_208c5aec4122b5804d16",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f9371ad3334f56a7e1fa",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f84535244eab3dbeb75c",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e35c258581dcfc45d682",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_22dfa48a01e5853e9e3b",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_108d8c47585f2b663b9f",
+      "date": "2026-11-29",
+      "before_question_number": "15",
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8ac33479d82ae4002bdc",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dad5e187e72e8ef4cda7",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "23",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_588acfcafe784843a09d",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "28",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c5df07cdac57c6ecd06d",
+      "date": "2026-11-29",
+      "before_question_number": "29",
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0bbf2da5d3495fe345c0",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_13f751481be7c1b0ee96",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": true,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5706ea2649b782ecb83b",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_57ce77d2cec3d34eb016",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eba3e62086dece2e778b",
+      "date": "2026-11-29",
+      "before_question_number": "17",
+      "after_question_number": "17",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5bd0f5f09aec64c243f7",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_96dc5a48f514f113a51f",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9159c636834bdeacdb1f",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d9b065eb092cc1504a57",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_756408509ac8c5c3a97b",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d1b0377170d535481635",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3241bf23d3e174233f75",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eecdf41ed4513703a587",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1d92b32438a97d91ee5b",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f72fe22c6e77645a6ad2",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a841945d88d50cf4577d",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9b6ad429ea8ec4ae2d57",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a4fe4232fc8c3431643e",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0b30e9c6ddf29ff4ddda",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_233a781de70416d40f27",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8efd81d863e3d517f941",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_33e816a3057561e051b8",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_961fcb2a39e0103986cc",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6dd76ae74e7e80c3e6b3",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1f0957a623bd808ec350",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0a3b52fc1a48f0d9ebd8",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3af0b1204e3cd541c8bc",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b3fda6bf4a7fdee9cad4",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d7522a7ed557e6f71861",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d95825ddd9af314c1885",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bbb347099ef55d0ea95c",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_09cb43acc7e91cf3b52c",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ee917ba9b606b6e1743d",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d4fbfcb0d27186487d19",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9d0e0932f20cbbf3ecd4",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8e4eeaf8a525c9ed4dcf",
+      "date": "2026-11-29",
+      "before_question_number": "14",
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2a53866cdb90b79028c5",
+      "date": "2026-11-29",
+      "before_question_number": "15",
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d9862e230b19278b216f",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_67c40efb6e883567c415",
+      "date": "2026-11-29",
+      "before_question_number": "15",
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c68f4ca7fbace28bd92e",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a148162bba8e8c31d4e7",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3faae255c8937e2631b8",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7699da5befe59741ef34",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e9409c3efc88fc70ffa1",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1ea21860f10bd12ca55f",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2c90d5170bc91bf9760d",
+      "date": "2026-11-29",
+      "before_question_number": "20",
+      "after_question_number": "20",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7e7573d0959f3778e1d4",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_442b60931bab338513fa",
+      "date": "2026-11-29",
+      "before_question_number": "23",
+      "after_question_number": "23",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ec23b152414b9e46dcd1",
+      "date": "2026-11-29",
+      "before_question_number": "24",
+      "after_question_number": "24",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6142d452f74fd7c33202",
+      "date": "2026-11-29",
+      "before_question_number": "25",
+      "after_question_number": "25",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_71a8177f6da11e41f030",
+      "date": "2026-11-29",
+      "before_question_number": "26",
+      "after_question_number": "26",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1b5a1c2d3fbf48922220",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_667754ca0010553ccded",
+      "date": "2026-11-29",
+      "before_question_number": "29",
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dee004a42e50bcaf4953",
+      "date": "2026-11-29",
+      "before_question_number": "30",
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7a6bed8c7f91de13ed53",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_468185faff62ee22ee98",
+      "date": "2026-11-29",
+      "before_question_number": "31",
+      "after_question_number": "31",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7deaf071e2f2dd19928e",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9d999fb9bb92ddec1e11",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_292f13dd02e1f42369b8",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c997f727febd2e45889d",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_872ec7d9835be8398ae6",
+      "date": "2026-11-29",
+      "before_question_number": "20",
+      "after_question_number": "20",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9dc1f59d6af99f9d37ac",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9009633fe54d6bb84b0d",
+      "date": "2026-11-29",
+      "before_question_number": "22",
+      "after_question_number": "22",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9c89f933b85e53b99385",
+      "date": "2026-11-29",
+      "before_question_number": "23",
+      "after_question_number": "23",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c3de117b1df1dbc8e6e0",
+      "date": "2026-11-29",
+      "before_question_number": "32",
+      "after_question_number": "32",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_86b7fe0314e4960e71af",
+      "date": "2026-11-29",
+      "before_question_number": "24",
+      "after_question_number": "24",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8ddf60225fe485dffe83",
+      "date": "2026-11-29",
+      "before_question_number": "36",
+      "after_question_number": "36",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b6928eef41a58403156d",
+      "date": "2026-11-29",
+      "before_question_number": "46",
+      "after_question_number": "46",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0d4a78b3676179a6416",
+      "date": "2026-11-29",
+      "before_question_number": "25",
+      "after_question_number": "25",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2599977e4f1250b400de",
+      "date": "2026-11-29",
+      "before_question_number": "28",
+      "after_question_number": "28",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_95e1032e1c442a02dd9b",
+      "date": "2026-11-29",
+      "before_question_number": "29",
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_346e015bfaac66dbef8b",
+      "date": "2026-11-29",
+      "before_question_number": "30",
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_90b805a1639cbc556ee7",
+      "date": "2026-11-29",
+      "before_question_number": "32",
+      "after_question_number": "32",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6f2aa46bef2534341045",
+      "date": "2026-11-29",
+      "before_question_number": "33",
+      "after_question_number": "33",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5c97f5c2872d5aad7d80",
+      "date": "2026-11-29",
+      "before_question_number": "34",
+      "after_question_number": "34",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_57a0f0324a845f8bee48",
+      "date": "2026-11-29",
+      "before_question_number": "36",
+      "after_question_number": "36",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_185014c251b102eafab0",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_567d6d85eea7256e1a48",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_361b42fb38adba510560",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6f8523262f61f10bb664",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2688d0723f21647a2f5b",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3d1829d7806f8a1d33ff",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_701dc53a0d6c308b11e0",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2f9dbadc9c5bc503e1d1",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2db9a7bdbb4e4dfa8116",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_edeb52ec916d37d63990",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_65feb31020cc3ac067c8",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2232dcfd29ac6218fd95",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_81eaa686637de1e9dd20",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dd6318e109363ffa3e82",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b7c7a727356a6b59b2cd",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_27e4a7ec6a4776469ff5",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_605dd84dc24fb8679758",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_53752c8919fe1c01ae02",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_740fce55210bb2ff12cb",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_181fa10ea4407ca146fe",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a02fa32b1a75ffe8ce75",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a97609a0c1903291699c",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dddde755ccb4014815fc",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a12a67df0774d85ac05f",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_97435399ba264e736baf",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0e58dc14b694e2e11ec0",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9cfd8a42f660d48f5e56",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0d3a3b5b6648955aca7",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2657dee2b8b771c0aa19",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_150c96b942c0add63a98",
+      "date": "2026-11-29",
+      "before_question_number": "29",
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f337a724becd0c419131",
+      "date": "2026-11-29",
+      "before_question_number": "30",
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f00660fe0a50e0059da8",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_38bc100a05752be63812",
+      "date": "2026-11-29",
+      "before_question_number": "32",
+      "after_question_number": "32",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_27a847fe1a85aea65c50",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3e769fa00e142dd0fb6d",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e2d6b0a55bf0de7463f3",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7600c0a1c6c6f3a45524",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": true,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_af40d06526e9fdf78c68",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d0c4fe9401a95f966d58",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_150d77533bdd39123f93",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eaa67b5d652ec859428a",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d8cb2af24739f177f690",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c31d3afede21ddc1c719",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7be8a99c91f8cf407302",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9d3849bf4ecf2834bf18",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0fb5f641f972a2d42492",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7b3002c8cd4f69ea191b",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9b201999b201fb0d1324",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0aa6af5e08c0f6b9608",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_015f4847af9a2bda6809",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1c458ecbf6c58f2c491b",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bde7d997827816c3c08e",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c2dfc8452430c21d0202",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4112a942a1bbb623d0de",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a1eabf7daba9c7b832f3",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9d34f243970af8525f3f",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d6444206b231146c086b",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8aa0e2d442b9b6666349",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_00185083e861d982a8a9",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d932c9fadee04623f785",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5271ccdcbe6793110169",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5cbbec1ed1fb3b4f5d28",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0fed8278643b4636bac9",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b2f029e3ed4639175fd3",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_77713b8b995544211889",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_63caa04a700f3eb9c33d",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bd860496c0f632852069",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fe54e93cffabc1a8e86e",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_71db2f6539d212ab128e",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6457286463b37b343069",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2e6e8683e02ca19ee7b7",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_131db9a76f823317e4b2",
+      "date": "2026-11-29",
+      "before_question_number": "15",
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4ba38ca07e86c44db94d",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8eac56edb3983f7e6a79",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_859851ac787a02e2660a",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8ea7eb7fb7b0ed2250ff",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f3a54969aeaa2b3ea3be",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_acef7584ec77fb56c654",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c1b5bc4f8418748899fc",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ea6c670868c1e1584d68",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5c6eba8dbf963d2b901c",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1d7f8ee9bda36f83db51",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_642fec82fa217047172b",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e5ebf197b46d1d2e97e8",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a6377f28fa3cfaffca7e",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1b2436c1b78a783dae0e",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_43ea1c340451ae20d8d7",
+      "date": "2026-11-29",
+      "before_question_number": "5",
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_00ac31a8483995b0cd9d",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bf9f4b0a6baa14ef5ad3",
+      "date": "2026-11-29",
+      "before_question_number": "9",
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e3d2abe724be367f0890",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_62becb0b0ba6cb5ed538",
+      "date": "2026-11-29",
+      "before_question_number": "12",
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_86d54352e4306533c169",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4f2fb76361d040f6b940",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_abb05483989fd22fb84a",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_222695b84c3490cbc02c",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7646f2a83c82fd981c06",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_766e26ba2a69d040b118",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2832ea00a121c042aea7",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1f1de43dbddaa8dacc04",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1efaedd45feabe3fd086",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8c566b3e09a850b848bf",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ec302e321b3b6ef89dc9",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0c3e49d7d226b7d67d61",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7f8e1a0ca57ce3c6c085",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9fcaa1a8acca401f29a8",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0483b6f44da188a94066",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7987aa86caa4dc72f82e",
+      "date": "2026-11-29",
+      "before_question_number": "6",
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b962e0402fa32925608b",
+      "date": "2026-11-29",
+      "before_question_number": "16",
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a9bb99f2c10835440629",
+      "date": "2026-11-29",
+      "before_question_number": "17",
+      "after_question_number": "17",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_52dd5e452cc31232289f",
+      "date": "2026-11-29",
+      "before_question_number": "25",
+      "after_question_number": "25",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bd9a53990eea1472d6f5",
+      "date": "2026-11-29",
+      "before_question_number": "28",
+      "after_question_number": "28",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a4232009ab73b6076dac",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8cc2006d056cbf461595",
+      "date": "2026-11-29",
+      "before_question_number": "37",
+      "after_question_number": "37",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_06c655018700513bee8a",
+      "date": "2026-11-29",
+      "before_question_number": "44",
+      "after_question_number": "44",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1e8d2e7abeda88d92a6c",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_02aca32dabc28483d51a",
+      "date": "2026-11-29",
+      "before_question_number": "59",
+      "after_question_number": "59",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5a0fc04533059acf1fc7",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_89ffa4e1ad8f0ece06d6",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ac5b4d0fca1ce5f395dd",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e16d7d95acc4fefbe1d0",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5a39d3389c7712b7f9d3",
+      "date": "2026-11-29",
+      "before_question_number": "21",
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_da605f151da6f48d6672",
+      "date": "2026-11-29",
+      "before_question_number": "22",
+      "after_question_number": "22",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c4fb15f8d3a9ae3ac05e",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dabc8f70246c15eb12ae",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b4f586d5dc3c29140585",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fdf6635af5e4763106e1",
+      "date": "2026-11-29",
+      "before_question_number": "46",
+      "after_question_number": "46",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1ef5c84f11f662878a50",
+      "date": "2026-11-29",
+      "before_question_number": "49",
+      "after_question_number": "49",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_98245537bb7b47f305c7",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e993322162fd5ad6b8df",
+      "date": "2026-11-29",
+      "before_question_number": "50",
+      "after_question_number": "50",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9dedee70fbc00764694d",
+      "date": "2026-11-29",
+      "before_question_number": "53",
+      "after_question_number": "53",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7aff01391303f263fb36",
+      "date": "2026-11-29",
+      "before_question_number": "54",
+      "after_question_number": "54",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_524b1e250962b92f8fea",
+      "date": "2026-11-29",
+      "before_question_number": "57",
+      "after_question_number": "57",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_aedc9b229022e09e5f49",
+      "date": "2026-11-29",
+      "before_question_number": "58",
+      "after_question_number": "58",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_75826b906ff889136b86",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "23",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5eadb5ac05488464edf8",
+      "date": "2026-11-29",
+      "before_question_number": "26",
+      "after_question_number": "26",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5921537923b92090945f",
+      "date": "2026-11-29",
+      "before_question_number": "27",
+      "after_question_number": "27",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_baad9e78956c29d154e5",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f796a117eed29a8e7e03",
+      "date": "2026-11-29",
+      "before_question_number": "31",
+      "after_question_number": "31",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4e8e4a7e7915a600bc02",
+      "date": "2026-11-29",
+      "before_question_number": "33",
+      "after_question_number": "33",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eefed578832b28b59e35",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "35",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d898359c106031fd3bee",
+      "date": "2026-11-29",
+      "before_question_number": "8",
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_213dfa22ecb641f181cd",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4de15c68e08c47ff774c",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5cd340420177c1c7a1cf",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6c1335172f82330d9766",
+      "date": "2026-11-29",
+      "before_question_number": "7",
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_990beeac8ef90105f933",
+      "date": "2026-11-29",
+      "before_question_number": "10",
+      "after_question_number": "10",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_820b397f8201453369f3",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_63fc6222f5bbc4d34b03",
+      "date": "2026-11-29",
+      "before_question_number": "11",
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_37cf03fa28e9f6d1c4a5",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_630d3d8668b65b0e0cf4",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b3800f08cbbb626809a8",
+      "date": "2026-11-29",
+      "before_question_number": "19",
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f235268712505b339c13",
+      "date": "2026-11-29",
+      "before_question_number": "18",
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f11add99ccac72d00482",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": true,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3d1b159c2bda99cdfb97",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d9c44453dd2523699f1a",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c21d6af845a927551c6c",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9fcd2e2b7c4ad73ed35c",
+      "date": "2026-11-29",
+      "before_question_number": "3",
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5852f6509432bd824e51",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_60ab3827b86889a9947d",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bd6c0982c61f835622ff",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "3",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1dea02f4db74299138d3",
+      "date": "2026-11-29",
+      "before_question_number": "4",
+      "after_question_number": "4",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0ce3387d60ff79461d0",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "5",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c700359873dda6219d98",
+      "date": "2026-11-29",
+      "before_question_number": "1",
+      "after_question_number": "1",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0cc3892a2758fcc2866e",
+      "date": "2026-11-29",
+      "before_question_number": "38",
+      "after_question_number": "38",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e009790ed3d750b5103c",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2d2a75c277b497bd93e6",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "7",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1094d738a49b4a3ddb41",
+      "date": "2026-11-29",
+      "before_question_number": "2",
+      "after_question_number": "2",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8362866a6be02fbb3fdc",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "8",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_255759e9f9462a11dcba",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "9",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ad4cabcdb5bdfb8b5265",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "11",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_251896624a7f7d14dfff",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "12",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8fedeaf9010a5e3a609d",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a35dbde269c489d72ce9",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "14",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4496b7c368cdf37040c4",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "15",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3978bba59da72f602c75",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "16",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_80d4d36143a6afc48cd2",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "17",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dbe99860034671ad74f1",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "18",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6101ab8c677c6662bde0",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_00754bb305872c9053b8",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "20",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8a703cdae858da7b6de2",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "21",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eec0eebdd52b7afb16ab",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "22",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4a300c6b15f98013c412",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "23",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c8133014a4856330d7c9",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "24",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9f453a2579e2395b9013",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "25",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_da5cf935f94c1b52a612",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "26",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3a804008ee7f27fec5de",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "27",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5eb742ec47b910dcf7e0",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "28",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_98760881afa88a7a1672",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "29",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0cdabc37d3c0565b9063",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "30",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6181fb1b990d6d4759c2",
+      "date": "2026-11-29",
+      "before_question_number": "31",
+      "after_question_number": "31",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0c082decb62c850a9eda",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9f30eb2b4eddee9a5917",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "6",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_089ba30f19da25db0caa",
+      "date": "2026-11-29",
+      "before_question_number": "17",
+      "after_question_number": "17",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_88bfc43894632cbc6e7c",
+      "date": "2026-11-29",
+      "before_question_number": null,
+      "after_question_number": "19",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_84b39dab48523f4a42eb",
+      "date": "2026-11-29",
+      "before_question_number": "13",
+      "after_question_number": "13",
+      "question_changed": false,
+      "explanation_changed": false,
+      "answer_changed": false
+    }
+  ],
+  "candidates": [
+    {
+      "id": "chemistry:EXPLAINED_POOL_21eb77cf143a64461968",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/489ade67923c26b9a24d9448.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bb4ae6757ccf8560ed7d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_65b42451df680db936f7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/49c841d11709d408328fd121.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f759a1a071eaa3e24307",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/49c841d11709d408328fd121.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_932174fa6407663d6bbf",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/49c841d11709d408328fd121.html",
+      "source_question_number": "15",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_883058402c9bc3d7afad",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/b8f535fa3b69556a1b74e00f.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0a4ff5f0427fcc7f3684",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/e6fde7e4fe8a8868d3589213.html",
+      "source_question_number": "21",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ed9415e252263698042f",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "1",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fa87576bc4afc73c147c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0999b738c9b95c06a9b2",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b72dec8cc86e4381c2f7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e0336427e9737329878e",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4eee8219071289af9503",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "17",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4c457aa367e92dd226ef",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "18",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_91d60856bd75ce6f29d6",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "21",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5802b300fd55cb43cf95",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "24",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_be34213abb228a3c05bd",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "25",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c64e797ae530293f7837",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "26",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c3188071c76f9f8d4dff",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "27",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_36bfa95f81e25339a844",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "28",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b056ab2d8e39ffdff73c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "29",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_fd3601e150ce6f9336df",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "30",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_77217820e72232114e8d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "31",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_942c0950eb925f525e0d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/ed8fcee691ffe1b801d46892.html",
+      "source_question_number": "36",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4cab3134eab12e2f6f84",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "原网页含NaCI/参加等OCR错字；本地NaCl/加入不构成题义改变。清理题末重复括号，答案C保留。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/281d590c62dffa4323ceb943.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_26d4137cac827259c3aa",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/7780e4b3b53996bb42d59fb4.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1bbcd964969676cf728c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/31395a0b033ad10efe2c5ad1.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_726b913ff7ab6cb86fd8",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/9690c2a42d39f072e18fa3bc.html",
+      "source_question_number": "9",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0dfea04ab59cf92c3a1b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/9690c2a42d39f072e18fa3bc.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6349f612347bd0158ffa",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/a4719b299b441b7cca642f68.html",
+      "source_question_number": "14",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5a9985a7246cee33d815",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/9690c2a42d39f072e18fa3bc.html",
+      "source_question_number": "7",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c47825cc30c5e03f26bd",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/9690c2a42d39f072e18fa3bc.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_685474994a3e0ef5182b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/a4719b299b441b7cca642f68.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_22dfa48a01e5853e9e3b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "14",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dad5e187e72e8ef4cda7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "23",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_588acfcafe784843a09d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "28",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_13f751481be7c1b0ee96",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "本地补全的溶解性表与自贡2024原卷第7题一致；修正仍指向旧汇编缓存的正文定位，附原卷PDF第2页。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "7",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_b6af0709c3c081598575",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "题目及答案A可成立；来源解析D末尾误写“错误”，与本段推导冲突，改为“正确”，并规范OCR错字。明确为助手勘误。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/fc545862fda782bbc5d1bf1a.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5706ea2649b782ecb83b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/6b07625ae34e9e6f2b7cc3b3.html",
+      "source_question_number": "8",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eba3e62086dece2e778b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/f4ca08f51a3a2c250398db06.html",
+      "source_question_number": "17",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eecdf41ed4513703a587",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "同页重复题的出处标签不一致导致解析器选到河南模拟标签；广州2025解析原卷第10题、第5页完整支持题面与C，改用该来源。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/fc88c48f57a1320ead14c2d9.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8efd81d863e3d517f941",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/fc88c48f57a1320ead14c2d9.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0a3b52fc1a48f0d9ebd8",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/fc88c48f57a1320ead14c2d9.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1b5a1c2d3fbf48922220",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/85faa819cd63be2da2688970.html",
+      "source_question_number": "16",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7a6bed8c7f91de13ed53",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/489ade67923c26b9a24d9448.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7deaf071e2f2dd19928e",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/489ade67923c26b9a24d9448.html",
+      "source_question_number": "8",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9d999fb9bb92ddec1e11",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_292f13dd02e1f42369b8",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "13",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c997f727febd2e45889d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_872ec7d9835be8398ae6",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "20",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9dc1f59d6af99f9d37ac",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "21",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9009633fe54d6bb84b0d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "22",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9c89f933b85e53b99385",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "23",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_86b7fe0314e4960e71af",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "24",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0d4a78b3676179a6416",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "25",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2599977e4f1250b400de",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "28",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_95e1032e1c442a02dd9b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "29",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_346e015bfaac66dbef8b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "30",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_90b805a1639cbc556ee7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "32",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6f2aa46bef2534341045",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "33",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5c97f5c2872d5aad7d80",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "34",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_57a0f0324a845f8bee48",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/20eb471b6b96f26df087bf34.html",
+      "source_question_number": "36",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_185014c251b102eafab0",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27ac50bb84491d5f4a104984.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_567d6d85eea7256e1a48",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27ac50bb84491d5f4a104984.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_361b42fb38adba510560",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27ac50bb84491d5f4a104984.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2db9a7bdbb4e4dfa8116",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/60065a0001da779b4de90ed2.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_edeb52ec916d37d63990",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/60065a0001da779b4de90ed2.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f00660fe0a50e0059da8",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "1",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_27a847fe1a85aea65c50",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/66c332cb8e6a15062e001948.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3e769fa00e142dd0fb6d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7600c0a1c6c6f3a45524",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/eb56af054d80507e3d32807c.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_aee7c6d3e4d611c9d72e",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "原表格和答案B一致；解析中反应式/碳酸根符号留空，依据题面反应物补配平方程式，明确为助手整理解析。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/eb56af054d80507e3d32807c.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_150d77533bdd39123f93",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/eb56af054d80507e3d32807c.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eaa67b5d652ec859428a",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7b3002c8cd4f69ea191b",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "题干带变考法和表头，旧脚本匹配失败；题干、四行实验方案与答案C对齐，未改内容。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/4b4ebce8e11cf97ed26b882b.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9b201999b201fb0d1324",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1c458ecbf6c58f2c491b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d6444206b231146c086b",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8aa0e2d442b9b6666349",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_00185083e861d982a8a9",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/9d63fc3a11a80ec95a5ac50a.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f3a54969aeaa2b3ea3be",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a6377f28fa3cfaffca7e",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/79bfca6a0952842f62c12d12.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2832ea00a121c042aea7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/cd78892134369eb48067edec.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1efaedd45feabe3fd086",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/bc815c9dc25e6e792db02a17.html",
+      "source_question_number": "4",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ec302e321b3b6ef89dc9",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "选项包含Markdown图片路径导致文字比对误报；四图已查看，A向下排空气集CO2、C短管进气、D木炭耗氧均不成立，B催化剂对照成立，保留答案B。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/bc815c9dc25e6e792db02a17.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0c3e49d7d226b7d67d61",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/2d7ca5ff5c6a4d3f313623da.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_7f8e1a0ca57ce3c6c085",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/32f9b8627f819a6f9762db7b.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a4232009ab73b6076dac",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/69ca6986ae59a6e1888edbf3.html",
+      "source_question_number": "7",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_1e8d2e7abeda88d92a6c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/662c564133926fd8ea6ac68a.html",
+      "source_question_number": "11",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5a0fc04533059acf1fc7",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/60065a0001da779b4de90ed2.html",
+      "source_question_number": "13",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_75826b906ff889136b86",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27fe301892657add58190379.html",
+      "source_question_number": "23",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_baad9e78956c29d154e5",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27fe301892657add58190379.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eefed578832b28b59e35",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/27fe301892657add58190379.html",
+      "source_question_number": "35",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_d898359c106031fd3bee",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/af578f55d7a95abb9428e49a.html",
+      "source_question_number": "8",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_213dfa22ecb641f181cd",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/af578f55d7a95abb9428e49a.html",
+      "source_question_number": "10",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4de15c68e08c47ff774c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/af578f55d7a95abb9428e49a.html",
+      "source_question_number": "11",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_37cf03fa28e9f6d1c4a5",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/5bf05c1a3a7dcb44c7db8900.html",
+      "source_question_number": "14",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_f235268712505b339c13",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/af578f55d7a95abb9428e49a.html",
+      "source_question_number": "18",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e0c2abf09c18497f40e5",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "源网页为OCR文本，题面已有的是/使/空气规范化可保留；解析存在足/便/隔绝气等错字，做文字规范，不改答案B。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/63e8521cd6a085ca09f76502.html",
+      "source_question_number": "16",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3d1b159c2bda99cdfb97",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/413efda0e03eb36c2b0c79af.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5852f6509432bd824e51",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "1",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_60ab3827b86889a9947d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "2",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_bd6c0982c61f835622ff",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "3",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a0ce3387d60ff79461d0",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "5",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c700359873dda6219d98",
+      "date": "2026-11-29",
+      "status": "assistant_itemwise_reviewed",
+      "note": "变情境标签及表头导致误报；四项实验方案与来源一致，答案BC保留。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/2c8e4b4073d2a40e567518ba.html",
+      "source_question_number": "1",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_e009790ed3d750b5103c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_2d2a75c277b497bd93e6",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "7",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8362866a6be02fbb3fdc",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "8",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_255759e9f9462a11dcba",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "9",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_ad4cabcdb5bdfb8b5265",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "11",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_251896624a7f7d14dfff",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "12",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8fedeaf9010a5e3a609d",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "13",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_a35dbde269c489d72ce9",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "14",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4496b7c368cdf37040c4",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "15",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3978bba59da72f602c75",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "16",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_80d4d36143a6afc48cd2",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "17",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_dbe99860034671ad74f1",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "18",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_6101ab8c677c6662bde0",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_00754bb305872c9053b8",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "20",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_8a703cdae858da7b6de2",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "21",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_eec0eebdd52b7afb16ab",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "22",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_4a300c6b15f98013c412",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "23",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_c8133014a4856330d7c9",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "24",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9f453a2579e2395b9013",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "25",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_da5cf935f94c1b52a612",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "26",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_3a804008ee7f27fec5de",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "27",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_5eb742ec47b910dcf7e0",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "28",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_98760881afa88a7a1672",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "29",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0cdabc37d3c0565b9063",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/99c283f0129f277ea9d809d1.html",
+      "source_question_number": "30",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_0c082decb62c850a9eda",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/f9e0c9be215787afb6302600.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_9f30eb2b4eddee9a5917",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/fddfcd11218368e15c8d35dd.html",
+      "source_question_number": "6",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_88bfc43894632cbc6e7c",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/35915c8fd198a9fa3794216a.html",
+      "source_question_number": "19",
+      "original_pdf_verified": false
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_84b39dab48523f4a42eb",
+      "date": "2026-11-29",
+      "status": "bounded_text_matched",
+      "note": "已按题目边界/表格行或独立编号答案区重新对齐，题面、选项、答案均有对应正文支持。",
+      "answer_changed": false,
+      "source_file": "data/science-data-collection/raw_sources/chemistry_revision_audit/91a9c43d819b34b0da18c2c3.html",
+      "source_question_number": "13",
+      "original_pdf_verified": false
+    }
+  ],
+  "pending_original_pages": [
+    {
+      "id": "chemistry:EXPLAINED_POOL_fe846440cd6b6ddd5416",
+      "review": {
+        "date": "2026-11-29",
+        "status": "pending_original_page",
+        "note": "公开正文可支持当前题目，但尚缺可核对公式/原措辞的原卷页，保留待核标记。",
+        "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+        "source_snapshot": {
+          "path": "raw_sources/chemistry_revision_audit/2be1012c97b50ec18e6bc8a5.html",
+          "sha256": "2be1012c97b50ec18e6bc8a5171fa95a621b7129e98cecc856da18bb8308b0a1"
+        },
+        "source_question_number": "12",
+        "paper_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网",
+        "original_document": null,
+        "manual_repair_history": true,
+        "independent_expert_verified": false
+      }
+    },
+    {
+      "id": "chemistry:EXPLAINED_POOL_85e78e254a453229452c",
+      "review": {
+        "date": "2026-11-29",
+        "status": "pending_original_page",
+        "note": "公开正文可支持当前题目，但尚缺可核对公式/原措辞的原卷页，保留待核标记。",
+        "source_url": "https://www.yeyulingfeng.com/wendang/91339940.html",
+        "source_snapshot": {
+          "path": "raw_sources/chemistry_revision_audit/2be1012c97b50ec18e6bc8a5.html",
+          "sha256": "2be1012c97b50ec18e6bc8a5171fa95a621b7129e98cecc856da18bb8308b0a1"
+        },
+        "source_question_number": "25",
+        "paper_name": "人教2026版《暑假培优讲义》第12讲原子结构（二）（暑假培优讲义）（解析版）_26秋初中教辅资料_26秋初中《暑假预习》_学科网上好课2026年9年级《暑假培优讲义》化学（人教版）下载 - 夜雨聆风学习网",
+        "original_document": null,
+        "manual_repair_history": true,
+        "independent_expert_verified": false
+      }
+    }
+  ]
+}

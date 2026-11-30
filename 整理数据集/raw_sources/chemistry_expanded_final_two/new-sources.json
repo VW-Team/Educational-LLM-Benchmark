@@ -1,0 +1,22 @@
+[
+  {
+    "key": "xuehai",
+    "url": "https://doc.xuehai.net/b5438b90d644df62ec23a6b36.html",
+    "finding": "同题四选项集合相同，但A/C顺序与现有题相反，不能直接以此页标现版原卷已核验。",
+    "error": "HTTPSConnectionPool(host='doc.xuehai.net', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+    "key": "hxzxs",
+    "url": "https://m.hxzxs.cn/view-857-1.html",
+    "finding": "相同计算原理，四个干扰项与现版不同，仅为概念佐证。",
+    "size": 27213,
+    "snapshot": "hxzxs.html"
+  },
+  {
+    "key": "jyeoo",
+    "url": "https://www.jyeoo.com/sj/3cdd981d-b1d2-4a0e-9bf5-eba0bd887119",
+    "finding": "原子质量比同题，但选项A/C换序；须保留版本区分。",
+    "size": 78087,
+    "snapshot": "jyeoo.html"
+  }
+]
