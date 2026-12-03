@@ -1,6 +1,6 @@
 {
   "name": "初中理科数据集",
-  "version": "science-data-collection-3000-2026-11-30",
+  "version": "science-data-collection-3000-2026-12-03",
   "template": "题目数据集 JSON 收集模板（10 个顶层字段）",
   "data_file": "data/questions.jsonl",
   "item_count": 3000,
@@ -20,7 +20,7 @@
   "original_files": 1473,
   "active_source_files": 1071,
   "file_sha256": {
-    "README.md": "20ce90900e6e27414bc0e287c7776984a066915fbd4c8ed2d0f910b3e7ff6435",
+    "README.md": "ddc7ec1aec62ea71d2205660fba3f809d3177abcb0b8649706bb768229cf1a59",
     "assets/009bdb1aab5b14fad5ca9636a6bc8d89c82ccd8ced128a1d68ea55bfc9c27d06.png": "009bdb1aab5b14fad5ca9636a6bc8d89c82ccd8ced128a1d68ea55bfc9c27d06",
     "assets/0130b33d1be805510d637dccfe8fbe5045910811631617d1fe2728b2db963d70.png": "0130b33d1be805510d637dccfe8fbe5045910811631617d1fe2728b2db963d70",
     "assets/01750e49e7f8789a144068411aec2eeb9881a05e09b5885ec4269de9f28e5b1c.png": "01750e49e7f8789a144068411aec2eeb9881a05e09b5885ec4269de9f28e5b1c",
@@ -970,7 +970,7 @@
     "assets/ff0db3f99aef7a76af8d7b706b00f6cddc520f4292d373b410b6e3bee200ff90.png": "ff0db3f99aef7a76af8d7b706b00f6cddc520f4292d373b410b6e3bee200ff90",
     "assets/ff60807521e26b7fbb7ff56593c61bee2c4c320d342727cdc43a6f48f311e2ad.png": "ff60807521e26b7fbb7ff56593c61bee2c4c320d342727cdc43a6f48f311e2ad",
     "assets/ff6d8ff571efc7571441242f330c1f2b8fcab7e51cdf98a58aae4453aa3276be.png": "ff6d8ff571efc7571441242f330c1f2b8fcab7e51cdf98a58aae4453aa3276be",
-    "data/questions.jsonl": "55925465db6949edb79bf110b9cd0fc646a483ee340154aa313520c98e0610a2",
+    "data/questions.jsonl": "0ee3290037215a66b2c30c9b79adefca252630a00103fc0a8ee26be9afa52350",
     "explanation_assets/023224d9af4ac1520d332267d071305128d91ed781f89e9a5571a8ea5fe1328b.png": "023224d9af4ac1520d332267d071305128d91ed781f89e9a5571a8ea5fe1328b",
     "explanation_assets/028256c59dc1075dd379a2e64c7fbd565152881fdec88ce6a4415521c54c73e1.png": "028256c59dc1075dd379a2e64c7fbd565152881fdec88ce6a4415521c54c73e1",
     "explanation_assets/03c24a9890c95ac406a00cf27231a7bee2ed1b48b71a9e20d0d0b606c475d0d4.png": "03c24a9890c95ac406a00cf27231a7bee2ed1b48b71a9e20d0d0b606c475d0d4",
@@ -2819,8 +2819,32 @@
     "raw_sources/physics_originals/越来越宽的信息之路（基础练）（解析版）__af853066ba2b.docx": "af853066ba2b264268e04ab8a8e90c164033a768770d57acf118dce9b12f9606",
     "raw_sources/physics_originals/越来越快的信息之路（重点练）（解析版）__c7070023bf04.docx": "c7070023bf04a86ff3dafcae7234f69412c5210a5215e94031111336dc6f93ff",
     "raw_sources/physics_originals/阶段性测试一（第一次月考）-2022-2023学年八年级物理上学期期中期__5849edee8c61.docx": "5849edee8c61584ce719a87fa975a89ac10d9a008592e8aca70167d8a060c9fb",
-    "raw_sources/physics_originals/阶段性测试二（第二次月考期中测试）-2022-2023学年八年级物理上学__fb5475d1277b.docx": "fb5475d1277beb37dbd148d50b2e93118441212abff101c830590207f8ea81dc"
+    "raw_sources/physics_originals/阶段性测试二（第二次月考期中测试）-2022-2023学年八年级物理上学__fb5475d1277b.docx": "fb5475d1277beb37dbd148d50b2e93118441212abff101c830590207f8ea81dc",
+    "raw_sources/symbol_image_transcription_20261203.json": "b0c94d4523e9b1e10c19373c2731725f0916e304563a5040db803086b588e695"
   },
   "evaluation_excluded_by_subject": {},
-  "revision": "2026-11-30-final-item-audit"
+  "revision": "2026-11-30-final-item-audit",
+  "local_symbol_image_transcription": {
+    "base_commit": "3cb62ac637c8a2ee95a28aad370345c045856b2a",
+    "date": "2026-12-03",
+    "items": [
+      "physics:w3-phy-0010",
+      "physics:w3-phy-0039",
+      "physics:w3-phy-0103",
+      "physics:w3-phy-0292",
+      "physics:w3-phy-0357",
+      "physics:w3-phy-0664",
+      "physics:w3-phy-1071"
+    ],
+    "replaced_inline_image_references": 57,
+    "image_references_by_field": {
+      "题干": 13,
+      "选项": 15,
+      "解析": 29
+    },
+    "fully_text_items": [
+      "physics:w3-phy-0103",
+      "physics:w3-phy-0664"
+    ]
+  }
 }

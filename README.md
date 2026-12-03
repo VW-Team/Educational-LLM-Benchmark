@@ -17,3 +17,5 @@
 - 顶层 `grade` 优先采用 `meta_data.exam.grade` 记录的试卷或来源资料年级，来源未注明年级时使用 `meta_data.extensions.curriculum_grade` 的教学内容年级。教材内容年级与试卷年级可以不同，来源未注明时，`meta_data.exam.grade` 保留为 `null`。
 - `meta_data.extensions.content_hash` 是题面指纹。按 `extensions.assets` 的数组顺序取作答图文件的 SHA-256，组成 `[question, choices, [图像 SHA-256, …]]`。使用 Python `json.dumps(payload, ensure_ascii=False, sort_keys=True, separators=(", ", ": "))` 序列化，按 UTF-8 编码后计算小写 SHA-256 十六进制值。无作答图时第三项为 `[]`，答案和解析不参与计算。
 - `manifest.json` 记录题量及包内其他文件的 SHA-256 校验值。
+
+2026-12-03 修订了 7 道物理题，将题干、选项和解析中的 57 处符号图片引用转为文字。使用 L1、S2、R1 等编号及 ^ 幂次写法。0103、0664 为纯文字题，其余 5 题保留必要示意图。逐题记录见 [修订记录](raw_sources/symbol_image_transcription_20261203.json)。

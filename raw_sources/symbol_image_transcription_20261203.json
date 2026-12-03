@@ -1,0 +1,151 @@
+{
+  "base_commit": "3cb62ac637c8a2ee95a28aad370345c045856b2a",
+  "changes": [
+    {
+      "id": "physics:w3-phy-0010",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [
+        "assets/2f2fa7c1add833b5fe8e2dd01b36095e7b23d3e34ebfc200b15a5cd70ee503d9.png"
+      ],
+      "answer": [
+        "B"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/6a004b9cb37c1f85a472fb3fec9a674cdc8745ce496fc792e2dcf3f45ff5514b.png": "L₁",
+          "assets/ede6b96cb845229f96335246a11f1a7eb41729bcd34be195b1fd79f287cf663d.png": "L₂",
+          "assets/0e23378731bdef203770e54457efbfcdc00665ad0a91f763cd03e83a97ff1267.png": "是",
+          "explanation_assets/c36e43d0fee2fea20088d910a7635181ada5d4875397e1a10197497c303409e6.png": "的",
+          "explanation_assets/67431ea6b2884c7a18f8852f8dd359a827268de4359d89a2f845723e6a15de0f.png": "L₁",
+          "explanation_assets/9120befc3ecfd7deb997e230fcf957c1fc91d0ae770eefb91fbfeea773207ec9.png": "L₂"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-0039",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [
+        "assets/8ac1bea5d8324741dca47755120fbf926f4954f318b4183eb2d2554af21e8f90.png"
+      ],
+      "answer": [
+        "B"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/93d7504deef31b10217eb105659feecf0652be9ff9812cb84a7d02ea816620d2.png": "1/4",
+          "assets/daec78b12aa18f298440fc726c2d5885d4a2ca6e620521448864d1e1e564be5a.png": "x = 0.26 m",
+          "assets/c8870b50a13b1cac35cfe9652dd609adf703b4baab3701428329953d684ab6b0.png": "x = 0.30 m",
+          "explanation_assets/1c786dc985a24bc29cd5df1c5fd13b92c07f35ec5bb10103c9bc9c4b8a75567d.png": "1/4",
+          "explanation_assets/08fc132b81e38f704b539fd4c9d3313cfd7380e0ccdad752481ce06eb6199a5e.png": "x = 0.26 m",
+          "explanation_assets/4d91bb3265f1e3be69a3b31c398d675e6c07ff586f3afaad6ac659349ffed8c5.png": "p = F/S₁ = 6 N ÷ 0.16 m² = 37.5 Pa",
+          "explanation_assets/cfd0954fafb515dcbac972b0ad84bf27c2fe3a84afe374abdba80e50d0e5b3b3.png": "x = 0.30 m"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-0103",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [],
+      "answer": [
+        "B"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/c918a0d4985527f77114ed1a50f8311d6d6da2136409b07586417aac9cf03f38.png": "1 m = 10³ mm",
+          "assets/820bb182e3c82c589c449570a7c88b86204822682d285ecf88244db0475d2452.png": "1 t = 10³ g",
+          "assets/8fea35438053f0176ad6695531a9534255290d32466150edc46ba507f2c913fd.png": "1 A = 10⁶ μA",
+          "assets/bcb4b6dd696afa750422685a2fbebd357b12824d42afde07efe11589f80a65d2.png": "1 kW·h = 3.6 × 10⁶ J",
+          "explanation_assets/b49cd4bcbf76c5a45f9a1b0bf09c61ba11b0142660f078d226a8c3fd6e0723ff.png": "见文字解析",
+          "explanation_assets/db2770760ccb5185df19fa64faa29088a4b0eca2357bf987b02e44027f462fca.png": "见文字解析",
+          "explanation_assets/57ca548653b981c3c2b6d7ed1e630d6d089ac1c52d0cf064e2a9af2a4e878dd2.png": "见文字解析",
+          "explanation_assets/cb0c620aa284d78b6aa0d83ef09b0e7f0c03e3f0f1185b01b69e3d8d304f5c1e.png": "见文字解析",
+          "explanation_assets/cf4b21bfda5a13344d0d793fe03707fa991cdfccdcaf5664379cb6a41f8b8e10.png": "见文字解析"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-0292",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [
+        "assets/a31c40ab113eeef28f34ac44dc8f94a2f20a2cc889a0901c57f2dbe0b9fbfcbb.png"
+      ],
+      "answer": [
+        "C"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/66b300ae2434d4b18f3b596ebcc6c71272c113daa7da616bce2eb8ebf7fa56a1.png": "S₂",
+          "assets/63ad8d790fef735bec3c0ed3dfb0a98c015d3c57254e90859ed8bd587730eed9.png": "S₁",
+          "explanation_assets/f0b473f03300e4d4a90b96e4c50a8ca32b217310071c0e8674b35fc0108bfd7a.png": "S₁",
+          "explanation_assets/d3ff92d038d6777635eb93cbee8991801a8e580e7f95b565f7b00047e199dccc.png": "S₂"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-0357",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [
+        "assets/6fbe26ec437a67dcaf98d1312cd6dbd72df3d1fe46b38c773676f6e342bd5817.png"
+      ],
+      "answer": [
+        "D"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/8ccd9d977ae339e8d45302a1c841c5cf6981ce518f1e2bd3b8acb33b379e05cb.png": "R₁",
+          "assets/0424b83832c5cc9a930f8e17a4f322ad7693e1523121920aaabdf364cf67b9b0.png": "R₂"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-0664",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [],
+      "answer": [
+        "B"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/0fbcb5adcb80cd16d255b86a57189ba5c2e6d97353864d3783a9a444475af288.png": "ρ甲∶ρ乙 = 2∶1",
+          "assets/ec2f8f20ff90750a5d53870a52506f9d572ceed79996b9cba9fddb9029d3f7b7.png": "V甲∶V乙 = 1∶3",
+          "assets/c064d8a4e875d7bd8e666c1c58ac1f4f939a99e468670ca29fc026080222c9a9.png": "G甲∶G乙",
+          "explanation_assets/495dbdbef93d1c46262008fae9197250e6a3cd5e20ad32c6ee9c41c6f623dcab.png": "m甲/m乙 = (ρ甲 × V甲)/(ρ乙 × V乙) = (2 × 1)/(1 × 3) = 2/3",
+          "explanation_assets/9c1207babee1151d54197f1f3c2c2396a74c88fa8b3d80085becc368460ce2e5.png": "G甲/G乙 = (m甲 × g)/(m乙 × g) = 2/3"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    },
+    {
+      "id": "physics:w3-phy-1071",
+      "action": "符号及公式图片转文字，更新作答图引用与题面指纹",
+      "retained_question_images": [
+        "assets/15525c57adc141f162bd24ebc1dc8ee885c6716e9307676ccd3cdaf826e14421.png"
+      ],
+      "answer": [
+        "B"
+      ],
+      "evidence": {
+        "date": "2026-12-03",
+        "replaced_asset_text": {
+          "assets/23e1a0245ba0df7805f22fe2a2ab1161eb8f7ff6830b41d9331742895ef8c955.png": "a",
+          "assets/59d598effaf90013d99086df26d72fc92909920c780bb2073ac053a9105f5931.png": "B",
+          "assets/4c47cb3fd75c51d4c7677733933a33e36909b1d5d2bb3ffeeae5dd8afc6cd9f9.png": "b",
+          "explanation_assets/eb6faeac3a665789597f1ae6bcad77e1933118b49c556b6937abba55e5e3f866.png": "a",
+          "explanation_assets/d5238b3df6011c9dcba4389d6120c4a1be9b9e5af45ad10cc7cf1cc3f8ea91c8.png": "b"
+        },
+        "display_notation": "ASCII digit identifiers and ^ powers for font compatibility"
+      }
+    }
+  ]
+}
