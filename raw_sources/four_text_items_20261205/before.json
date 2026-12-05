@@ -1,0 +1,1408 @@
+[
+  {
+    "question_type": "single_choice",
+    "question": "我国古代四大发明对世界文明发展做出了重要贡献，其中利用磁性材料特性的是（    ）",
+    "img_url": "assets/f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43.png",
+    "choices": {
+      "A": "![选项 A 图](assets/f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43.png)指南针",
+      "B": "![选项 B 图](assets/4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa.png)火药",
+      "C": "![选项 C 图](assets/ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0.png)造纸术",
+      "D": "![选项 D 图](assets/78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260.png)印刷术"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "物理",
+    "source": "海南省2022年初中学业水平考试物理 ｜ 题号 2",
+    "source_url": "http://ea.hainan.gov.cn/ywdt/mtpj/202206/t20220628_3219112.html",
+    "meta_data": {
+      "id": "physics:w3-phy-0002",
+      "year": 2022,
+      "paper_name": "海南省2022年初中学业水平考试物理",
+      "question_number": "2",
+      "knowledge_points": [
+        "磁体与磁极",
+        "地磁场"
+      ],
+      "explanation": "【解析】\n【详解】指南针的本质是小磁针，能够在地磁场的作用下指示南北方向，利用的是磁性材料特性。而火药、造纸术、印刷术与磁现象无关，故BCD不符合题意，A符合题意。\n故选A。",
+      "img_urls": [
+        "assets/f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43.png",
+        "assets/4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa.png",
+        "assets/ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0.png",
+        "assets/78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260.png"
+      ],
+      "explanation_img_urls": [],
+      "schema_version": "1.0.0",
+      "source": {
+        "name": "海南省考试局",
+        "type": "official",
+        "url": "http://ea.hainan.gov.cn/ywdt/mtpj/202206/t20220628_3219112.html",
+        "file_path": "raw_sources/physics_originals/SRC-PHY-001_2022海南中考物理.pdf",
+        "page_numbers": [
+          1
+        ],
+        "original_question_id": null,
+        "collected_at": null,
+        "license": null,
+        "attribution": null,
+        "resource_name": "海南省2022年初中学业水平考试物理"
+      },
+      "exam": {
+        "name": "海南省2022年初中学业水平考试物理",
+        "year": 2022,
+        "date": null,
+        "exam_type": "zhongkao",
+        "paper_code": null,
+        "paper_version": null,
+        "province": "海南省",
+        "city": null,
+        "region": "海南省",
+        "education_stage": "初中",
+        "grade": null,
+        "subject": "物理",
+        "curriculum_standard": null,
+        "textbook_version": null,
+        "language": "zh-CN",
+        "session": null,
+        "duration_minutes": 60,
+        "total_score": 100
+      },
+      "position": {
+        "section": "一、选择题",
+        "question_number": "2",
+        "subquestion_number": null,
+        "parent_id": null,
+        "group_id": null
+      },
+      "content": {
+        "knowledge_points": [
+          "磁体与磁极",
+          "地磁场"
+        ],
+        "competencies": [],
+        "difficulty": "L2",
+        "difficulty_basis": "按题目任务需求规则分级，未用学生答对率或 IRT 标定。",
+        "score": 3,
+        "estimated_time_seconds": null,
+        "tags": [
+          "电与磁",
+          "磁现象 磁场"
+        ]
+      },
+      "answer": {
+        "explanation": "【解析】\n【详解】指南针的本质是小磁针，能够在地磁场的作用下指示南北方向，利用的是磁性材料特性。而火药、造纸术、印刷术与磁现象无关，故BCD不符合题意，A符合题意。\n故选A。",
+        "answer_source": "原资料所附答案",
+        "scoring_rubric": null,
+        "answer_slots": []
+      },
+      "assets": [
+        {
+          "asset_id": "physics:w3-phy-0002-q-1",
+          "path": "assets/f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "A",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0002-q-2",
+          "path": "assets/4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "B",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0002-q-3",
+          "path": "assets/ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "C",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0002-q-4",
+          "path": "assets/78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "D",
+          "caption": null,
+          "alt_text": null
+        }
+      ],
+      "quality": {
+        "status": "source_checked",
+        "transcription_method": "import",
+        "has_ocr": null,
+        "ocr_confidence": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "issues": []
+      },
+      "extensions": {
+        "schema_version": "junior_science.evaluation.v1",
+        "subject": "physics",
+        "answer_provenance": {
+          "type": "source_document_answer",
+          "locator": {
+            "source_collection": "purchased_local_collection",
+            "source_file": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+            "source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+            "original_qno": "2",
+            "dataset_orig_no": "2",
+            "source_answer": "A",
+            "extraction_method": "docx_xml",
+            "match_method": "audited_same_exam_original_number_stem_and_options",
+            "question_similarity": null,
+            "option_similarities": null,
+            "combined_similarity": null,
+            "source_paragraph_start": 13,
+            "source_paragraph_end_exclusive": 16,
+            "formula_count": 0,
+            "candidate_status": "extracted",
+            "source_conclusion_answers": [],
+            "audit_id": "physics_explanation_import_20261105/phy-0002",
+            "status": "source_extracted",
+            "requires_review": false,
+            "original_document_available": true,
+            "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx"
+          },
+          "method": "audited_same_exam_original_number_stem_and_options"
+        },
+        "source_id": "SRC-PHY-001",
+        "source_type": "official_exam",
+        "paper_id": "paper_c0a6855411c242bb64c7",
+        "source_locator": {
+          "file": "[官网] 海南省2022年初中学业水平考试物理",
+          "page": null,
+          "raw_file_sha256": null,
+          "notes": "",
+          "explanation_source_file": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "explanation_source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+          "question_paragraph_start": 9,
+          "question_paragraph_end_exclusive": 12,
+          "question_xml_source_file": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "question_xml_source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+          "original_document_available": true,
+          "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx"
+        },
+        "assets": [
+          {
+            "legacy_token": "[[IMG1]]",
+            "order": 1,
+            "sha256": "f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43",
+            "placement": "inline",
+            "source_sha256": "f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.A",
+            "asset_id": "physics:w3-phy-0002-q-1",
+            "path": "assets/f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43.png",
+            "exists": true,
+            "expected_sha256": "f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43",
+            "docx_media_member_name": "image2.png"
+          },
+          {
+            "legacy_token": "[[IMG2]]",
+            "order": 2,
+            "sha256": "4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa",
+            "placement": "inline",
+            "source_sha256": "4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.B",
+            "asset_id": "physics:w3-phy-0002-q-2",
+            "path": "assets/4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa.png",
+            "exists": true,
+            "expected_sha256": "4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa",
+            "docx_media_member_name": "image3.png"
+          },
+          {
+            "legacy_token": "[[IMG3]]",
+            "order": 3,
+            "sha256": "ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0",
+            "placement": "inline",
+            "source_sha256": "ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.C",
+            "asset_id": "physics:w3-phy-0002-q-3",
+            "path": "assets/ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0.png",
+            "exists": true,
+            "expected_sha256": "ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0",
+            "docx_media_member_name": "image4.png"
+          },
+          {
+            "legacy_token": "[[IMG4]]",
+            "order": 4,
+            "sha256": "78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260",
+            "placement": "inline",
+            "source_sha256": "78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.D",
+            "asset_id": "physics:w3-phy-0002-q-4",
+            "path": "assets/78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260.png",
+            "exists": true,
+            "expected_sha256": "78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260",
+            "docx_media_member_name": "image5.png"
+          }
+        ],
+        "has_image": true,
+        "image_role": "image_assistive",
+        "image_role_method": "rule_based_image_dependency",
+        "shared_material": "",
+        "region": "海南省",
+        "domain": "电与磁",
+        "topic": "磁现象 磁场",
+        "cognitive_level": "应用推理",
+        "difficulty": {
+          "value": "L2",
+          "method": "subject_task_demand_surface_rule_v1_not_student_calibrated",
+          "evidence": [],
+          "calibration": "no_student_response_or_IRT"
+        },
+        "paper_group": "paper_c0a6855411c242bb64c7",
+        "dedup_group": "exact-v1-6554f9bf14a5fea8f912392b",
+        "split": null,
+        "extraction_method": "source_aligned_mechanical_extraction",
+        "risk_flags": [],
+        "rubric": null,
+        "content_hash": "9eed81a29a9893c2d5ef7568b9bd769a4d12c043fa153caeee58dede5cb633e4",
+        "answer_index": 0,
+        "explanation_schema_version": "physics.explanation.v1",
+        "explanation_format": "text_latex_inline_images_v1",
+        "explanation_assets": [],
+        "explanation_provenance": {
+          "source_collection": "purchased_local_collection",
+          "source_file": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+          "original_qno": "2",
+          "dataset_orig_no": "2",
+          "source_answer": "A",
+          "extraction_method": "docx_xml",
+          "match_method": "audited_same_exam_original_number_stem_and_options",
+          "question_similarity": null,
+          "option_similarities": null,
+          "combined_similarity": null,
+          "source_paragraph_start": 13,
+          "source_paragraph_end_exclusive": 16,
+          "formula_count": 0,
+          "candidate_status": "extracted",
+          "source_conclusion_answers": [],
+          "audit_id": "physics_explanation_import_20261105/phy-0002",
+          "status": "source_extracted",
+          "requires_review": false
+        },
+        "paper_group_method": "explanation_source_file_sha256",
+        "dedup_method": "exact_stem_options_assets_v1_not_semantic_dedup",
+        "source_verification": {
+          "checked_date": "2026-11-09",
+          "independent_expert_solution_verified": false,
+          "status": "local_source_fields_matched",
+          "source_kind": "local_original_docx",
+          "source_file": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "source_sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+          "checks": {
+            "source_hash": true,
+            "stem_source_match": true,
+            "options_source_match": true,
+            "question_image_source_sequence": true,
+            "answer_source_match": true,
+            "explanation_images_source_match": true,
+            "explanation_source_text_match": true
+          },
+          "image_check": "source_media_binding_checked",
+          "original_document_available": true,
+          "current_local_archive_check": {
+            "status": "file_and_sha256_matched",
+            "file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+            "sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+            "scope": "file_identity_only_not_full_content_verification"
+          }
+        },
+        "asset_sha256": {
+          "physics:w3-phy-0002-q-1": "f8bbf42bfc00554601ac392b4df1f6d24465fad6ad213d86a14994bb69b0dc43",
+          "physics:w3-phy-0002-q-2": "4a0b49ce280e93151128e355edc950e54182bd48bb429c0a81c67d67945267fa",
+          "physics:w3-phy-0002-q-3": "ab503c761713e8e08dab03cb9f7f51a185cd2ca855b4df9cefc824ca66ad82b0",
+          "physics:w3-phy-0002-q-4": "78dbb313c218e552d1683cdf0231f36d1200a2b71918333f4dcbc80d92e4d260"
+        },
+        "source_archive": {
+          "collection": "人教版初中物理试卷合集",
+          "path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "sha256": "20709aa2085f10afbfc88cfcce2bad196aadb40cb7c8e5e3e2f79733780ae457",
+          "question_paragraph_range": [
+            9,
+            12
+          ],
+          "explanation_paragraph_range": [
+            13,
+            16
+          ],
+          "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx"
+        },
+        "additional_sources": [
+          {
+            "name": "人教版初中物理试卷合集（个人购买）",
+            "type": "document",
+            "url": null,
+            "file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+            "page_numbers": [],
+            "original_question_id": null,
+            "collected_at": null,
+            "license": null,
+            "attribution": null
+          }
+        ],
+        "resource_name": "海南省2022年初中学业水平考试物理",
+        "resource_locator": {
+          "name": "海南省2022年初中学业水平考试物理",
+          "question_number": "2",
+          "file_path": "raw_sources/physics_originals/精品解析：2022年海南省中考物理试题（解析版）__20709aa2085f.docx",
+          "url": "http://ea.hainan.gov.cn/ywdt/mtpj/202206/t20220628_3219112.html",
+          "question_number_basis": "collected_document_question_number"
+        },
+        "curriculum_grade": "九年级"
+      }
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "如图所示的科学家中，其名字被命名为“力”的单位的是（　　）",
+    "img_url": "assets/180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151.png",
+    "choices": {
+      "A": "![选项 A 图](assets/180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151.png)牛顿",
+      "B": "![选项 B 图](assets/7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8.png)法拉第",
+      "C": "![选项 C 图](assets/61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0.png)伽利略",
+      "D": "![选项 D 图](assets/e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d.png)欧姆"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "物理",
+    "source": "精品解析：2022年四川省凉山州中考物理试题（解析版） ｜ 题号 1",
+    "source_url": null,
+    "meta_data": {
+      "id": "physics:w3-phy-0084",
+      "year": 2022,
+      "paper_name": "精品解析：2022年四川省凉山州中考物理试题（解析版）",
+      "question_number": "1",
+      "knowledge_points": [
+        "电磁感应现象"
+      ],
+      "explanation": "【解析】\n【详解】力的单位是牛顿，是以英国科学家牛顿的名字命名的。\n故选A。",
+      "img_urls": [
+        "assets/180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151.png",
+        "assets/7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8.png",
+        "assets/61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0.png",
+        "assets/e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d.png"
+      ],
+      "explanation_img_urls": [],
+      "schema_version": "1.0.0",
+      "source": {
+        "name": "人教版初中物理试卷合集（个人购买）",
+        "type": "document",
+        "url": null,
+        "file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+        "page_numbers": [],
+        "original_question_id": null,
+        "collected_at": null,
+        "license": null,
+        "attribution": null,
+        "resource_name": "精品解析：2022年四川省凉山州中考物理试题（解析版）"
+      },
+      "exam": {
+        "name": "精品解析：2022年四川省凉山州中考物理试题（解析版）",
+        "year": 2022,
+        "date": null,
+        "exam_type": "zhongkao",
+        "paper_code": null,
+        "paper_version": null,
+        "province": "四川省",
+        "city": null,
+        "region": "四川省凉山州",
+        "education_stage": "初中",
+        "grade": null,
+        "subject": "物理",
+        "curriculum_standard": null,
+        "textbook_version": null,
+        "language": "zh-CN",
+        "session": null,
+        "duration_minutes": null,
+        "total_score": null
+      },
+      "position": {
+        "section": null,
+        "question_number": "1",
+        "subquestion_number": null,
+        "parent_id": null,
+        "group_id": null
+      },
+      "content": {
+        "knowledge_points": [
+          "电磁感应现象"
+        ],
+        "competencies": [],
+        "difficulty": "L2",
+        "difficulty_basis": "按题目任务需求规则分级，未用学生答对率或 IRT 标定。",
+        "score": null,
+        "estimated_time_seconds": null,
+        "tags": [
+          "电与磁",
+          "磁生电"
+        ]
+      },
+      "answer": {
+        "explanation": "【解析】\n【详解】力的单位是牛顿，是以英国科学家牛顿的名字命名的。\n故选A。",
+        "answer_source": "原资料所附答案",
+        "scoring_rubric": null,
+        "answer_slots": []
+      },
+      "assets": [
+        {
+          "asset_id": "physics:w3-phy-0084-q-1",
+          "path": "assets/180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "A",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0084-q-2",
+          "path": "assets/7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "B",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0084-q-3",
+          "path": "assets/61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "C",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0084-q-4",
+          "path": "assets/e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "D",
+          "caption": null,
+          "alt_text": null
+        }
+      ],
+      "quality": {
+        "status": "source_checked",
+        "transcription_method": "import",
+        "has_ocr": null,
+        "ocr_confidence": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "issues": []
+      },
+      "extensions": {
+        "schema_version": "junior_science.evaluation.v1",
+        "subject": "physics",
+        "answer_provenance": {
+          "type": "source_document_answer",
+          "locator": {
+            "source_collection": "purchased_local_collection",
+            "source_file": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+            "source_sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+            "original_qno": "1",
+            "dataset_orig_no": "1",
+            "source_answer": "A",
+            "extraction_method": "docx_xml",
+            "match_method": "source_file+question_prefix+full_question_and_options",
+            "question_similarity": 1.0,
+            "option_similarities": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combined_similarity": 1.0,
+            "source_paragraph_start": 6,
+            "source_paragraph_end_exclusive": 9,
+            "formula_count": 0,
+            "candidate_status": "extracted",
+            "source_conclusion_answers": [],
+            "audit_id": "physics_explanation_import_20261105/phy-0084",
+            "status": "source_extracted",
+            "requires_review": false,
+            "original_document_available": true,
+            "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx"
+          },
+          "method": "source_file+question_prefix+full_question_and_options"
+        },
+        "source_id": "SRC-TXT-001",
+        "source_type": "local_collection",
+        "paper_id": "paper_f61e9391573f82cc9431",
+        "source_locator": {
+          "file": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "page": null,
+          "raw_file_sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+          "notes": "",
+          "question_paragraph_start": 2,
+          "question_paragraph_end_exclusive": 5,
+          "question_xml_source_file": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "question_xml_source_sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+          "original_document_available": true,
+          "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx"
+        },
+        "assets": [
+          {
+            "legacy_token": "[[IMG1]]",
+            "order": 1,
+            "sha256": "180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151",
+            "placement": "inline",
+            "source_sha256": "180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.A",
+            "asset_id": "physics:w3-phy-0084-q-1",
+            "path": "assets/180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151.png",
+            "exists": true,
+            "expected_sha256": "180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151",
+            "docx_media_member_name": "image2.png"
+          },
+          {
+            "legacy_token": "[[IMG2]]",
+            "order": 2,
+            "sha256": "7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8",
+            "placement": "inline",
+            "source_sha256": "7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.B",
+            "asset_id": "physics:w3-phy-0084-q-2",
+            "path": "assets/7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8.png",
+            "exists": true,
+            "expected_sha256": "7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8",
+            "docx_media_member_name": "image3.png"
+          },
+          {
+            "legacy_token": "[[IMG3]]",
+            "order": 3,
+            "sha256": "61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0",
+            "placement": "inline",
+            "source_sha256": "61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.C",
+            "asset_id": "physics:w3-phy-0084-q-3",
+            "path": "assets/61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0.png",
+            "exists": true,
+            "expected_sha256": "61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0",
+            "docx_media_member_name": "image4.png"
+          },
+          {
+            "legacy_token": "[[IMG4]]",
+            "order": 4,
+            "sha256": "e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d",
+            "placement": "inline",
+            "source_sha256": "e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.D",
+            "asset_id": "physics:w3-phy-0084-q-4",
+            "path": "assets/e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d.png",
+            "exists": true,
+            "expected_sha256": "e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d",
+            "docx_media_member_name": "image5.png"
+          }
+        ],
+        "has_image": true,
+        "image_role": "image_required",
+        "image_role_method": "rule_based_image_dependency",
+        "shared_material": "",
+        "region": "四川省凉山州",
+        "domain": "电与磁",
+        "topic": "磁生电",
+        "cognitive_level": "基础记忆",
+        "difficulty": {
+          "value": "L2",
+          "method": "subject_task_demand_surface_rule_v1_not_student_calibrated",
+          "evidence": [
+            "单位"
+          ],
+          "calibration": "no_student_response_or_IRT"
+        },
+        "paper_group": "paper_f61e9391573f82cc9431",
+        "dedup_group": "exact-v1-1e70ddd6bcea5e5436467aeb",
+        "split": null,
+        "extraction_method": "source_aligned_mechanical_extraction",
+        "risk_flags": [],
+        "rubric": null,
+        "content_hash": "c88f94fee72c7a47b8841b09e9bef3c083848feabacf3bcceee8a8d4c5cd8e33",
+        "answer_index": 0,
+        "explanation_schema_version": "physics.explanation.v1",
+        "explanation_format": "text_latex_inline_images_v1",
+        "explanation_assets": [],
+        "explanation_provenance": {
+          "source_collection": "purchased_local_collection",
+          "source_file": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "source_sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+          "original_qno": "1",
+          "dataset_orig_no": "1",
+          "source_answer": "A",
+          "extraction_method": "docx_xml",
+          "match_method": "source_file+question_prefix+full_question_and_options",
+          "question_similarity": 1.0,
+          "option_similarities": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "combined_similarity": 1.0,
+          "source_paragraph_start": 6,
+          "source_paragraph_end_exclusive": 9,
+          "formula_count": 0,
+          "candidate_status": "extracted",
+          "source_conclusion_answers": [],
+          "audit_id": "physics_explanation_import_20261105/phy-0084",
+          "status": "source_extracted",
+          "requires_review": false
+        },
+        "paper_group_method": "explanation_source_file_sha256",
+        "dedup_method": "exact_stem_options_assets_v1_not_semantic_dedup",
+        "source_verification": {
+          "checked_date": "2026-11-09",
+          "independent_expert_solution_verified": false,
+          "status": "local_source_fields_matched",
+          "source_kind": "local_original_docx",
+          "source_file": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "source_sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+          "checks": {
+            "source_hash": true,
+            "stem_source_match": true,
+            "options_source_match": true,
+            "question_image_source_sequence": true,
+            "answer_source_match": true,
+            "explanation_images_source_match": true,
+            "explanation_source_text_match": true
+          },
+          "image_check": "source_media_binding_checked",
+          "original_document_available": true,
+          "current_local_archive_check": {
+            "status": "file_and_sha256_matched",
+            "file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+            "sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+            "scope": "file_identity_only_not_full_content_verification"
+          }
+        },
+        "asset_sha256": {
+          "physics:w3-phy-0084-q-1": "180c80c52c358d8e7e7409be7aae33bc36e83992ec3a629c046616a873954151",
+          "physics:w3-phy-0084-q-2": "7a2c9bd9666f0488f0045e03017f4bd9120db94e87d7866e839892f65dce94f8",
+          "physics:w3-phy-0084-q-3": "61d5df92c3fe862614a22ba7341a17ac161fa2a4f07add665d10a8e4ce8f4ac0",
+          "physics:w3-phy-0084-q-4": "e006b8548c5239e49b741a4a6dd618478a7f16bdaab465e48a75c7a693731a9d"
+        },
+        "source_archive": {
+          "collection": "人教版初中物理试卷合集",
+          "path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "sha256": "ec86a0164fae1ec3965235095702d5aea38dac056d5cd1548a38cf2c90aa6fee",
+          "question_paragraph_range": [
+            2,
+            5
+          ],
+          "explanation_paragraph_range": [
+            6,
+            9
+          ],
+          "packaged_file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx"
+        },
+        "resource_name": "精品解析：2022年四川省凉山州中考物理试题（解析版）",
+        "resource_locator": {
+          "name": "精品解析：2022年四川省凉山州中考物理试题（解析版）",
+          "question_number": "1",
+          "file_path": "raw_sources/physics_originals/精品解析：2022年四川省凉山州中考物理试题（解析版）__ec86a0164fae.docx",
+          "url": null,
+          "question_number_basis": "collected_document_question_number"
+        },
+        "curriculum_grade": "九年级"
+      }
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "（2021·全国九年级期末）在人类探究科学历程中，许多科学家作出了非常重大的贡献，为了纪念他们，常常以他们的名字作为某个物理量的单位。下图所示的四位物理学家中，其名字被用作电流的单位的是（　　）",
+    "img_url": "assets/0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35.png",
+    "choices": {
+      "A": "![选项 A 图](assets/0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35.png)安培",
+      "B": "![选项 B 图](assets/f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623.png)欧姆",
+      "C": "![选项 C 图](assets/c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf.png)焦耳",
+      "D": "![选项 D 图](assets/2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9.png)瓦特"
+    },
+    "answers": [
+      "A"
+    ],
+    "grade": 9,
+    "subject": "物理",
+    "source": "2021年 ｜ 第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版） ｜ 题号 1",
+    "source_url": null,
+    "meta_data": {
+      "id": "physics:w3-phy-0998",
+      "year": 2021,
+      "paper_name": "第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）",
+      "question_number": "1",
+      "knowledge_points": [
+        "电流的单位与换算"
+      ],
+      "explanation": "【详解】\nA．安培是电流的单位，故A正确，符合题意；\nB．欧姆是电阻的单位，故B错误，不符合题意；\nC．焦耳是功的单位，故C错误，不符合题意；\nD．瓦特是功率的单位，故D错误，不符合题意。\n故选A。",
+      "img_urls": [
+        "assets/0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35.png",
+        "assets/f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623.png",
+        "assets/c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf.png",
+        "assets/2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9.png"
+      ],
+      "explanation_img_urls": [],
+      "schema_version": "1.0.0",
+      "source": {
+        "name": "人教版初中物理试卷合集（个人购买）",
+        "type": "document",
+        "url": null,
+        "file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+        "page_numbers": [],
+        "original_question_id": null,
+        "collected_at": null,
+        "license": null,
+        "attribution": null,
+        "resource_name": "第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）"
+      },
+      "exam": {
+        "name": "第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）",
+        "year": 2021,
+        "date": null,
+        "exam_type": null,
+        "paper_code": null,
+        "paper_version": null,
+        "province": null,
+        "city": null,
+        "region": null,
+        "education_stage": "初中",
+        "grade": null,
+        "subject": "物理",
+        "curriculum_standard": null,
+        "textbook_version": "人教版",
+        "language": "zh-CN",
+        "session": null,
+        "duration_minutes": null,
+        "total_score": null
+      },
+      "position": {
+        "section": null,
+        "question_number": "1",
+        "subquestion_number": null,
+        "parent_id": null,
+        "group_id": null
+      },
+      "content": {
+        "knowledge_points": [
+          "电流的单位与换算"
+        ],
+        "competencies": [],
+        "difficulty": "L2",
+        "difficulty_basis": "按题目任务需求规则分级，未用学生答对率或 IRT 标定。",
+        "score": null,
+        "estimated_time_seconds": null,
+        "tags": [
+          "电流和电路",
+          "电流的测量"
+        ]
+      },
+      "answer": {
+        "explanation": "【详解】\nA．安培是电流的单位，故A正确，符合题意；\nB．欧姆是电阻的单位，故B错误，不符合题意；\nC．焦耳是功的单位，故C错误，不符合题意；\nD．瓦特是功率的单位，故D错误，不符合题意。\n故选A。",
+        "answer_source": "原资料所附答案",
+        "scoring_rubric": null,
+        "answer_slots": []
+      },
+      "assets": [
+        {
+          "asset_id": "physics:w3-phy-0998-q-1",
+          "path": "assets/0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "A",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0998-q-2",
+          "path": "assets/f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "B",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0998-q-3",
+          "path": "assets/c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "C",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "physics:w3-phy-0998-q-4",
+          "path": "assets/2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "D",
+          "caption": null,
+          "alt_text": null
+        }
+      ],
+      "quality": {
+        "status": "source_checked",
+        "transcription_method": "import",
+        "has_ocr": null,
+        "ocr_confidence": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "issues": []
+      },
+      "extensions": {
+        "schema_version": "junior_science.evaluation.v1",
+        "subject": "physics",
+        "answer_provenance": {
+          "type": "source_document_answer",
+          "locator": {
+            "source_collection": "purchased_local_collection",
+            "source_file": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+            "source_sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+            "original_qno": "1",
+            "dataset_orig_no": "1",
+            "source_answer": "A",
+            "extraction_method": "docx_xml",
+            "match_method": "source_file+question_prefix+full_question_and_options",
+            "question_similarity": 1.0,
+            "option_similarities": [
+              1.0,
+              1.0,
+              1.0,
+              1.0
+            ],
+            "combined_similarity": 1.0,
+            "source_paragraph_start": 9,
+            "source_paragraph_end_exclusive": 15,
+            "formula_count": 0,
+            "candidate_status": "extracted",
+            "source_conclusion_answers": [],
+            "audit_id": "physics_explanation_import_20261105/phy-0998",
+            "status": "source_extracted",
+            "requires_review": false,
+            "original_document_available": true,
+            "packaged_file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx"
+          },
+          "method": "source_file+question_prefix+full_question_and_options"
+        },
+        "source_id": "SRC-TXT-001",
+        "source_type": "local_collection",
+        "paper_id": "paper_aab3e0039d8d86bdb96b",
+        "source_locator": {
+          "file": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "page": null,
+          "raw_file_sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+          "notes": "",
+          "question_paragraph_start": 3,
+          "question_paragraph_end_exclusive": 8,
+          "question_xml_source_file": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "question_xml_source_sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+          "original_document_available": true,
+          "packaged_file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx"
+        },
+        "assets": [
+          {
+            "legacy_token": "[[IMG1]]",
+            "order": 1,
+            "sha256": "0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35",
+            "placement": "inline",
+            "source_sha256": "0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.A",
+            "asset_id": "physics:w3-phy-0998-q-1",
+            "path": "assets/0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35.png",
+            "exists": true,
+            "expected_sha256": "0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35",
+            "docx_media_member_name": "image6.png"
+          },
+          {
+            "legacy_token": "[[IMG2]]",
+            "order": 2,
+            "sha256": "f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623",
+            "placement": "inline",
+            "source_sha256": "f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.B",
+            "asset_id": "physics:w3-phy-0998-q-2",
+            "path": "assets/f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623.png",
+            "exists": true,
+            "expected_sha256": "f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623",
+            "docx_media_member_name": "image7.png"
+          },
+          {
+            "legacy_token": "[[IMG3]]",
+            "order": 3,
+            "sha256": "c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf",
+            "placement": "inline",
+            "source_sha256": "c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.C",
+            "asset_id": "physics:w3-phy-0998-q-3",
+            "path": "assets/c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf.png",
+            "exists": true,
+            "expected_sha256": "c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf",
+            "docx_media_member_name": "image8.png"
+          },
+          {
+            "legacy_token": "[[IMG4]]",
+            "order": 4,
+            "sha256": "2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9",
+            "placement": "inline",
+            "source_sha256": "2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9",
+            "conversion": "none",
+            "source_compatibility_group": null,
+            "field": "options.D",
+            "asset_id": "physics:w3-phy-0998-q-4",
+            "path": "assets/2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9.png",
+            "exists": true,
+            "expected_sha256": "2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9",
+            "docx_media_member_name": "image9.png"
+          }
+        ],
+        "has_image": true,
+        "image_role": "image_required",
+        "image_role_method": "rule_based_image_dependency",
+        "shared_material": "",
+        "region": "人教版教辅",
+        "domain": "电流和电路",
+        "topic": "电流的测量",
+        "cognitive_level": "基础记忆",
+        "difficulty": {
+          "value": "L2",
+          "method": "subject_task_demand_surface_rule_v1_not_student_calibrated",
+          "evidence": [
+            "单位",
+            "单位"
+          ],
+          "calibration": "no_student_response_or_IRT"
+        },
+        "paper_group": "paper_aab3e0039d8d86bdb96b",
+        "dedup_group": "exact-v1-4ef7fee1428d66cfe1cc393b",
+        "split": null,
+        "extraction_method": "source_aligned_mechanical_extraction",
+        "risk_flags": [],
+        "rubric": null,
+        "content_hash": "26c94ea8ee0d0e09ec2e98f490b5221ae6aef1fa57d226aedaa6324d9422c2c5",
+        "answer_index": 0,
+        "explanation_schema_version": "physics.explanation.v1",
+        "explanation_format": "text_latex_inline_images_v1",
+        "explanation_assets": [],
+        "explanation_provenance": {
+          "source_collection": "purchased_local_collection",
+          "source_file": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "source_sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+          "original_qno": "1",
+          "dataset_orig_no": "1",
+          "source_answer": "A",
+          "extraction_method": "docx_xml",
+          "match_method": "source_file+question_prefix+full_question_and_options",
+          "question_similarity": 1.0,
+          "option_similarities": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "combined_similarity": 1.0,
+          "source_paragraph_start": 9,
+          "source_paragraph_end_exclusive": 15,
+          "formula_count": 0,
+          "candidate_status": "extracted",
+          "source_conclusion_answers": [],
+          "audit_id": "physics_explanation_import_20261105/phy-0998",
+          "status": "source_extracted",
+          "requires_review": false
+        },
+        "paper_group_method": "explanation_source_file_sha256",
+        "dedup_method": "exact_stem_options_assets_v1_not_semantic_dedup",
+        "source_verification": {
+          "checked_date": "2026-11-09",
+          "independent_expert_solution_verified": false,
+          "status": "local_source_fields_matched",
+          "source_kind": "local_original_docx",
+          "source_file": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "source_sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+          "checks": {
+            "source_hash": true,
+            "stem_source_match": true,
+            "options_source_match": true,
+            "question_image_source_sequence": true,
+            "answer_source_match": true,
+            "explanation_images_source_match": true,
+            "explanation_source_text_match": true
+          },
+          "image_check": "source_media_binding_checked",
+          "original_document_available": true,
+          "current_local_archive_check": {
+            "status": "file_and_sha256_matched",
+            "file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+            "sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+            "scope": "file_identity_only_not_full_content_verification"
+          }
+        },
+        "asset_sha256": {
+          "physics:w3-phy-0998-q-1": "0fe8759b0343a2426daefb49e2810eef87582ed0927dfcb4e25327004d3dcd35",
+          "physics:w3-phy-0998-q-2": "f71631ab27cd9ae20fb2d1ae630900f204c78868b9442a44ba37e86182e1f623",
+          "physics:w3-phy-0998-q-3": "c27a531d3cdc81678360a767493ea733aee9fab96737c5ab8bd23426567aa7bf",
+          "physics:w3-phy-0998-q-4": "2e652c1784a64b7ebd3485335a23819f088b3eb3c189e3997c6c35253a818db9"
+        },
+        "source_archive": {
+          "collection": "人教版初中物理试卷合集",
+          "path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "sha256": "28178f948ca2f110ab416c8dc536410a6e3e2b0af75de082acc1874f2a57aae1",
+          "question_paragraph_range": [
+            3,
+            8
+          ],
+          "explanation_paragraph_range": [
+            9,
+            15
+          ],
+          "packaged_file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx"
+        },
+        "resource_name": "第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）",
+        "resource_locator": {
+          "name": "第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）",
+          "question_number": "1",
+          "file_path": "raw_sources/physics_originals/第16章 电压  电阻单元测试卷（A卷·夯实基础）（解析版）__28178f948ca2.docx",
+          "url": null,
+          "question_number_basis": "collected_document_question_number"
+        },
+        "curriculum_grade": "九年级"
+      }
+    }
+  },
+  {
+    "question_type": "single_choice",
+    "question": "某同学准备了以下生物材料，并为它们提供适宜萌发的环境条件。其中不可能萌发的是（ ）",
+    "img_url": "assets/4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd.png",
+    "choices": {
+      "A": "大豆![选项 A 图](assets/4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd.png)",
+      "B": "玉米![选项 B 图](assets/84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9.png)",
+      "C": "大米![选项 C 图](assets/bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54.png)",
+      "D": "花生![选项 D 图](assets/eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2.png)"
+    },
+    "answers": [
+      "C"
+    ],
+    "grade": 7,
+    "subject": "生物",
+    "source": "精品解析：2026年内蒙古自治区中考生物试题（教师卷） ｜ 题号 4",
+    "source_url": null,
+    "meta_data": {
+      "id": "biology:BIO-2026-NEIMENGGU-051",
+      "year": 2026,
+      "paper_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）",
+      "question_number": "4",
+      "knowledge_points": [
+        "种子萌发"
+      ],
+      "explanation": "【详解】A．黄豆属于种子，只要具备适宜的温度、适量的水分和充足的空气等外界条件，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，就可以萌发，进而长成植株，A不符合题意。 B．玉米粒是玉米的种子（通常将玉米果实也视为种子），在适宜的环境条件下，如合适的温度、湿度和充足的氧气等，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，其胚会吸收胚乳中的营养物质开始萌发，长出幼苗，B不符合题意。 C．大米是水稻种子经过加工后的产物，在加工过程中，种皮、胚等结构被破坏，只剩下了胚乳部分，不具备完整的胚，所以即使提供适宜的环境条件，也不会萌发生长成植株，故C符合题意。 D．花生是果实，内含种子，当满足水分、温度、空气等条件时，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，种子就能够吸水膨胀，激活内部的酶，将储存的营养物质转化为可利用的形式，供给胚生长发育，从而萌发成幼苗，D不符合题意。",
+      "img_urls": [
+        "assets/4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd.png",
+        "assets/84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9.png",
+        "assets/bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54.png",
+        "assets/eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2.png"
+      ],
+      "explanation_img_urls": [],
+      "schema_version": "1.0.0",
+      "source": {
+        "name": "学科网「精品解析」文档（本地收集）",
+        "type": "document",
+        "url": null,
+        "file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+        "page_numbers": [],
+        "original_question_id": null,
+        "collected_at": null,
+        "license": null,
+        "attribution": null,
+        "resource_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）"
+      },
+      "exam": {
+        "name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）",
+        "year": 2026,
+        "date": null,
+        "exam_type": "zhongkao",
+        "paper_code": null,
+        "paper_version": null,
+        "province": "内蒙古自治区",
+        "city": null,
+        "region": "内蒙古",
+        "education_stage": "初中",
+        "grade": null,
+        "subject": "生物",
+        "curriculum_standard": null,
+        "textbook_version": null,
+        "language": "zh-CN",
+        "session": null,
+        "duration_minutes": null,
+        "total_score": null
+      },
+      "position": {
+        "section": null,
+        "question_number": "4",
+        "subquestion_number": null,
+        "parent_id": null,
+        "group_id": null
+      },
+      "content": {
+        "knowledge_points": [
+          "种子萌发"
+        ],
+        "competencies": [],
+        "difficulty": "L2",
+        "difficulty_basis": "按题目任务需求规则分级，未用学生答对率或 IRT 标定。",
+        "score": null,
+        "estimated_time_seconds": null,
+        "tags": [
+          "生物圈中的绿色植物",
+          "被子植物的一生"
+        ]
+      },
+      "answer": {
+        "explanation": "【详解】A．黄豆属于种子，只要具备适宜的温度、适量的水分和充足的空气等外界条件，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，就可以萌发，进而长成植株，A不符合题意。 B．玉米粒是玉米的种子（通常将玉米果实也视为种子），在适宜的环境条件下，如合适的温度、湿度和充足的氧气等，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，其胚会吸收胚乳中的营养物质开始萌发，长出幼苗，B不符合题意。 C．大米是水稻种子经过加工后的产物，在加工过程中，种皮、胚等结构被破坏，只剩下了胚乳部分，不具备完整的胚，所以即使提供适宜的环境条件，也不会萌发生长成植株，故C符合题意。 D．花生是果实，内含种子，当满足水分、温度、空气等条件时，同时种子本身具有完整而有活力的胚及胚发育所需的营养物质，且不在休眠期，种子就能够吸水膨胀，激活内部的酶，将储存的营养物质转化为可利用的形式，供给胚生长发育，从而萌发成幼苗，D不符合题意。",
+        "answer_source": "原资料所附答案",
+        "scoring_rubric": null,
+        "answer_slots": []
+      },
+      "assets": [
+        {
+          "asset_id": "asset_f0747eb075d3690a180a",
+          "path": "assets/4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "A",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "asset_1fc9727ea9eb1beaa8fc",
+          "path": "assets/84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "B",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "asset_f205b18df0a59e8d91da",
+          "path": "assets/bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "C",
+          "caption": null,
+          "alt_text": null
+        },
+        {
+          "asset_id": "asset_fdca5f6ed61593f5dbea",
+          "path": "assets/eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2.png",
+          "type": "image",
+          "role": "choice",
+          "choice_id": "D",
+          "caption": null,
+          "alt_text": null
+        }
+      ],
+      "quality": {
+        "status": "source_checked",
+        "transcription_method": "import",
+        "has_ocr": null,
+        "ocr_confidence": null,
+        "reviewed_by": null,
+        "reviewed_at": null,
+        "issues": []
+      },
+      "extensions": {
+        "schema_version": "junior_science.evaluation.v1",
+        "subject": "biology",
+        "answer_provenance": {
+          "type": "source_document_answer",
+          "locator": {
+            "original_qno": "4",
+            "delivery_sha256": "40bdcd00fcbe5b7edd55479c20bb3c2727c6b178ee3c1e7ba834b41ca63d0c3c",
+            "original_document_available": true,
+            "packaged_file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx"
+          },
+          "method": "delivered_docx_extraction_not_independently_verified"
+        },
+        "source_id": "SRC-JINGPIN",
+        "source_type": "local_collection",
+        "paper_id": "paper_ecac6e164cb7a525ef98",
+        "source_locator": {
+          "file": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+          "page": null,
+          "raw_file_sha256": "b70112c0a0b14c42359d803e1859af9ed47dcc24a0d48509ac4ffe15b2156546",
+          "notes": "已从生物试卷合集按来源记录和题干匹配 DOCX，原件路径见结构化来源字段。",
+          "delivery_sha256": "40bdcd00fcbe5b7edd55479c20bb3c2727c6b178ee3c1e7ba834b41ca63d0c3c",
+          "original_document_available": true,
+          "packaged_file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx"
+        },
+        "assets": [
+          {
+            "asset_id": "asset_f0747eb075d3690a180a",
+            "path": "assets/4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd.png",
+            "placement": "inline",
+            "sha256": "4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd",
+            "expected_sha256": "4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd",
+            "exists": true,
+            "legacy_token": "[[IMG1]]",
+            "placements": [
+              "option:A"
+            ],
+            "original_sha256": "4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd",
+            "origin_docx_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）.docx",
+            "docx_media_member_name": "image3.png"
+          },
+          {
+            "asset_id": "asset_1fc9727ea9eb1beaa8fc",
+            "path": "assets/84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9.png",
+            "placement": "inline",
+            "sha256": "84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9",
+            "expected_sha256": "84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9",
+            "exists": true,
+            "legacy_token": "[[IMG2]]",
+            "placements": [
+              "option:B"
+            ],
+            "original_sha256": "84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9",
+            "origin_docx_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）.docx",
+            "docx_media_member_name": "image4.png"
+          },
+          {
+            "asset_id": "asset_f205b18df0a59e8d91da",
+            "path": "assets/bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54.png",
+            "placement": "inline",
+            "sha256": "bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54",
+            "expected_sha256": "bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54",
+            "exists": true,
+            "legacy_token": "[[IMG3]]",
+            "placements": [
+              "option:C"
+            ],
+            "original_sha256": "bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54",
+            "origin_docx_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）.docx",
+            "docx_media_member_name": "image5.png"
+          },
+          {
+            "asset_id": "asset_fdca5f6ed61593f5dbea",
+            "path": "assets/eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2.png",
+            "placement": "inline",
+            "sha256": "eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2",
+            "expected_sha256": "eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2",
+            "exists": true,
+            "legacy_token": "[[IMG4]]",
+            "placements": [
+              "option:D"
+            ],
+            "original_sha256": "eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2",
+            "origin_docx_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）.docx",
+            "docx_media_member_name": "image6.png"
+          }
+        ],
+        "has_image": true,
+        "image_role": "image_required",
+        "image_role_method": "rule_based_image_dependency",
+        "shared_material": "",
+        "region": "内蒙古",
+        "domain": "生物圈中的绿色植物",
+        "topic": "被子植物的一生",
+        "cognitive_level": "基础记忆",
+        "difficulty": {
+          "value": "L2",
+          "method": "subject_task_demand_surface_rule_v1_not_student_calibrated",
+          "evidence": [],
+          "calibration": "no_student_response_or_IRT"
+        },
+        "paper_group": "PG-e27fe0bac7",
+        "dedup_group": "DG-aaed79127b",
+        "split": null,
+        "extraction_method": "docx",
+        "risk_flags": [],
+        "rubric": null,
+        "content_hash": "e4cd64535c753da0fcad3424ecb6215ff3d40742420ec5e95a8aababf8a3b148",
+        "source_verification": {
+          "checked_date": "2026-11-09",
+          "independent_expert_solution_verified": false,
+          "status": "local_document_text_and_answer_matched",
+          "source_kind": "local_docx",
+          "original_document_available": true,
+          "fully_verified_against_original_document": false,
+          "compiled_biology_docx": {
+            "document_name": "biology1000(1).docx",
+            "document_sha256": "6cc148ac526f4de118481a302753ee5564327019fe2d7bc3141484804676f008",
+            "document_role": "secondary_compilation_not_original_exam",
+            "record_row": 51
+          },
+          "current_local_archive_check": {
+            "status": "file_and_sha256_matched",
+            "file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+            "sha256": "b70112c0a0b14c42359d803e1859af9ed47dcc24a0d48509ac4ffe15b2156546",
+            "scope": "file_identity_only_not_full_content_verification"
+          },
+          "local_source_check": {
+            "status": "stem_options_answer_matched",
+            "method": "docx_numbered_question_text_comparison",
+            "file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+            "question_number": "4",
+            "date": "2026-11-30"
+          }
+        },
+        "asset_sha256": {
+          "asset_f0747eb075d3690a180a": "4962fa81e731f13ff4dda0484d3a763a8f7a18d1d2024598f2a09d47e6f7e9bd",
+          "asset_1fc9727ea9eb1beaa8fc": "84cd1efbf7664748707ffc87795c4deebb01a35a4edb48b14fe55679acdabca9",
+          "asset_f205b18df0a59e8d91da": "bee041f2bd108581c672ae100711a547ae8919693aa6b9969501dd20099fbc54",
+          "asset_fdca5f6ed61593f5dbea": "eb86efa807e1126166d9615adb3d61acaffdd37df9ad0b5da52ff2c7a98f25b2"
+        },
+        "source_archive": {
+          "collection": "生物试卷合集",
+          "path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+          "packaged_file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+          "sha256": "b70112c0a0b14c42359d803e1859af9ed47dcc24a0d48509ac4ffe15b2156546",
+          "stem_xml_paragraph": 28,
+          "stem_match": "question_number_and_stem_prefix"
+        },
+        "exam_year_review": {
+          "confirmed_year": 2026,
+          "basis": "original_document_title",
+          "evidence": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）"
+        },
+        "resource_name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）",
+        "resource_locator": {
+          "name": "精品解析：2026年内蒙古自治区中考生物试题（教师卷）",
+          "question_number": "4",
+          "file_path": "raw_sources/biology_originals/精品解析：2026年内蒙古自治区中考生物试题（教师卷）__b70112c0a0b1.docx",
+          "url": null,
+          "question_number_basis": "collected_document_question_number"
+        },
+        "curriculum_grade": "七年级上册"
+      }
+    }
+  }
+]
