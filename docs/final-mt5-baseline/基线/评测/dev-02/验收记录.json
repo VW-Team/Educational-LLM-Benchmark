@@ -1,0 +1,77 @@
+{
+  "passed": true,
+  "scope": "复算逐题状态、原始输出对应关系和汇总。未读取评分键，未复判单题正误。严格 EM 和 BLEU-1 仅检查取值范围。",
+  "split": "dev",
+  "run_id": "dev-02",
+  "model_id": "mt5-small-k12",
+  "raw_records": 1000,
+  "raw_fields_checked": {
+    "run_id": 1000,
+    "split": 1000,
+    "question_type": 1000,
+    "branch": 1000
+  },
+  "missing_group_stats": [
+    "by_stage",
+    "by_subject"
+  ],
+  "recomputed": {
+    "expected": 1000,
+    "attempted": 1000,
+    "valid": 1000,
+    "correct": 265,
+    "incorrect": 735,
+    "anomalies": 0,
+    "accuracy": 0.265,
+    "coverage": 1.0,
+    "anomaly_rate": 0.0,
+    "anomaly_by_reason": {},
+    "macro_by_type": 0.16512178391307902,
+    "choice_accuracy": 0.2746331236897275,
+    "by_type": {
+      "single_choice": {
+        "expected": 941,
+        "attempted": 941,
+        "valid": 941,
+        "correct": 260,
+        "incorrect": 681,
+        "anomalies": 0,
+        "accuracy": 0.2763018065887354,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {}
+      },
+      "multiple_choice": {
+        "expected": 13,
+        "attempted": 13,
+        "valid": 13,
+        "correct": 2,
+        "incorrect": 11,
+        "anomalies": 0,
+        "accuracy": 0.15384615384615385,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {}
+      },
+      "fill_blank": {
+        "expected": 46,
+        "attempted": 46,
+        "valid": 46,
+        "correct": 3,
+        "incorrect": 43,
+        "anomalies": 0,
+        "accuracy": 0.06521739130434782,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {}
+      }
+    }
+  },
+  "sha256": {
+    "预处理统计.json": "318f93c67591428544cec03947dad68061628fd5e9c0997187335b6458244c2f",
+    "dev.json": "30a59a1d693bba1f3a590ace7e1fa383c89990f1cea38af0150e1657222d8512",
+    "raw.jsonl": "66e462c7ed9c884f5e38edef7ff3afc847309ebda5fd7e703cce3a4ee6f55b45",
+    "Predictions_mt5-small-k12_dev-02.json": "b4a791be5b501cb7b736c1f9cbc71b874c1ea5ee6063881013377369619b1f81",
+    "verify.py": "cfdf49f9bfca9c18f2fce008d39e40d2ce08f07aaa95841d95a530797589d680"
+  }
+}

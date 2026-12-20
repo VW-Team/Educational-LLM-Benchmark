@@ -27,13 +27,23 @@
 
 ## 文件与环境
 
+三份权重合计约 3.60 GB。请在装有 Git 和 Git LFS 的终端中克隆分支。若已克隆，请先切换到 `final-mt5-baseline`，再执行 `git pull --ff-only` 和 `git lfs pull`。
+
+~~~powershell
+git lfs install
+git clone --single-branch --branch final-mt5-baseline https://github.com/VW-Team/Educational-LLM-Benchmark.git
+Set-Location Educational-LLM-Benchmark
+git lfs pull
+Set-Location docs/final-mt5-baseline
+~~~
+
 | 目录 | 用途 |
 |---|---|
 | `基线/代码`、`基线/配置` | 训练、推理、评分程序和分词器 |
 | `基线/训练记录`、`基线/评测` | 每轮指标、选模记录、推理配置和封存信息 |
 | `工具` | 校验文件、创建实验、比较共同有效题 |
-| `权重` | 权重索引及组内使用的三份 FP32 参数文件 |
-| `mT5微调数据` | 组内发放的 train、dev、test 和预处理统计 |
+| `权重` | 权重索引及三份 FP32 参数文件（Git LFS） |
+| `mT5微调数据` | 课程发放的 train、dev、test 和预处理统计 |
 
 在 README 所在目录打开终端。校验只需要 Python 3.10 或更高版本的标准库。
 
@@ -41,7 +51,7 @@
 python 工具/校验交接.py
 ~~~
 
-**组内完整目录**支持逐题复算开发集，并核对测试集已有得分的汇总。**公开目录**保留代码、配置、训练统计、权重索引与汇总，校验范围限于随库文件。训练和逐题对比请使用组内完整目录。测试评分键和测试逐题预测由评分端单独保管。
+校验程序会检查文件指纹、逐题复算开发集，并核对测试集已有得分的汇总。若 .pt 文件只有几百字节，请在仓库内执行 `git lfs pull` 后重新校验。测试评分键和原始测试预测由评分端单独保管。
 
 ## 新建实验
 
