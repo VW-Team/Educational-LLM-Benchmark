@@ -1,2 +1,0 @@
-final-mt5-baseline/** -text whitespace=cr-at-eol
-final-mt5-baseline/**/*.pt filter=lfs diff=lfs merge=lfs -text

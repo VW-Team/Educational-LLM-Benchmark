@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+评分键/
+复核清单.json
+/实验/
+**/评测/test-*/raw.jsonl
+**/评测/test-*/Predictions_*.json
+*.zip
+~$*

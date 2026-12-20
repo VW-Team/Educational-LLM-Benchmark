@@ -1,0 +1,2 @@
+* -text whitespace=cr-at-eol
+*.pt filter=lfs diff=lfs merge=lfs -text
