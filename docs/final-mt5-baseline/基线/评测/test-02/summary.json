@@ -1,0 +1,96 @@
+{
+  "model_id": "mt5-small-k12",
+  "model_version": "dapt1-dual-v1",
+  "run_id": "test-02",
+  "split": "test",
+  "summary": {
+    "expected": 9996,
+    "attempted": 9996,
+    "valid": 9996,
+    "correct": 2573,
+    "incorrect": 7423,
+    "anomalies": 0,
+    "accuracy": 0.2574029611844738,
+    "coverage": 1.0,
+    "anomaly_rate": 0.0,
+    "anomaly_by_reason": {
+      "missing_prediction": 0,
+      "not_attempted": 0,
+      "request_failed": 0,
+      "parse_error": 0,
+      "invalid_format": 0
+    },
+    "by_type": {
+      "single_choice": {
+        "expected": 9587,
+        "attempted": 9587,
+        "valid": 9587,
+        "correct": 2538,
+        "incorrect": 7049,
+        "anomalies": 0,
+        "accuracy": 0.26473349327213935,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {
+          "missing_prediction": 0,
+          "not_attempted": 0,
+          "request_failed": 0,
+          "parse_error": 0,
+          "invalid_format": 0
+        }
+      },
+      "multiple_choice": {
+        "expected": 147,
+        "attempted": 147,
+        "valid": 147,
+        "correct": 17,
+        "incorrect": 130,
+        "anomalies": 0,
+        "accuracy": 0.11564625850340136,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {
+          "missing_prediction": 0,
+          "not_attempted": 0,
+          "request_failed": 0,
+          "parse_error": 0,
+          "invalid_format": 0
+        }
+      },
+      "fill_blank": {
+        "expected": 262,
+        "attempted": 262,
+        "valid": 262,
+        "correct": 18,
+        "incorrect": 244,
+        "anomalies": 0,
+        "accuracy": 0.06870229007633588,
+        "coverage": 1.0,
+        "anomaly_rate": 0.0,
+        "anomaly_by_reason": {
+          "missing_prediction": 0,
+          "not_attempted": 0,
+          "request_failed": 0,
+          "parse_error": 0,
+          "invalid_format": 0
+        },
+        "strict_em": 0.06870229007633588,
+        "bleu1": 0.004920303768165358
+      }
+    },
+    "macro_by_type": 0.14969401395062554,
+    "choice_accuracy": 0.26248202177933017,
+    "by_stage": null,
+    "by_subject": null,
+    "scoring": {
+      "version": "mt5-text-v1",
+      "fill_rule": "accepted_per_blank, width FF01-FF5E/3000, strip",
+      "math_equivalence": "pending_course_rules",
+      "bleu1": "character corpus, strip, per blank, multiple references, brevity penalty",
+      "missing_group_fields": [
+        "stage",
+        "subject"
+      ]
+    }
+  }
+}

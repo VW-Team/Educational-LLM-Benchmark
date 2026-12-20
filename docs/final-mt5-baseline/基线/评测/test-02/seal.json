@@ -1,0 +1,29 @@
+{
+  "config_sha256": "79ec9fcbb0eb252226dcee12af9bb94ac5dd5616c517372f3498a53e06613471",
+  "generated": {
+    "choice": {
+      "seconds": 424.07785180000064,
+      "count": 9734,
+      "clipped": 34,
+      "missing_eos": 0,
+      "peak_allocated_MiB": 2693.4619140625
+    },
+    "fill": {
+      "seconds": 7.624117199999091,
+      "count": 262,
+      "clipped": 0,
+      "missing_eos": 0,
+      "peak_allocated_MiB": 1984.90576171875
+    }
+  },
+  "split": "test",
+  "run_id": "test-02",
+  "raw_sha256": "fc2849d49e2b333fcb46ff6d0070734440c963582f52fe7af40120097ff00ee3",
+  "unique_ids": 9996,
+  "by_type": {
+    "single_choice": 9587,
+    "fill_blank": 262,
+    "multiple_choice": 147
+  },
+  "sealed_at": "2026-12-20T12:16:17"
+}

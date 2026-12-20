@@ -1,0 +1,56 @@
+{
+  "model_id": "mt5-small-k12",
+  "model_version": "dapt1-dual-v1",
+  "run_id": "dev-02",
+  "split": "dev",
+  "config": {
+    "frozen_at": "2026-12-20T12:08:04",
+    "seed": 42,
+    "base": "google/mt5-small",
+    "revision": "73fb5dbe4756edadc8fbe8c769b0a109493acf7a",
+    "pretrain_sha256": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648",
+    "branches": {
+      "choice": {
+        "epoch": 3,
+        "sha256": "36936f4699e4c23c1201279c9ef3438ee78f3250f001d30d166a7f955da80258",
+        "dev_run": "dev-choice-e03"
+      },
+      "fill": {
+        "epoch": 6,
+        "sha256": "42a0846a3cd9b6f9c6dbed4e305e08051ea29d4c0bbb8f5f808f2eae6a5436ec",
+        "dev_run": "dev-fill-e06"
+      }
+    },
+    "routing": {
+      "single_choice": "choice",
+      "multiple_choice": "choice",
+      "fill_blank": "fill"
+    },
+    "scoring": "mt5-text-v1",
+    "math_equivalence": "reference alternatives only, pending class rules",
+    "prompt": "course original",
+    "tokenizer": "SentencePiece identity, preserve whitespace",
+    "tokenizer_sha256": "ef78f86560d809067d12bac6c09f19a462cb3af3f54d2b8acbba26e1433125d6",
+    "precision": "BF16 autocast",
+    "input_limit": 1024,
+    "long_input": "retain both ends of stem and each option at UTF-8 character boundaries",
+    "decode": "greedy-json-v1",
+    "num_beams": 1,
+    "do_sample": false,
+    "choice_format": "one legal key or sorted unique subset of two or more for multiple_choice",
+    "fill_format": "array boundary conditioned on blank_count",
+    "fill_max_new_tokens": "40 * blank_count + 4",
+    "choice_max_new_tokens": "2 * option_count + 2",
+    "prefix": "{\"prediction\":[\"",
+    "batch": "32 short choice, 16 long or fill, grouped and length sorted",
+    "code_sha256": {
+      "core.py": "9ec8b55588595f3ed0321d803d2b8933d873c5c57ebb63f42013a461a63e4ee1",
+      "pretrain.py": "c634996c7e14fe4abd22a7902e53a2407df074f4357f95108600c07c268bda00",
+      "finetune.py": "3a4bf3c19eb66668eef84972e5ad87d72389c5f1c6dbbd5f5ad4866ff628e947",
+      "decode.py": "9197892c630000101194b40f56798f7e5f54448c3415fdd3bde035f75fe44960",
+      "infer.py": "6b69d5ed1ccf2fddc7b4a37664ae735e88b70cc71186ee578f5fbd7eb7a49b90",
+      "score.py": "fb827f490836025b3b5808a4cc450ad6efc97bc940a53102795c6453c7d2525e"
+    },
+    "data_sha256": "30a59a1d693bba1f3a590ace7e1fa383c89990f1cea38af0150e1657222d8512"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "config_sha256": "cc1c2c644316113fa2df3b6cd692de3b3f33238864b9cd50cfe644cde98a8568",
+  "generated": {
+    "choice": {
+      "seconds": 31.148407800001223,
+      "count": 954,
+      "clipped": 0,
+      "missing_eos": 0,
+      "peak_allocated_MiB": 1984.5390625,
+      "matches_selected_dev": 954
+    },
+    "fill": {
+      "seconds": 5.434054699999251,
+      "count": 46,
+      "clipped": 0,
+      "missing_eos": 0,
+      "peak_allocated_MiB": 1489.474609375,
+      "matches_selected_dev": 46
+    }
+  },
+  "split": "dev",
+  "run_id": "dev-02",
+  "raw_sha256": "66e462c7ed9c884f5e38edef7ff3afc847309ebda5fd7e703cce3a4ee6f55b45",
+  "unique_ids": 1000,
+  "by_type": {
+    "single_choice": 941,
+    "multiple_choice": 13,
+    "fill_blank": 46
+  },
+  "sealed_at": "2026-12-20T12:08:50"
+}

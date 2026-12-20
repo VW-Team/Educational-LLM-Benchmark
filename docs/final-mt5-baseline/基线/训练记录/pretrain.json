@@ -1,0 +1,52 @@
+{
+  "start": "2026-12-20T11:22:08",
+  "model": "google/mt5-small",
+  "revision": "73fb5dbe4756edadc8fbe8c769b0a109493acf7a",
+  "source_sha256": "9daa76f0231b96162833ebfee26e886a781b72e0d95ad1a1826b9147a74a939a",
+  "parameters": 300176768,
+  "independent_lm_head": true,
+  "strict_state_load": true,
+  "device": "NVIDIA GeForce RTX 4070 SUPER",
+  "torch": "2.11.0+cu128",
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "transformers": "5.5.0",
+  "lr": 0.0001,
+  "batch": 16,
+  "precision": "FP32 parameters, BF16 autocast",
+  "optimizer": "Adafactor",
+  "train": {
+    "samples": 9999,
+    "source_tokens": 1564340,
+    "masked": 234676,
+    "noise_ratio": 0.15001598118056178,
+    "mean_span": 3.0000127836369446,
+    "clipped": 18,
+    "roundtrip_checked": 9999,
+    "seed": 42
+  },
+  "dev": {
+    "samples": 1000,
+    "source_tokens": 153382,
+    "masked": 22999,
+    "noise_ratio": 0.14994588674029546,
+    "mean_span": 2.9997391417764443,
+    "clipped": 0,
+    "roundtrip_checked": 1000,
+    "seed": 43
+  },
+  "dev_loss_before": 4.197273038225968,
+  "epoch": {
+    "epoch": 1,
+    "steps": 625,
+    "n": 9999,
+    "target_tokens": 332899,
+    "train_loss": 5.847982347733305,
+    "first_25_mean": 11.351725425720215,
+    "last_25_mean": 4.388746776580811,
+    "seconds": 199.04605739999988,
+    "peak_allocated_MiB": 4392.1826171875
+  },
+  "dev_loss_after": 2.742134914642407,
+  "sha256": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648",
+  "finish": "2026-12-20T11:25:42"
+}

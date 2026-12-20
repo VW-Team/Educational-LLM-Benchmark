@@ -1,0 +1,10 @@
+{
+  "rfilename": "pytorch_model.bin",
+  "blobId": "b81ff77935a4742a695e522cd724abac87de28b6",
+  "size": 1200794589,
+  "lfs": {
+    "sha256": "9daa76f0231b96162833ebfee26e886a781b72e0d95ad1a1826b9147a74a939a",
+    "size": 1200794589,
+    "pointerSize": 135
+  }
+}
