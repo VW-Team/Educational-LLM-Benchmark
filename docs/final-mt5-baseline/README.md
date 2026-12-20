@@ -53,6 +53,10 @@ python 工具/校验交接.py
 
 校验程序会检查文件指纹、逐题复算开发集，并核对测试集已有得分的汇总。若 .pt 文件只有几百字节，请在仓库内执行 `git lfs pull` 后重新校验。测试评分键和原始测试预测由评分端单独保管。
 
+**复现 2.1 时才需要另行下载官方基座。** 2.3 可直接从交接包中的 `pretrain.pt` 开始微调，2.4 可直接使用数据和评分工具。
+
+若要重跑二次预训练，请在实验副本中[下载 Google mT5-small 原始权重](https://huggingface.co/google/mt5-small/resolve/73fb5dbe4756edadc8fbe8c769b0a109493acf7a/pytorch_model.bin)，保存为 `权重/base/pytorch_model.bin`。也可以在副本根目录运行 `python 基线/代码/fetch_base.py`，脚本会下载固定版本并按[官方文件信息](基线/配置/权重来源.json)校验 SHA-256。
+
 ## 新建实验
 
 以下四条命令按需选一条。每次使用新的实验名，结果写入 `实验/<实验名>`。创建副本不会启动训练。
