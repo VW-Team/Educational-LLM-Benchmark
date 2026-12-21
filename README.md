@@ -1,83 +1,102 @@
-# Educational LLM Benchmark 文档提交说明
+# 期末大作业：商用模型评测工程
 
-本仓库的 `codex/team-documents` 分支用于本组课程项目的文献调研、汇报材料和阶段性记录。所有成员请在该分支提交自己的文档，负责人负责汇总、检查和整合。
+本目录用于完成《文字题库模型评测要求》规定的评测流程：7 个商用模型 × dev（1,000 题调试）→ test（9,996 题正式评测）→ 生成符合规范的提交 JSON 与汇总。
 
-## 本周任务
+## 目录结构
 
-本周先完成四篇 Benchmark 论文的基础调研：
-
-- MMLU：通用多学科 Benchmark 的基本范式
-- C-EVAL：中文综合能力评测
-- E-EVAL：中文 K-12 教育评测
-- EduBench：学生端和教师端教育场景评测
-
-每位成员需要提交：
-
-1. 一份阅读卡，建议 500 至 800 字；
-2. 1 至 2 页汇报 PPT 初稿或等价的页面文字稿；
-3. 一条明确的局限或对本组项目的启发。
-
-## 推荐目录
-
-请按以下目录保存材料，避免多人编辑同一个文件：
-
-```text
-docs/
-  <姓名>/
-    <论文简称>-阅读卡.md
-    <论文简称>-PPT要点.md
-slides/
-  <姓名>-PPT初稿.pptx
+```
+评测工程/
+├─ configs/models.json      # 7 个模型的接口、Key 环境变量、参数、单价（可按控制台修改）
+├─ data/
+│  ├─ mt5/                  # mT5 格式数据：dev.json 有 target，test.json 为盲测输入（9,996 条）
+│  ├─ keys/                 # 评分键（canonical_prediction / accepted_per_blank）
+│  ├─ meta/                 # 测试版数据（含 school_stage、subject、answers 等元数据）
+│  └─ mt5/复核清单.json      # 暂缓题（test 4 题、train 1 题）
+├─ scripts/
+│  ├─ common.py             # 数据读取、输出解析、判分逻辑
+│  ├─ run_eval.py           # 调用 API，逐题落盘，支持断点续跑
+│  └─ score.py              # 评分并生成 Predictions_<模型>_<轮次>.json
+├─ runs/<模型slug>/<split>.jsonl   # 原始响应（含 usage、latency、model_returned）
+└─ output/                  # 评分后的提交文件与 dev 汇总
 ```
 
-示例：`docs/张三/MMLU-阅读卡.md`。
+## 需要准备的 API Key（环境变量）
 
-不要上传论文 PDF、重复的数据集副本或无来源的截图。PPT 中使用的图表请在页面备注或文末注明论文名称、作者和年份。
+| 平台 | 环境变量 | 说明 |
+|---|---|---|
+| 阿里云百炼 | `DASHSCOPE_API_KEY` | 控制台 → API-KEY 管理 |
+| DeepSeek 开放平台 | `DEEPSEEK_API_KEY` | platform.deepseek.com |
+| 智谱 BigModel | `ZHIPU_API_KEY` | bigmodel.cn |
+| Kimi 开放平台 | `MOONSHOT_API_KEY` | platform.kimi.ai / platform.moonshot.cn |
 
-## 阅读卡模板
-
-每篇论文请回答以下问题：
-
-1. 论文为什么提出这个 Benchmark？
-2. 它具体测量模型的什么能力？
-3. 一条数据包含哪些输入、答案、标注或上下文？
-4. 数据来自哪里，如何保证正确性？
-5. 使用什么指标和评测流程？
-6. 论文得到的关键发现是什么？
-7. 它还遗漏了什么？对本组项目有什么启发？
-
-## 提交流程
-
-首次提交前，请同步并切换到本分支：
+在 Git Bash 里设置（每次新开终端都需要重新 export，或写进自己的 shell 配置）：
 
 ```bash
-git pull origin codex/team-documents
-git switch codex/team-documents
+export DASHSCOPE_API_KEY="sk-你的key"
+export DEEPSEEK_API_KEY="sk-你的key"
+export ZHIPU_API_KEY="你的key"
+export MOONSHOT_API_KEY="sk-你的key"
 ```
 
-完成自己的材料后：
+> 不要把 Key 写进代码/配置/截图里发给别人。
+
+## 使用步骤
+
+以下命令都在 `期末大作业/评测工程` 目录下执行。
+
+### 0. 查看模型配置
 
 ```bash
-git add docs/<姓名>/ slides/<姓名>-PPT初稿.pptx
-git commit -m "docs: 添加 <姓名> 的文献调研材料"
-git push origin codex/team-documents
+python scripts/run_eval.py --list-models
+python scripts/run_eval.py --model qwen38-flash --dry-run
 ```
 
-每次提交前先执行 `git pull origin codex/team-documents`。如发生冲突，不要直接覆盖他人的文件；保留冲突信息并联系负责人处理。
+### 1. 冒烟测试（每个模型先跑 dev 的前 5 题）
 
-## 本周汇报产出
+```bash
+python scripts/run_eval.py --model qwen38-flash --split dev --limit 5
+python scripts/score.py --model qwen38-flash --split dev --run-id smoke
+```
 
-最终汇报建议控制在 10 页左右：
+- `run_eval.py` 输出到 `runs/<slug>/dev.jsonl`，每条含 `ok/content/usage/model_returned/error`。
+- 如果报错 `enable_thinking` / `thinking` / `reasoning_effort` 之类的参数不支持，按报错信息修改 `configs/models.json` 对应模型的 `extra_body` 为 `{}` 或按平台文档调整。
+- 如果报模型不存在（404），到对应平台控制台核对确切 `model_id` 和 `base_url` 后修改配置。
 
-1. 标题、调研范围与问题
-2. Benchmark 的构成
-3. MMLU
-4. C-EVAL
-5. E-EVAL
-6. EduBench 的教育场景
-7. EduBench 的教学能力视角
-8. 四个 Benchmark 横向对比
-9. 现有工作的共同缺口
-10. 候选项目方向
+### 2. 跑完整 dev 集（1,000 题）并评分
 
-本周的关键结论不是模型排名，而是明确：已有 Benchmark 测了什么、尚未测什么，以及本组可以补充的教育能力评测。
+```bash
+python scripts/run_eval.py --model qwen38-flash --split dev
+python scripts/score.py --model qwen38-flash --split dev --run-id run-01
+```
+
+检查 `output/DevSummary_<slug>_run-01.json` 中的 `coverage`、`anomaly_rate`、`by_type`，确认解析正常后再进入 test。
+
+### 3. 冻结配置，跑正式 test 集（9,996 题）
+
+```bash
+python scripts/run_eval.py --model qwen38-flash --split test
+python scripts/score.py --model qwen38-flash --split test --run-id run-01
+```
+
+- 断点续跑：中途中断后再次执行相同命令，会自动跳过已成功的题。
+- 请求失败的题会留在 jsonl 里（`ok=false`），重跑同一命令会自动重试这些题。
+- 正式提交文件在 `output/Predictions_<slug>_run-01.json`，包含 `summary` 和全部 9,996 条 `predictions` 记录。
+
+### 4. 7 个模型依次执行
+
+```bash
+for m in qwen38-flash qwen37-plus qwen4-max deepseek-v41-flash deepseek-v4-pro glm-53-flash kimi-k31-pro; do
+  python scripts/run_eval.py --model $m --split test
+  python scripts/score.py --model $m --split test --run-id run-01
+done
+```
+
+## 判分口径说明
+
+- 单选：选项键完全匹配。
+- 多选：按集合比较，全对得 1 分，loss_reason 细分 `missing_options` / `extra_options` / `missing_and_extra_options`。
+- 填空：按 `accepted_per_blank` 逐空规范化比较（NFKC 全半角归一、去首尾空白），并做简单数值等价（如 `1/2` 与 `0.5`）。
+  - 课程组正式公布填空规范化/容差/单位规则后，修改 `scripts/common.py` 的 `normalize_text` / `fill_blank_value_equal` 并重新运行 `score.py` 即可（无需重新调 API）。
+- 异常：`missing_prediction`（模型返回空 prediction）、`not_attempted`（没有请求记录）、`request_failed`（请求失败）、`parse_error`（输出无法解析成 JSON）、`invalid_format`（JSON 结构/选项/空位数不合规）。
+- 题型宏平均：三种题型有效作答均不为 0 时取三者准确率均值，否则为 `null`。
+- `by_stage` / `by_subject` 使用 `测试版` 的 `school_stage`、`subject` 元数据统计。

@@ -1,0 +1,10 @@
+﻿slug,name,provider,tier,model_returned,expected,valid,correct,coverage,anomaly_rate,accuracy,macro_by_type,single_accuracy,multiple_em,fill_accuracy,anomalies,prompt_tokens,completion_tokens,cost_cny,file
+qwen38-flash,Qwen3.8-Flash,阿里云百炼,轻量,qwen3.8-flash,9996,9994,8820,0.9998,0.0002,0.88253,0.596945,0.901419,0.465753,0.423664,2,2150449,51796,1.86,Predictions_qwen38-flash_run-01.json
+qwen37-plus,Qwen3.7-Plus,阿里云百炼,中档,qwen3.7-plus,9996,9996,9051,1.0,0.0,0.905462,0.643785,0.922812,0.52381,0.484733,0,2020714,57865,4.5,Predictions_qwen37-plus_run-01.json
+qwen4-max,Qwen4-Max,阿里云百炼,旗舰,qwen4-max,9996,9985,9329,0.9989,0.0011,0.934301,0.700919,0.950188,0.62585,0.526718,11,2130467,124360,25.04,Predictions_qwen4-max_run-01.json
+qwen38-max,Qwen3.8-Max,阿里云百炼,旗舰,qwen3.8-max,9996,9996,9183,1.0,0.0,0.918667,0.682351,0.934808,0.612245,0.5,0,2020714,51694,26.11,Predictions_qwen38-max_run-01.json
+deepseek-v41-flash,DeepSeek V4.1-Flash,DeepSeek 开放平台,轻量,deepseek-flash,9996,9996,8898,1.0,0.0,0.890156,0.628054,0.907479,0.503401,0.473282,0,1892342,81604,2.22,Predictions_deepseek-v41-flash_run-01.json
+deepseek-v4-pro,DeepSeek V4-Pro,DeepSeek 开放平台,旗舰,deepseek-v4-pro,9996,9996,9079,1.0,0.0,0.908263,0.643737,0.925316,0.482993,0.522901,0,1892342,81515,9.62,Predictions_deepseek-v4-pro_run-01.json
+glm-53-flash,GLM-5.3-Flash,智谱 BigModel,轻量,glm-5.3-flash,9996,9961,9229,0.996499,0.003501,0.926513,0.748942,0.938808,0.723404,0.584615,35,2004575,729279,3.65,Predictions_glm-53-flash_run-01.json
+glm-54,GLM-5.4,智谱 BigModel,旗舰,glm-5.4,9996,9984,9314,0.9988,0.0012,0.932893,0.773792,0.944769,0.815068,0.561538,12,2004575,510381,30.33,Predictions_glm-54_run-01.json
+kimi-k31-pro,Kimi K3.1-Pro,Kimi 开放平台,旗舰,kimi-k3.1-pro,9996,9992,9612,0.9996,0.0004,0.96197,0.827578,0.972764,0.918367,0.591603,4,2673170,985948,101.8,Predictions_kimi-k31-pro_run-01.json

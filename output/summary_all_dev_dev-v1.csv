@@ -1,0 +1,4 @@
+﻿slug,name,provider,tier,model_returned,expected,valid,correct,coverage,anomaly_rate,accuracy,macro_by_type,single_accuracy,multiple_em,fill_accuracy,anomalies,prompt_tokens,completion_tokens,cost_cny,file
+qwen38-flash,Qwen3.8-Flash,阿里云百炼,轻量,qwen3.8-flash,1000,1000,913,1.0,0.0,0.913,0.730145,0.924548,0.461538,0.804348,0,209741,5198,0.18,DevSummary_qwen38-flash_dev-v1.json
+qwen37-plus,Qwen3.7-Plus,阿里云百炼,中档,qwen3.7-plus,1000,1000,931,1.0,0.0,0.931,0.729629,0.94474,0.461538,0.782609,0,196741,5819,0.44,DevSummary_qwen37-plus_dev-v1.json
+qwen4-max,Qwen4-Max,阿里云百炼,旗舰,qwen4-max,1000,1000,951,1.0,0.0,0.951,0.812574,0.962806,0.692308,0.782609,0,207741,12454,2.45,DevSummary_qwen4-max_dev-v1.json
