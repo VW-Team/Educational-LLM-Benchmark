@@ -1,0 +1,9 @@
+{
+  "completed": true,
+  "last_epoch": 20,
+  "best_overall": 0.272,
+  "best_macro": 0.20258874486569353,
+  "early_stopping": false,
+  "target_epoch": 20,
+  "test_used": false
+}

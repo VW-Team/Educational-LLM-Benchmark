@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "modules": 144,
+  "trainable": 5111808,
+  "lm_head_untied": true,
+  "baseline_correct_reproduced": 265,
+  "B_updated": true
+}

@@ -1,0 +1,8 @@
+{
+  "epoch": 7,
+  "remote_checkpoint": "/dev/shm/edu_mt5_ffn_ablation/checkpoints/epoch-07.pt",
+  "sha256": "e1ad5c19ce71e02b7bc502b3bf6995a697dbfce0045a62549b041a122dd09d02",
+  "bytes": 9873076,
+  "accuracy": 0.272,
+  "macro_by_type": 0.14231462295501476
+}

@@ -1,0 +1,8 @@
+{
+  "epoch": 7,
+  "remote_checkpoint": "/dev/shm/edu_mt5_team_reslora_v2/epoch-07.pt",
+  "sha256": "5840b49e259018f368541e7e57bac4a26c9c367880bc6a279c82c7c8a31c4f3d",
+  "bytes": 21475278,
+  "accuracy": 0.257,
+  "macro_by_type": 0.23814829689708403
+}

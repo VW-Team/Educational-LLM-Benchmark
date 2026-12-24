@@ -1,0 +1,30 @@
+{
+  "path": "权重",
+  "base": "google/mt5-small",
+  "revision": "73fb5dbe4756edadc8fbe8c769b0a109493acf7a",
+  "format": "PyTorch state_dict",
+  "weights": [
+    {
+      "filename": "pretrain.pt",
+      "size": 1200794887,
+      "sha256": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648",
+      "selected_epoch": 1,
+      "parent": "9daa76f0231b96162833ebfee26e886a781b72e0d95ad1a1826b9147a74a939a"
+    },
+    {
+      "filename": "choice.pt",
+      "size": 1200788095,
+      "sha256": "36936f4699e4c23c1201279c9ef3438ee78f3250f001d30d166a7f955da80258",
+      "selected_epoch": 3,
+      "parent": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648"
+    },
+    {
+      "filename": "fill.pt",
+      "size": 1200781943,
+      "sha256": "42a0846a3cd9b6f9c6dbed4e305e08051ea29d4c0bbb8f5f808f2eae6a5436ec",
+      "selected_epoch": 6,
+      "parent": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648"
+    }
+  ]
+}
+

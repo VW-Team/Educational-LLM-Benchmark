@@ -1,0 +1,23 @@
+{
+  "upstream_commit": "5c3a1bc07acea336e788d5370b29d00c57305fe3",
+  "source_sha256": "49678df1c9f985d48a8aac26f5f521bca805588d1e3f3d8555888f826eb43648",
+  "method": "DAPT + fixed rank32 LoRA on 144 attention/FFN linear layers; no router",
+  "rank": 32,
+  "scaling": 2,
+  "dropout": 0.05,
+  "trainable": 5111808,
+  "choice_train": 9763,
+  "choice_dev": 954,
+  "epochs": 20,
+  "min_epochs": 10,
+  "patience_each_metric": 5,
+  "checkpoint_policy": "immutable per epoch adapter+optimizer+RNG; local mirror",
+  "lr": 0.0001,
+  "seed": 42,
+  "batch": 16,
+  "tokenizer_decode_score": "upstream unmodified",
+  "fill": "reuse all46 frozen dev-02 fill raw outputs, no selection by question",
+  "baseline": "dev-02 265/1000",
+  "scope": "new choice model + unchanged fill branch; dev comparison only, test not opened",
+  "budget_note": "continuous optimizer; previous run reset optimizer at epoch4, exact old epoch4 replay not guaranteed"
+}

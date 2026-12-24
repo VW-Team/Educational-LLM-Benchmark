@@ -1,0 +1,8 @@
+{
+  "epoch": 14,
+  "remote_checkpoint": "/dev/shm/edu_mt5_attention_ablation/checkpoints/epoch-14.pt",
+  "sha256": "1c3d6c7021883c9103cc376f477dfd7789b1700e8c1ae0389b5b23a0d2106fd6",
+  "bytes": 11622388,
+  "accuracy": 0.261,
+  "macro_by_type": 0.23956522923856471
+}

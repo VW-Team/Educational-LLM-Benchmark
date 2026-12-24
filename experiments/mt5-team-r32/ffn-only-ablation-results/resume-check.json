@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "resume_epoch": 12,
+  "start_epoch": 13,
+  "target_epoch": 20,
+  "adapter_exact_restored": true,
+  "optimizer_restored": true,
+  "cpu_cuda_python_rng_restored": true,
+  "early_stopping": false,
+  "test_used": false
+}

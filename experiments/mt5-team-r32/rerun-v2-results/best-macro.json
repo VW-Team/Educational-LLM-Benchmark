@@ -1,0 +1,8 @@
+{
+  "epoch": 19,
+  "remote_checkpoint": "/dev/shm/edu_mt5_team_r32_rerun_v2/epoch-19.pt",
+  "sha256": "a4cb5da526e8dc978e1a4e03474a0bce2b7803b5cf917172d8bdea7b84f21fa4",
+  "bytes": 21475150,
+  "accuracy": 0.288,
+  "macro_by_type": 0.22384272998790397
+}
